@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Solutions &amp; Capabilities | Suraj Surve · AI &amp; Robotics Engineer · GATE DA Qualified</title>
+  <meta name="description" content="Technical consulting and contract engineering capabilities offered by Suraj Surve. Specializing in Embodied AI, Industrial Robotics Digital Twins, Multi-Agent Neural Swarms, Deep RL, and High-Throughput IoT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══ UNIFIED TOP NAVIGATION HEADER ═══ -->
+  <header class="top-header" id="topHeader">
+    <div class="container top-header-inner">
+      <div class="brand-group">
+        <a href="index.html" class="brand-logo">
+          SURAJ<span>.SURVE</span>
+        </a>
+        <a href="credentials.html" class="nav-cred-pill" title="View National Credential">
+          <span class="pill-dot"></span>
+          <span>GATE DA QUALIFIED</span>
+        </a>
+      </div>
+
+      <nav>
+        <ul class="nav-menu" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects &amp; Simulators</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="solutions.html" class="active">Solutions</a></li>
+          <li><a href="credentials.html">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="sfx-toggle-btn" id="sfxToggleBtn" aria-label="Toggle SFX" title="Mechanical Sound Effects">
+          <span class="sfx-indicator-dot"></span>
+          <span id="sfxLabel">SFX: OFF</span>
+        </button>
+        <button class="btn-cmd" id="cmdTriggerBtn" aria-label="Open Command Palette" title="Command Palette (⌘K)">
+          <span>Search</span>
+          <span class="kbd-badge">⌘K</span>
+        </button>
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme" title="Toggle Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+        </button>
+        <a href="assets/Resume.pdf" class="btn-primary" style="padding: 0.45rem 1rem; font-size: 0.82rem; margin-left: 0.25rem;" download>
+          <span>Resume ↗</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ SUBPAGE HERO ═══ -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="subpage-badge">Engineering Services &amp; Architecture</div>
+      <h1 class="subpage-title">Technical Capabilities &amp; <br><span class="editorial-serif">Enterprise</span> Solutions.</h1>
+      <p class="subpage-desc">
+        Bridging mathematical theory and hardware physics. Whether designing a 60Hz digital twin in NVIDIA Isaac Sim, architecting autonomous multi-agent nervous systems, or optimizing edge inference on Jetson boards, every solution is built for deterministic reliability.
+      </p>
+
+      <!-- Solutions Capability Badges -->
+      <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.75rem;">
+        <span class="card-tag" style="background: rgba(180, 83, 9, 0.1); color: var(--gold-primary); font-size: 0.85rem; padding: 0.4rem 0.85rem;">Embodied AI &amp; Kinematics</span>
+        <span class="card-tag" style="background: rgba(37, 99, 235, 0.1); color: var(--blue-accent); font-size: 0.85rem; padding: 0.4rem 0.85rem;">Digital Twins (Isaac Sim)</span>
+        <span class="card-tag" style="background: rgba(22, 163, 74, 0.1); color: #16a34a; font-size: 0.85rem; padding: 0.4rem 0.85rem;">Multi-Agent Nervous Systems</span>
+        <span class="card-tag" style="background: rgba(139, 92, 246, 0.1); color: #8b5cf6; font-size: 0.85rem; padding: 0.4rem 0.85rem;">Deep Reinforcement Learning</span>
+        <span class="card-tag" style="background: rgba(100, 116, 139, 0.1); color: var(--text-heading); font-size: 0.85rem; padding: 0.4rem 0.85rem;">High-Availability IoT &amp; SaaS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SOLUTIONS OFFERED GRID ═══ -->
+  <section class="section" style="padding-top: 2rem;">
+    <div class="container">
+      <div class="solutions-grid">
+
+        <!-- Solution 1: Industrial Robotics & Digital Twins -->
+        <div class="solution-card">
+          <div class="solution-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="solution-title">Industrial Robotics &amp; Isaac Sim Digital Twins</h3>
+          <p class="solution-desc">
+            Complete physical and virtual synchronization for industrial manipulators and humanoids. I design kinematic chains, Denavit-Hartenberg matrices, MoveIt 2 trajectory planners, and sub-16ms telemetry between physical hardware and NVIDIA Isaac Sim.
+          </p>
+          <ul class="solution-features">
+            <li>ROS2 Humble &amp; MoveIt 2 trajectory planning</li>
+            <li>Universal Robots UR5e &amp; custom 6-DOF manipulators</li>
+            <li>NVIDIA Isaac Sim &amp; Unity 6 high-fidelity twin synchronization</li>
+            <li>Custom 60+ Hz UDP/WebSockets telemetry protocols</li>
+            <li>Collision-free path generation &amp; singularity damping</li>
+          </ul>
+        </div>
+
+        <!-- Solution 2: Embodied AI & Natural Language to Servo Actuation -->
+        <div class="solution-card">
+          <div class="solution-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3 class="solution-title">Embodied AI &amp; Natural Language Kinematics</h3>
+          <p class="solution-desc">
+            Translating human intention into physical motion. I build full speech-to-intent-to-kinematics pipelines, pairing local quantized LLMs with spatial vision models to let machines comprehend voice instructions and execute deterministic manipulation tasks.
+          </p>
+          <ul class="solution-features">
+            <li>Local quantized LLM inference (Qwen 4B, DeepSeek, Llama-3)</li>
+            <li>Acoustic ingestion with Indic multilingual phoneme parsing</li>
+            <li>Spatial vision &amp; 3D coordinate bounding boxes (YOLOv8 + Depth)</li>
+            <li>Real-time intent parsing into structured ROS2 action goals</li>
+            <li>Zero-latency on-device processing without cloud dependency</li>
+          </ul>
+        </div>
+
+        <!-- Solution 3: Multi-Agent Neural Swarms & Genetic Self-Learning -->
+        <div class="solution-card">
+          <div class="solution-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3 class="solution-title">Multi-Agent Nervous Systems &amp; Genetic Tuning</h3>
+          <p class="solution-desc">
+            Autonomous multi-agent architectures that think, debate, execute, and self-improve. Built on specialized role-segregated agents (Oracle, Researcher, Strategist, Sniper) with vector persistence and genetic mutation loops that evolve prompts over time.
+          </p>
+          <ul class="solution-features">
+            <li>Specialized 6-agent role orchestration &amp; asynchronous message bus</li>
+            <li>Multi-model blending (Gemini 2.5 Flash, DeepSeek-V3 via OpenRouter)</li>
+            <li>Supabase pgvector persistent memory &amp; state checkpoints</li>
+            <li>4-Pillar Genetic Evolution Engine (Angle, Signal, Timing, Quality)</li>
+            <li>Autonomous hypothesis generation and validation loops</li>
+          </ul>
+        </div>
+
+        <!-- Solution 4: Deep Reinforcement Learning & Autonomous Flight -->
+        <div class="solution-card">
+          <div class="solution-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          </div>
+          <h3 class="solution-title">Deep Reinforcement Learning &amp; Autonomous Flight</h3>
+          <p class="solution-desc">
+            Training agents to master complex continuous control spaces and navigate unstructured 3D environments without GPS or prior maps, using simulated physics environments and sample-efficient RL algorithms.
+          </p>
+          <ul class="solution-features">
+            <li>Double Deep Q-Networks (DDQN) &amp; PPO for continuous action spaces</li>
+            <li>Prioritized Experience Replay (PER) &amp; Hindsight Experience Replay (HER)</li>
+            <li>Microsoft AirSim &amp; Unreal Engine 4/5 drone simulation corridors</li>
+            <li>Simulated forward LIDAR raycasting for real-time obstacle evasion</li>
+            <li>Sim-to-Real policy transfer techniques with domain randomization</li>
+          </ul>
+        </div>
+
+        <!-- Solution 5: High-Reliability Edge IoT & Agricultural Chambers -->
+        <div class="solution-card">
+          <div class="solution-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="solution-title">Edge IoT, Closed-Loop PID &amp; Precision Ag</h3>
+          <p class="solution-desc">
+            Full-stack hardware engineering for mission-critical environmental control. From custom ESP32 firmware and Sensirion NDIR sensor calibration to closed-loop Vapor Pressure Deficit (VPD) regulation and cloud telemetry.
+          </p>
+          <ul class="solution-features">
+            <li>Dual ESP32-WROOM master-worker SPIFFS edge mesh</li>
+            <li>Sensirion SHT40 &amp; SCD40 NDIR real-time gas calibration</li>
+            <li>Ultrasonic fogging &amp; ceramic thermal PID modulation</li>
+            <li>React Native iOS/Android apps with Supabase Realtime synchronization</li>
+            <li>100% offline survivability with local flash caching</li>
+          </ul>
+        </div>
+
+        <!-- Solution 6: Institutional SaaS & Concurrency Architecture -->
+        <div class="solution-card">
+          <div class="solution-icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="solution-title">High-Throughput SaaS &amp; Distributed Concurrency</h3>
+          <p class="solution-desc">
+            Production web platforms built to handle intense bursts of physical and digital transactions without deadlocks or race conditions. Proven with MessMaster Pro handling 1,200+ daily dining scans.
+          </p>
+          <ul class="solution-features">
+            <li>Multi-tenant PostgreSQL database schemas with connection pooling</li>
+            <li>Redis 7 distributed redlocks for atomic double-spend prevention</li>
+            <li>Sub-10ms QR &amp; RFID token validation under 200+ scans/min</li>
+            <li>Predictive waste minimization forecasting algorithms</li>
+            <li>Automated daily accounting ledgers &amp; Docker containerization</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 4-STAGE ENGINEERING DELIVERY METHODOLOGY ═══ -->
+  <section class="section" style="background: var(--bg-surface); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ENGINEERING DISCIPLINE</span>
+        <h2 class="section-title">The 4-Stage Delivery Lifecycle.</h2>
+        <p class="section-subtitle">
+          How complex robotics and intelligence systems progress from mathematical formulation to verified production deployment.
+        </p>
+      </div>
+
+      <div class="methodology-grid">
+        <div class="methodology-card">
+          <div class="step-num">01</div>
+          <h4 class="step-title">Kinematic &amp; Mathematical Formulation</h4>
+          <p class="step-desc">
+            Rigorous drafting of coordinate transformations, Denavit-Hartenberg frames, loss functions, state spaces, and hardware constraint limits.
+          </p>
+        </div>
+
+        <div class="methodology-card">
+          <div class="step-num">02</div>
+          <h4 class="step-title">Physics Simulation &amp; Digital Twin Validation</h4>
+          <p class="step-desc">
+            Validating collision meshes, sensor latencies, and RL policies in NVIDIA Isaac Sim, AirSim, and WebGL before touching physical metal.
+          </p>
+        </div>
+
+        <div class="methodology-card">
+          <div class="step-num">03</div>
+          <h4 class="step-title">Hardware-in-the-Loop Integration</h4>
+          <p class="step-desc">
+            Flashing bus servos, wiring RS-485 and CAN buses, testing real-time RTOS loops, and verifying sub-16ms telemetry synchronization.
+          </p>
+        </div>
+
+        <div class="methodology-card">
+          <div class="step-num">04</div>
+          <h4 class="step-title">Production Stress &amp; Failsafe Hardening</h4>
+          <p class="step-desc">
+            Running corner-case fault injection, emergency e-stop procedures, offline network caching, and end-user ergonomic validation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DIRECT CONSULTING & ENGAGEMENT CONTACT ═══ -->
+  <section class="section" id="contact">
+    <div class="container" style="max-width: 800px;">
+      <div class="section-header" style="text-align: center;">
+        <span class="section-tag">INITIATE COLLABORATION</span>
+        <h2 class="section-title">Engage on an Engineering Challenge.</h2>
+        <p class="section-subtitle">
+          Available for specialized engineering contracts, robotics simulation pipelines, embodied AI architectures, and technical advisory.
+        </p>
+      </div>
+
+      <div class="bento-card" style="padding: 2.5rem; background: var(--bg-card);">
+        <form id="contactForm" onsubmit="event.preventDefault(); window.location.href='mailto:surajsurve02022@gmail.com?subject=Engineering%20Inquiry%20via%20Portfolio&body=' + encodeURIComponent(document.getElementById('inquiryMsg').value);">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 1.25rem;">
+            <div>
+              <label style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-heading); margin-bottom: 0.35rem;">YOUR NAME</label>
+              <input type="text" required placeholder="Dr. / Eng. Jane Doe" style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-surface); color: var(--text-heading); font-family: 'Inter', sans-serif;">
+            </div>
+            <div>
+              <label style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-heading); margin-bottom: 0.35rem;">WORK EMAIL</label>
+              <input type="email" required placeholder="jane@organization.com" style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-surface); color: var(--text-heading); font-family: 'Inter', sans-serif;">
+            </div>
+          </div>
+
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-heading); margin-bottom: 0.35rem;">ENGINEERING DOMAIN</label>
+            <select style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-surface); color: var(--text-heading); font-family: 'Inter', sans-serif;">
+              <option>Industrial Robotics &amp; Isaac Sim Digital Twin</option>
+              <option>Embodied AI &amp; Voice-to-Kinematics Pipeline</option>
+              <option>Multi-Agent Swarm &amp; Autonomous Intelligence</option>
+              <option>Reinforcement Learning &amp; Drone Flight Control</option>
+              <option>Custom Hardware IoT / Commercial Agriculture</option>
+              <option>Full-Time Technical Role / Research Fellowship</option>
+            </select>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <label style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-heading); margin-bottom: 0.35rem;">PROJECT BRIEF &amp; OBJECTIVES</label>
+            <textarea id="inquiryMsg" rows="4" required placeholder="Describe the technical constraints, target hardware, and timeline..." style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-surface); color: var(--text-heading); font-family: 'Inter', sans-serif; resize: vertical;"></textarea>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div style="font-size: 0.8rem; color: var(--text-muted);">
+              Direct Email: <a href="mailto:surajsurve02022@gmail.com" style="color: var(--gold-primary); font-weight: 600;">surajsurve02022@gmail.com</a>
+            </div>
+            <button type="submit" class="btn-primary" style="padding: 0.75rem 1.75rem; font-size: 0.92rem;">
+              <span>Transmit Engineering Brief ↗</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">SURAJ<span>.SURVE</span></div>
+          <p class="footer-tagline">
+            GATE DA Qualified AI &amp; Robotics Engineer · B.Tech AI &amp; DS @ MMCOE Pune.<br>
+            Bridging cognitive artificial intelligence down to physical kinematics.
+          </p>
+        </div>
+        <div class="footer-links-group">
+          <a href="https://github.com/surajsurve4511" target="_blank" class="footer-link">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" class="footer-link">LinkedIn ↗</a>
+          <a href="mailto:surajsurve02022@gmail.com" class="footer-link">surajsurve02022@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; 2026 Suraj Prakash Surve. All technical schematics &amp; systems engineered with verified rigor.
+        </div>
+        <div class="footer-badge">
+          <span>● SYSTEM ONLINE // 60Hz</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ COMMAND PALETTE MODAL (⌘K) ═══ -->
+  <div class="cmd-palette-backdrop" id="cmdPaletteBackdrop">
+    <div class="cmd-palette">
+      <div class="cmd-input-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--text-muted);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" class="cmd-input" id="cmdInput" placeholder="Type a command, project, or page..." autocomplete="off">
+        <span class="kbd-badge">ESC to close</span>
+      </div>
+      <div class="cmd-results" id="cmdResults">
+        <div class="cmd-group-title">Pages</div>
+        <div class="cmd-item" data-action="nav:index.html"><span>Executive Overview</span><span class="cmd-item-shortcut">Home</span></div>
+        <div class="cmd-item" data-action="nav:projects.html"><span>Projects &amp; 3D Simulators</span><span class="cmd-item-shortcut">Simulators</span></div>
+        <div class="cmd-item" data-action="nav:products.html"><span>Shipped Software Products</span><span class="cmd-item-shortcut">Products</span></div>
+        <div class="cmd-item" data-action="nav:solutions.html"><span>Engineering Solutions Offered</span><span class="cmd-item-shortcut">Solutions</span></div>
+        <div class="cmd-item" data-action="nav:credentials.html"><span>GATE DA National Credential</span><span class="cmd-item-shortcut">Credentials</span></div>
+        <div class="cmd-group-title">Interactive 3D Simulators &amp; Systems</div>
+        <div class="cmd-item" data-action="nav:projects.html#robotics"><span>6-DOF Industrial Arm 3D Simulator (UR5e)</span><span class="cmd-item-shortcut">WebGL</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#agents"><span>Thinking Organism 6-Agent Nervous System</span><span class="cmd-item-shortcut">Multi-Agent</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#rl"><span>AirSim UAV Drone Flight Simulator (Double DQN)</span><span class="cmd-item-shortcut">RL Deep</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#agrismart"><span>AgriSmart Sensor Telemetry &amp; VPD Simulator</span><span class="cmd-item-shortcut">IoT Mesh</span></div>
+        <div class="cmd-item" data-action="nav:products.html#growbox"><span>GrowBox AI Plant Pathology (1K+ Users)</span><span class="cmd-item-shortcut">FMCIII</span></div>
+        <div class="cmd-item" data-action="nav:products.html#messmaster"><span>MessMaster Pro Institutional SaaS</span><span class="cmd-item-shortcut">PostgreSQL</span></div>
+        <div class="cmd-group-title">Actions &amp; Social</div>
+        <div class="cmd-item" data-action="download-resume"><span>Download Verified Resume PDF</span><span class="cmd-item-shortcut">PDF ↗</span></div>
+        <div class="cmd-item" data-action="copy-email"><span>Copy Direct Email Address</span><span class="cmd-item-shortcut">Clipboard</span></div>
+        <div class="cmd-item" data-action="toggle-theme"><span>Toggle Obsidian Dark / Light Theme</span><span class="cmd-item-shortcut">Theme</span></div>
+        <div class="cmd-item" data-action="open-github"><span>Open GitHub Profile (@surajsurve4511)</span><span class="cmd-item-shortcut">GitHub ↗</span></div>
+        <div class="cmd-item" data-action="open-linkedin"><span>Open LinkedIn Network</span><span class="cmd-item-shortcut">LinkedIn ↗</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

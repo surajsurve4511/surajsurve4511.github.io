@@ -1,716 +1,684 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Suraj Surve | GATE DA Qualified · AI &amp; Robotics Architect</title>
-  <meta name="description" content="GATE DA Qualified AI & Robotics Engineer. Building intelligent systems — from MANAS humanoid robots to RAG-powered LLM pipelines, production mobile apps, and cloud robotics platforms. 32+ projects, 1K+ live users.">
-  <meta name="keywords" content="Suraj Surve, GATE DA Qualified, AI Engineer, Robotics Engineer, Machine Learning, ROS2, Digital Twin, MANAS Humanoid, Flutter Developer, RAG, LLM, GATE DA, MMCOE Pune, Deep Reinforcement Learning, YOLO, Gemini API">
-  <meta property="og:title" content="Suraj Surve | GATE DA Qualified · AI &amp; Robotics Architect">
-  <meta property="og:description" content="GATE DA Qualified — Architecting Intelligent Systems. From natural language to physical kinematics. 32+ production systems.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://surajsurve4511.github.io">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Suraj Surve | GATE DA Qualified · AI &amp; Robotics Architect">
+  <title>Suraj Prakash Surve · AI &amp; Robotics Engineer · GATE DA Qualified</title>
+  <meta name="description" content="Executive portfolio of Suraj Prakash Surve — GATE DA Qualified AI &amp; Robotics Engineer. Bridging cognitive artificial intelligence down to physical kinematics, industrial digital twins, and autonomous swarms.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<!-- ═══ BOOT SEQUENCE OVERLAY ═══ -->
-<div class="boot-overlay" id="bootOverlay">
-  <div class="boot-terminal">
-    <div class="boot-lines" id="bootLines"></div>
-    <div class="boot-cursor">_</div>
-  </div>
-</div>
-
-<!-- ═══ SCROLL PROGRESS BAR ═══ -->
-<div class="progress-bar" id="progressBar"></div>
-
-<!-- ═══ CUSTOM CURSOR ═══ -->
-<div class="custom-cursor" id="cursor"></div>
-<div class="custom-cursor-dot" id="cursorDot"></div>
-
-<!-- ═══ CRT SCANLINE OVERLAY ═══ -->
-<div class="scanline"></div>
-
-<!-- ═══ NAVIGATION WITH TOP CREDENTIAL BAR ═══ -->
-<nav class="nav" id="nav">
-  <div class="top-announcement-bar">
-    <div class="top-announcement-inner">
-      <div class="top-announcement-left">
-        <span class="top-pulse-beacon"></span>
-        <span class="top-tag">NATIONAL CREDENTIAL</span>
-        <span class="top-text"><strong>GATE DA QUALIFIED</strong> // Data Science &amp; Artificial Intelligence (IIT Conducted)</span>
+  <!-- ═══ UNIFIED TOP NAVIGATION HEADER ═══ -->
+  <header class="top-header" id="topHeader">
+    <div class="container top-header-inner">
+      <div class="brand-group">
+        <a href="index.html" class="brand-logo">
+          SURAJ<span>.SURVE</span>
+        </a>
+        <a href="credentials.html" class="nav-cred-pill" title="View National Credential">
+          <span class="pill-dot"></span>
+          <span>GATE DA QUALIFIED</span>
+        </a>
       </div>
-      <a href="#credentials" class="top-action-link">Verified Score &amp; Details →</a>
-    </div>
-  </div>
-  <div class="nav-inner">
-    <a href="#" class="nav-logo">
-      S<span>.</span>SURVE
-      <span class="nav-gate-chip">GATE DA</span>
-    </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#systems" class="active">SYSTEMS</a></li>
-      <li><a href="#engine">ENGINE</a></li>
-      <li><a href="#deployments">LOG</a></li>
-      <li><a href="#credentials">CREDS</a></li>
-      <li><a href="#transmission">LINK</a></li>
-    </ul>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-      <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-      <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-    </button>
-    <button class="nav-mobile" id="navToggle" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
 
-<!-- ═══ HERO — COMMAND CENTER ═══ -->
-<section class="hero" id="hero">
-  <canvas class="particle-canvas" id="particleCanvas"></canvas>
-  <div class="hero-gradient"></div>
-  <div class="hero-gradient-2"></div>
-  <div class="container hero-content">
-    <div class="hero-layout">
-      <div class="hero-text">
-        <div class="hero-badge-elite">
-          <span class="badge-radar"></span>
-          <span class="badge-lead">GATE DA QUALIFIED</span>
-          <span class="badge-separator">/</span>
-          <span class="badge-sub">DATA SCIENCE &amp; AI · IIT CONDUCTED</span>
-        </div>
-        <p class="hero-hook">Architecting Intelligent Systems.</p>
-        <h1 class="hero-name"><span class="glitch" data-text="Suraj Surve">Suraj Surve</span><span class="glow-text">.</span></h1>
-        <div class="hero-typewriter" id="typewriter"><span class="cursor"></span></div>
-        <p class="hero-desc">From a full-body <strong>MANAS humanoid robot</strong> with ROS2 + Isaac Sim digital twin, to a 6-DOF robotic arm with a natural language Brain Node, production Flutter apps serving <strong>1K+ real users</strong>, and enterprise SaaS platforms — I engineer full-stack intelligent systems end to end.</p>
-        <div class="hero-stats">
-          <div class="hero-stat stat-highlight">
-            <div class="hero-stat-value"><span class="stat-badge-gate">GATE DA</span></div>
-            <div class="hero-stat-label">National Qualified</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value" data-count="1000">0</div>
-            <div class="hero-stat-label">Live Users</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value" data-count="32">0</div>
-            <div class="hero-stat-label">Systems Built</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value" data-count="3">0</div>
-            <div class="hero-stat-label">Active Roles</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value" data-count="21">0</div>
-            <div class="hero-stat-label">Certifications</div>
-          </div>
-        </div>
-        <div class="hero-ctas">
-          <a href="#systems" class="btn-primary">View Systems Built →</a>
-          <a href="assets/Resume.pdf" class="btn-secondary" download>Download Resume</a>
-        </div>
-      </div>
-      <div class="hero-photo-wrap">
-        <div class="hero-photo-ring"></div>
-        <img src="assets/profile.jpeg" alt="Suraj Surve" class="hero-photo" loading="eager">
-        <div class="hero-photo-status">
-          <span class="photo-pulse-dot"></span>
-          <span>GATE DA QUALIFIED // 60Hz</span>
-        </div>
+      <nav>
+        <ul class="nav-menu" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="projects.html">Projects &amp; Simulators</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="credentials.html">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="sfx-toggle-btn" id="sfxToggleBtn" aria-label="Toggle SFX" title="Mechanical Sound Effects">
+          <span class="sfx-indicator-dot"></span>
+          <span id="sfxLabel">SFX: OFF</span>
+        </button>
+        <button class="btn-cmd" id="cmdTriggerBtn" aria-label="Open Command Palette" title="Command Palette (⌘K)">
+          <span>Search</span>
+          <span class="kbd-badge">⌘K</span>
+        </button>
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme" title="Toggle Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+        </button>
+        <a href="assets/Resume.pdf" class="btn-primary" style="padding: 0.45rem 1rem; font-size: 0.82rem; margin-left: 0.25rem;" download>
+          <span>Resume ↗</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
-  </div>
-  <div class="hero-scroll"><span>SCROLL</span><div class="hero-scroll-line"></div></div>
-</section>
+  </header>
 
-<!-- ═══ SYSTEMS BUILT — TIER 1 CASE STUDIES ═══ -->
-<section class="section" id="systems">
-  <div class="container">
-    <div class="reveal"><span class="section-label">Systems Built</span></div>
-    <h2 class="section-title reveal">Production systems, not classroom experiments<span class="glow-text">.</span></h2>
-    <p class="section-sub reveal">Each project is deployed, quantified, and engineering-first. 32+ systems across robotics, AI, and full-stack.</p>
-
-    <div class="project-filters reveal">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="robotics">Robotics</button>
-      <button class="filter-btn" data-filter="ai">AI/ML</button>
-      <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
-      <button class="filter-btn" data-filter="genai">Generative AI</button>
-      <button class="filter-btn" data-filter="mobile">Mobile</button>
-      <button class="filter-btn" data-filter="rl">Reinforcement Learning</button>
-      <button class="filter-btn" data-filter="saas">SaaS</button>
-    </div>
-
-    <div class="projects-grid">
-
-      <!-- ── CASE STUDY 1: MANAS Humanoid ── -->
-      <article class="case-study holo-card reveal" data-tags="robotics ai genai">
-        <div class="holo-border"></div>
-        <div class="case-study-header">
-          <h3 class="case-study-title">MANAS Humanoid — Full-Body Robot with LLM Cognition &amp; Digital Twin</h3>
-          <span class="case-study-status status-live">● ACTIVE</span>
-        </div>
-        <div class="case-study-tags">
-          <span class="case-study-tag">Robotics</span><span class="case-study-tag">AI/ML</span>
-          <span class="case-study-tag">Generative AI</span><span class="case-study-tag">Hardware</span><span class="case-study-tag">Digital Twin</span>
-        </div>
-        <p class="case-study-hook">Building classroom robots is standard. Building a <strong>full-body humanoid</strong> that processes Indic speech → reasons through a <strong>Qwen 4B LLM</strong> → executes autonomous tasks while maintaining a <strong>bidirectional Isaac Sim digital twin</strong> across 70 links is an architectural nightmare. Here is how MANAS was born.</p>
-
-        <div class="bottleneck">
-          <div class="bottleneck-label radar-pulse">⚠ Bottleneck 01 — Human-Robot Interaction at Scale</div>
-          <h4 class="bottleneck-title">Humanoid robots need to understand natural language in Indian regional languages.</h4>
-          <p class="bottleneck-problem"><strong>The Problem:</strong> Standard speech-to-text fails with Indian accents and regional dialects. The robot needs to understand intent, reason, and respond naturally.</p>
-          <p class="bottleneck-solution"><strong>The Engine:</strong> Full HRI pipeline: Indic STT → Qwen 4B LLM (running locally via GGUF) for intent extraction and reasoning → Natural TTS response. The robot autonomously plans and executes tasks in showroom and university environments.</p>
+  <!-- ═══ EXECUTIVE HERO SECTION ═══ -->
+  <section class="hero-section">
+    <canvas id="kinematicHeroCanvas" class="hero-kinematics-canvas" aria-hidden="true"></canvas>
+    <div class="container hero-grid">
+      
+      <!-- Left Column: Typography & Philosophy -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="status-indicator"></span>
+          <span>AVAILABLE FOR EMBODIED AI &amp; ROBOTICS CONTRACTS // Q4 2026</span>
         </div>
 
-        <div class="bottleneck">
-          <div class="bottleneck-label radar-pulse">⚠ Bottleneck 02 — 70-Link Kinematic Synchronization</div>
-          <h4 class="bottleneck-title">Simulating 70 links in real-time across ROS2 and Unity is computationally explosive.</h4>
-          <p class="bottleneck-problem"><strong>The Problem:</strong> The MANAS upper body has 70 links, 69 joints (54 moving), requiring bidirectional state sync between the physical robot, ROS2, and the Unity 6 visualization studio.</p>
-          <p class="bottleneck-solution"><strong>The Engine:</strong> High-throughput 60+ Hz UDP telemetry schema v2.0 bridging ROS2 ↔ Unity 6. TwinPhi studio with 26 independent drive sliders, 28 mimic joints, and 16 preset conversational gestures.</p>
-        </div>
+        <h1 class="hero-title">
+          Bridging Cognitive Intelligence Down to <br>
+          <span class="hero-title-accent">Physical Kinematics.</span>
+        </h1>
 
-        <div class="bottleneck">
-          <div class="bottleneck-label radar-pulse">⚠ Bottleneck 03 — Multi-Camera Motion Capture</div>
-          <h4 class="bottleneck-title">Optical tracking collapses when the arm is fully extended (collinear singularity).</h4>
-          <p class="bottleneck-problem"><strong>The Problem:</strong> SVD DLT triangulation across calibrated camera arrays breaks when shoulder-elbow-wrist become collinear — exactly the pose most needed for pointing gestures.</p>
-          <p class="bottleneck-solution"><strong>The Engine:</strong> Decoupled optical-inertial swing-twist filter: optical rays determine arm pointing vector, BNO085 IMU quaternions resolve axial roll/twist. Separate concerns, eliminate singularity.</p>
-        </div>
-
-        <div class="tech-block">
-          <div class="tech-block-title">// execution stack</div>
-          <div class="tech-line"><span>Hardware:</span>  Full-body humanoid frame · BNO085/MPU-6050 IMUs · Multi-camera array</div>
-          <div class="tech-line"><span>Software:</span>  ROS2 Humble · NVIDIA Isaac Sim · MoveIt 2 · Qwen 4B LLM (GGUF)</div>
-          <div class="tech-line"><span>Studio:</span>    Unity 6 (TwinPhi) · 70-link rig · 16 conversational gestures · 30Hz recorder</div>
-          <div class="tech-line"><span>Vision:</span>    MediaPipe · OpenCV · SVD DLT 3D triangulation · DBSCAN point clouds</div>
-          <div class="tech-line"><span>Network:</span>   60+ Hz UDP telemetry · Python-C# bridge</div>
-          <div class="tech-line source-private" style="margin-top:.8rem;"><span>Source:</span>  🔒 Proprietary — M CAD Solutions · <a href="mailto:surajsurve02022@gmail.com" style="color:var(--cyan);opacity:.7;">Request demo access</a></div>
-        </div>
-      </article>
-
-      <!-- ── CASE STUDY 2: 6-DOF Robotic Arm ── -->
-      <article class="case-study holo-card reveal" data-tags="robotics ai genai">
-        <div class="holo-border"></div>
-        <div class="case-study-header">
-          <h3 class="case-study-title">6-DOF AI Robotic Arm — Bridging LLM Intent with Physical Kinematics</h3>
-          <span class="case-study-status status-live">● ACTIVE</span>
-        </div>
-        <div class="case-study-tags">
-          <span class="case-study-tag">Robotics</span><span class="case-study-tag">AI/ML</span>
-          <span class="case-study-tag">Generative AI</span><span class="case-study-tag">Hardware</span>
-        </div>
-        <p class="case-study-hook">"Pick the red cube" — translating plain English into <strong>sub-centimeter, collision-free physical movement</strong> while maintaining a real-time Digital Twin is the bridge between <strong>natural language hallucination</strong> and <strong>precise physical kinematics</strong>.</p>
-
-        <div class="bottleneck">
-          <div class="bottleneck-label radar-pulse">⚠ Bottleneck 01 — The Translation Gap</div>
-          <h4 class="bottleneck-title">LLMs generate text. Servo motors require joint angles.</h4>
-          <p class="bottleneck-problem"><strong>The Problem:</strong> No native path from a language model's probabilistic output to deterministic joint-angle commands.</p>
-          <p class="bottleneck-solution"><strong>The Engine:</strong> "Brain Node" — Ollama LLM extracts intent → YOLO World detects object in live feed → 3D coordinates computed → MoveIt calculates inverse kinematics + collision-free trajectory → physical execution.</p>
-        </div>
-
-        <div class="bottleneck">
-          <div class="bottleneck-label radar-pulse">⚠ Bottleneck 02 — Sim-to-Real Synchronization</div>
-          <h4 class="bottleneck-title">Untested AI code destroys ₹8,000+ servo motors.</h4>
-          <p class="bottleneck-problem"><strong>The Problem:</strong> Testing experimental algorithms on physical hardware risks burning out expensive servos.</p>
-          <p class="bottleneck-solution"><strong>The Engine:</strong> Bidirectional Digital Twin using Gazebo. Every physical movement mirrors in simulation. Every algorithm validated in Twin before deployment to ESP32/Arduino controllers.</p>
-        </div>
-
-        <div class="tech-block">
-          <div class="tech-block-title">// execution stack</div>
-          <div class="tech-line"><span>Hardware:</span>  3D-printed 6-DOF arm · Bus servo motors · Raspberry Pi · ESP32 · Dual cameras</div>
-          <div class="tech-line"><span>Software:</span>  ROS2 · MoveIt · Gazebo · YOLO (Nano/Standard/World) · Ollama LLM</div>
-          <div class="tech-line"><span>Cloud:</span>     AWS IoT Core (multi-robot telemetry streaming)</div>
-          <div class="tech-line"><span>Interface:</span> Flutter mobile app · Kinesthetic teach-by-demonstration · PX4 controller</div>
-          <div class="tech-line source-private" style="margin-top:.8rem;"><span>Source:</span>  🔒 Proprietary — M CAD Solutions · <a href="mailto:surajsurve02022@gmail.com" style="color:var(--cyan);opacity:.7;">Request demo</a></div>
-        </div>
-      </article>
-
-      <!-- ── CASE STUDY 3: GrowBox ── -->
-      <article class="case-study holo-card reveal" data-tags="mobile fullstack genai ai">
-        <div class="holo-border"></div>
-        <div class="case-study-header">
-          <h3 class="case-study-title">GrowBox — Shipping AI to 1K+ Real Users on the Play Store</h3>
-          <span class="case-study-status status-live">● LIVE</span>
-        </div>
-        <div class="case-study-tags">
-          <span class="case-study-tag">Mobile</span><span class="case-study-tag">Full-Stack</span>
-          <span class="case-study-tag">Generative AI</span><span class="case-study-tag">Production</span>
-        </div>
-        <p class="case-study-hook">A solo-built, cross-platform smart gardening companion with <strong>AI plant disease diagnosis</strong>, gamification, payments, and a full admin dashboard. Not a tutorial project — a <strong>production system serving real users</strong>, with real money flowing through it.</p>
-
-        <div class="metrics-row">
-          <div class="metric"><div class="metric-val" data-count="1000">0</div><div class="metric-label">Users</div></div>
-          <div class="metric"><div class="metric-val" data-count="429">0</div><div class="metric-label">AI Diagnoses</div></div>
-          <div class="metric"><div class="metric-val" data-count="216">0</div><div class="metric-label">Active Gardens</div></div>
-          <div class="metric"><div class="metric-val" data-count="15">0</div><div class="metric-label">DB Tables</div></div>
-          <div class="metric"><div class="metric-val" data-count="13">0</div><div class="metric-label">Admin Modules</div></div>
-        </div>
-
-        <div class="bottleneck">
-          <div class="bottleneck-label radar-pulse">⚠ Bottleneck — Apple Guideline 5.1.1 + API Key Security</div>
-          <h4 class="bottleneck-title">Full account deletion across 10+ tables. Zero secrets in APK.</h4>
-          <p class="bottleneck-solution"><strong>The Engine:</strong> 13-step cascading deletion with PL/pgSQL security-definer RPC. All API keys in Supabase <code>app_config</code> table, fetched at runtime behind RLS — zero secrets in build artifact.</p>
-        </div>
-
-        <div class="tech-block">
-          <div class="tech-block-title">// execution stack</div>
-          <div class="tech-line"><span>Mobile:</span>   Flutter 3.x · Dart 3.10 · 20 screens · 16 service classes</div>
-          <div class="tech-line"><span>Backend:</span>  Supabase (Auth · PostgreSQL · Edge Functions · RLS · Realtime)</div>
-          <div class="tech-line"><span>Admin:</span>    Next.js 16 · React 19 · Recharts · Server Actions · 30s auto-refresh</div>
-          <div class="tech-line"><span>AI:</span>       Google Gemini 2.5 Flash-Lite Vision · PlantNet API</div>
-          <div class="tech-line"><span>CI/CD:</span>    GitLab CI (4-stage) · Fastlane → Play Store</div>
-        </div>
-      </article>
-
-      <!-- ── CASE STUDY 4: MessMaster Pro ── -->
-      <article class="case-study holo-card reveal" data-tags="fullstack saas">
-        <div class="holo-border"></div>
-        <div class="case-study-header">
-          <h3 class="case-study-title">MessMaster Pro — Atomic Transactions Across 36 Database Tables</h3>
-          <span class="case-study-status status-dev">● IN DEV</span>
-        </div>
-        <div class="case-study-tags">
-          <span class="case-study-tag">Full-Stack</span><span class="case-study-tag">SaaS</span><span class="case-study-tag">Backend</span>
-        </div>
-        <p class="case-study-hook">Enterprise-grade, multi-tenant SaaS for hospitality operations. The challenge: a <strong>Recipe Engine</strong> that atomically deducts inventory on every POS order across a <strong>36-table relational schema</strong> — with zero data leakage between tenant organizations.</p>
-
-        <div class="metrics-row">
-          <div class="metric"><div class="metric-val" data-count="31">0</div><div class="metric-label">Pages</div></div>
-          <div class="metric"><div class="metric-val" data-count="21">0</div><div class="metric-label">API Modules</div></div>
-          <div class="metric"><div class="metric-val" data-count="36">0</div><div class="metric-label">DB Tables</div></div>
-          <div class="metric"><div class="metric-val" data-count="13">0</div><div class="metric-label">Migrations</div></div>
-        </div>
-
-        <div class="bottleneck">
-          <div class="bottleneck-label radar-pulse">⚠ Bottleneck — Atomic Deduction + Multi-Tenant Isolation</div>
-          <h4 class="bottleneck-title">Every POS order must deduct ingredients without partial failures. Zero cross-org leakage.</h4>
-          <p class="bottleneck-solution"><strong>The Engine:</strong> Query <code>dish_ingredients</code> → compute <code>qty_per_portion × order_qty</code> → batch-update <code>mess_inventory</code> → insert to <code>inventory_txns</code> — all within <code>BEGIN/COMMIT/ROLLBACK</code>. JWT-scoped <code>org_id</code> filtering across all 21 route modules.</p>
-        </div>
-
-        <div class="tech-block">
-          <div class="tech-block-title">// execution stack</div>
-          <div class="tech-line"><span>Frontend:</span> React 19 · TypeScript · Vite 7 · Zustand · TanStack Query</div>
-          <div class="tech-line"><span>Backend:</span>  Node.js · Express · PostgreSQL · JWT · Pino · PDFKit</div>
-          <div class="tech-line"><span>Realtime:</span> Supabase Realtime (KDS tickets · order state machine)</div>
-          <div class="tech-line"><span>Security:</span> bcrypt (12 rounds) · RLS · express-rate-limit</div>
-        </div>
-      </article>
-    </div>
-
-    <!-- ── TIER 2: MEDIUM PROJECT CARDS ── -->
-    <div class="medium-projects">
-      <div class="project-card-md holo-card reveal" data-tags="rl robotics ai">
-        <div class="holo-border"></div>
-        <h4 class="project-card-title"><a href="https://github.com/surajsurve4511/UAV-Strategic-Deconfliction-in-Shared-Airspace" target="_blank">Autonomous Drone — Deep RL Navigation</a></h4>
-        <p class="project-card-desc">Double DQN with N-step returns, HER, and curiosity-driven exploration. Attention-based sensor fusion (9 LiDAR + 5 cameras) over 10,000+ AirSim episodes. Curriculum learning across 11 flight skill levels.</p>
-        <div class="project-card-tags"><span>PyTorch</span><span>AirSim</span><span>CUDA</span><span>Double DQN</span><span>HER</span></div>
-      </div>
-
-      <div class="project-card-md holo-card reveal" data-tags="genai fullstack ai">
-        <div class="holo-border"></div>
-        <h4 class="project-card-title"><a href="https://gitlab.com/surajsurve4511/shrushti" target="_blank">AgriSmart — RAG-Powered Farm Advisory AI</a></h4>
-        <p class="project-card-desc">Gemini 2.5 Flash grounded in real-time farm telemetry and 1,000+ localized data points. Voice-first interface in 6 regional languages (Hindi, Marathi, Tamil, Telugu, Kannada, Bengali) for low-literacy farmers.</p>
-        <div class="project-card-tags"><span>RAG</span><span>Gemini</span><span>ChromaDB</span><span>React</span><span>6 Languages</span></div>
-      </div>
-
-      <div class="project-card-md holo-card reveal" data-tags="genai ai fullstack">
-        <div class="holo-border"></div>
-        <h4 class="project-card-title">AIVA — RAG Voice Assistant with Script Execution</h4>
-        <p class="project-card-desc">Docker-containerized RAG assistant using DeepSeek Coder + ChromaDB. Ingests 10+ file formats with OCR fallback. Generates and executes Python/Bash/PowerShell scripts with built-in security sandboxing.</p>
-        <div class="project-card-tags"><span>Ollama</span><span>ChromaDB</span><span>Docker</span><span>Flask</span><span>OCR</span></div>
-      </div>
-
-      <div class="project-card-md holo-card reveal" data-tags="robotics ai">
-        <div class="holo-border"></div>
-        <h4 class="project-card-title">InMoov ROS2 — 89-Joint Humanoid with MoveIt 2</h4>
-        <p class="project-card-desc">Complete open-source ROS2 workspace for InMoov humanoid. 89 joints, dual-arm synchronized planning, 6 conversational poses (wave, handshake, think, shrug), and 38 automated test cases across a 5-tier suite.</p>
-        <div class="project-card-tags"><span>ROS2</span><span>MoveIt 2</span><span>URDF/XACRO</span><span>Gazebo</span><span>38 Tests</span></div>
-      </div>
-
-      <div class="project-card-md holo-card reveal" data-tags="ai fullstack genai">
-        <div class="holo-border"></div>
-        <h4 class="project-card-title">EDITH — Iron Man JARVIS Voice Assistant</h4>
-        <p class="project-card-desc">Desktop voice assistant with an interactive holographic arc-reactor HUD rendered through Chromium. Dual-process architecture: UI + execution on one process, background hotword listener on another. System automation and Gemini API fallback.</p>
-        <div class="project-card-tags"><span>Python</span><span>Eel</span><span>Canvas HUD</span><span>Gemini</span><span>Multiprocessing</span></div>
-      </div>
-
-      <div class="project-card-md holo-card reveal" data-tags="mobile fullstack">
-        <div class="holo-border"></div>
-        <h4 class="project-card-title"><a href="https://github.com/surajsurve4511/Saheli-SIH" target="_blank">Saheli SIH — Women Safety Emergency System</a></h4>
-        <p class="project-card-desc">Smart India Hackathon women safety ecosystem. One-touch SOS with shake detection, Twilio automated telephony dispatch, and real-time WebSocket emergency console with live GPS tracking.</p>
-        <div class="project-card-tags"><span>Flutter</span><span>Firebase</span><span>Twilio</span><span>WebSockets</span><span>Google Maps</span></div>
-      </div>
-    </div>
-
-    <!-- ── TIER 3: SMALL PROJECT CARDS ── -->
-    <div class="small-projects">
-      <div class="project-card reveal" data-tags="genai ai saas">
-        <h4 class="project-card-title">Thinking Organism</h4>
-        <p class="project-card-desc">6-agent autonomous lead gen engine with evolutionary self-optimization. Biological nervous system architecture.</p>
-        <div class="project-card-tags"><span>Gemini</span><span>Supabase</span><span>Node.js</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="genai ai saas">
-        <h4 class="project-card-title"><a href="https://github.com/surajsurve4511/Ultimate-Instagram-AI-Automation" target="_blank">InstaAutomate SaaS</a></h4>
-        <p class="project-card-desc">AI Instagram marketing — Gemini trend discovery, content generation, Meta Graph API auto-publishing.</p>
-        <div class="project-card-tags"><span>FastAPI</span><span>Gemini</span><span>Meta API</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="fullstack">
-        <h4 class="project-card-title">PrintLab Pune</h4>
-        <p class="project-card-desc">3D printing marketplace with volumetric pricing algorithm, maker management, and Razorpay billing.</p>
-        <div class="project-card-tags"><span>React 19</span><span>Razorpay</span><span>Playwright</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="genai ai">
-        <h4 class="project-card-title">Statistical Inference Copilot</h4>
-        <p class="project-card-desc">Multi-agent AI stats copilot — 40+ metrics, 5 normality tests, auto-generated PPTX reports.</p>
-        <div class="project-card-tags"><span>FastAPI</span><span>R Plumber</span><span>Ollama</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="fullstack genai">
-        <h4 class="project-card-title"><a href="https://gitlab.com/surajsurve4511/gateprep" target="_blank">GATE Nexus</a></h4>
-        <p class="project-card-desc">AI exam prep — Gemini tutor, 16 years of PYQ analytics, YouTube tracking, one-click desktop deploy.</p>
-        <div class="project-card-tags"><span>React</span><span>Node.js</span><span>MySQL</span><span>Gemini</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="genai ai fullstack">
-        <h4 class="project-card-title">AI Data Scientist Copilot</h4>
-        <p class="project-card-desc">Natural language → executable statistical analysis. 90%+ intent accuracy across 7 analysis modules.</p>
-        <div class="project-card-tags"><span>Gemini</span><span>Streamlit</span><span>Pandas</span><span>SciPy</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="fullstack saas">
-        <h4 class="project-card-title">LifeSync</h4>
-        <p class="project-card-desc">AI-powered shared OS for couples — finances, chores, health, calendar sync with Supabase RLS.</p>
-        <div class="project-card-tags"><span>React</span><span>NestJS</span><span>Prisma</span><span>Supabase</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="ai fullstack">
-        <h4 class="project-card-title">UnifiedSec Framework</h4>
-        <p class="project-card-desc">Enterprise modular cybersecurity framework — 9 packages from network recon to SAST scanning.</p>
-        <div class="project-card-tags"><span>Python</span><span>Scapy</span><span>Pwntools</span><span>FastAPI</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="robotics ai">
-        <h4 class="project-card-title">TwinPhi Unity Studio</h4>
-        <p class="project-card-desc">Unity 6 simulation studio — 70-link MANAS rig, 16 gestures, 30Hz motion capture, ROS2 bridge.</p>
-        <div class="project-card-tags"><span>Unity 6</span><span>C#</span><span>ROS2 UDP</span></div>
-      </div>
-      <div class="project-card reveal" data-tags="robotics ai genai">
-        <h4 class="project-card-title">InMoov LLM Control</h4>
-        <p class="project-card-desc">Offline cognitive control — Qwen GGUF LLM parses NL commands into MoveIt trajectories with S-curve smoothing.</p>
-        <div class="project-card-tags"><span>ROS2</span><span>llama.cpp</span><span>MoveIt 2</span><span>Docker</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ THE ENGINE — SKILLS ═══ -->
-<section class="section" id="engine" style="background:var(--bg2);">
-  <div class="container">
-    <div class="reveal"><span class="section-label">The Engine</span></div>
-    <h2 class="section-title reveal">Full-stack from silicon to cloud<span class="glow-text">.</span></h2>
-    <p class="section-sub reveal">No progress bars. No self-reported percentages. The systems above prove the stack below.</p>
-
-    <div class="skill-categories">
-      <div class="skill-card holo-card reveal" style="border-color: rgba(118, 185, 0, 0.4);">
-        <div class="holo-border" style="background: linear-gradient(135deg, transparent 20%, rgba(118,185,0,0.3) 40%, rgba(118,185,0,0.6) 60%, transparent 80%);"></div>
-        <div class="skill-card-icon" style="color: #76B900;">🟩</div>
-        <div class="skill-card-title">NVIDIA Ecosystem</div>
-        <div class="skill-tags">
-          <span class="skill-tag" style="border-color: rgba(118,185,0,0.3);">Isaac Sim</span>
-          <span class="skill-tag" style="border-color: rgba(118,185,0,0.3);">Isaac ROS</span>
-          <span class="skill-tag" style="border-color: rgba(118,185,0,0.3);">Isaac Lab</span>
-          <span class="skill-tag" style="border-color: rgba(118,185,0,0.3);">Project GR00T</span>
-          <span class="skill-tag" style="border-color: rgba(118,185,0,0.3);">Omniverse / OpenUSD</span>
-          <span class="skill-tag" style="border-color: rgba(118,185,0,0.3);">CUDA / TensorRT</span>
-          <span class="skill-tag" style="border-color: rgba(118,185,0,0.3);">Jetson</span>
-        </div>
-      </div>
-      <div class="skill-card holo-card reveal">
-        <div class="holo-border"></div>
-        <div class="skill-card-icon">🦾</div>
-        <div class="skill-card-title">Robotics &amp; Embedded</div>
-        <div class="skill-tags">
-          <span class="skill-tag">ROS2</span><span class="skill-tag">MoveIt 2</span><span class="skill-tag">Gazebo</span>
-          <span class="skill-tag">Isaac Sim</span><span class="skill-tag">Digital Twin</span><span class="skill-tag">6-DOF Arms</span>
-          <span class="skill-tag">PX4 Autopilot</span><span class="skill-tag">Raspberry Pi</span><span class="skill-tag">ESP32</span>
-          <span class="skill-tag">SLAM</span><span class="skill-tag">Micro-ROS</span><span class="skill-tag">URDF/XACRO</span>
-        </div>
-      </div>
-      <div class="skill-card holo-card reveal">
-        <div class="holo-border"></div>
-        <div class="skill-card-icon">👁️</div>
-        <div class="skill-card-title">Deep Learning &amp; Vision</div>
-        <div class="skill-tags">
-          <span class="skill-tag">PyTorch</span><span class="skill-tag">TensorFlow</span>
-          <span class="skill-tag">YOLO v8/v11/v12/World</span><span class="skill-tag">OpenCV</span>
-          <span class="skill-tag">MediaPipe</span><span class="skill-tag">LSTM</span><span class="skill-tag">Attention</span>
-          <span class="skill-tag">ONNX</span><span class="skill-tag">CUDA</span><span class="skill-tag">SVD DLT</span>
-        </div>
-      </div>
-      <div class="skill-card holo-card reveal">
-        <div class="holo-border"></div>
-        <div class="skill-card-icon">🎮</div>
-        <div class="skill-card-title">Reinforcement Learning</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Double DQN</span><span class="skill-tag">N-step Returns</span>
-          <span class="skill-tag">HER</span><span class="skill-tag">Curriculum Learning</span>
-          <span class="skill-tag">Curiosity-Driven</span><span class="skill-tag">AirSim</span>
-        </div>
-      </div>
-      <div class="skill-card holo-card reveal">
-        <div class="holo-border"></div>
-        <div class="skill-card-icon">🧠</div>
-        <div class="skill-card-title">Generative AI &amp; LLMs</div>
-        <div class="skill-tags">
-          <span class="skill-tag">RAG Pipelines</span><span class="skill-tag">LangChain</span>
-          <span class="skill-tag">Gemini 2.5</span><span class="skill-tag">Ollama</span>
-          <span class="skill-tag">Qwen 4B</span><span class="skill-tag">DeepSeek</span>
-          <span class="skill-tag">ChromaDB</span><span class="skill-tag">Pinecone</span><span class="skill-tag">Prompt Engineering</span>
-        </div>
-      </div>
-      <div class="skill-card holo-card reveal">
-        <div class="holo-border"></div>
-        <div class="skill-card-icon">📱</div>
-        <div class="skill-card-title">Mobile &amp; Full-Stack</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Flutter / Dart</span><span class="skill-tag">React 19</span>
-          <span class="skill-tag">Next.js 16</span><span class="skill-tag">TypeScript</span>
-          <span class="skill-tag">Three.js / R3F</span><span class="skill-tag">Node.js</span>
-          <span class="skill-tag">Express</span><span class="skill-tag">FastAPI</span><span class="skill-tag">Flask</span>
-        </div>
-      </div>
-      <div class="skill-card holo-card reveal">
-        <div class="holo-border"></div>
-        <div class="skill-card-icon">🗄️</div>
-        <div class="skill-card-title">Databases &amp; Cloud</div>
-        <div class="skill-tags">
-          <span class="skill-tag">PostgreSQL</span><span class="skill-tag">Supabase</span>
-          <span class="skill-tag">MongoDB</span><span class="skill-tag">MySQL</span>
-          <span class="skill-tag">AWS IoT Core</span><span class="skill-tag">Docker</span>
-          <span class="skill-tag">GitLab CI/CD</span><span class="skill-tag">Fastlane</span><span class="skill-tag">Vercel</span>
-        </div>
-      </div>
-      <div class="skill-card holo-card reveal" style="border-color: rgba(0, 240, 255, 0.4);">
-        <div class="holo-border" style="background: linear-gradient(135deg, transparent 20%, rgba(0,240,255,0.3) 40%, rgba(123,97,255,0.6) 60%, transparent 80%);"></div>
-        <div class="skill-card-icon" style="color: var(--cyan);">🛡️</div>
-        <div class="skill-card-title">Verified Engineering &amp; DevSecOps</div>
-        <div class="skill-tags">
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Semgrep SAST</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Trivy SCA</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">SonarQube</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Testcontainers</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Graphify</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">OpenTelemetry</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">OWASP ZAP</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Dagger CI</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Playwright E2E</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Gitleaks</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">Spectral / OpenAPI</span>
-          <span class="skill-tag" style="border-color: rgba(0,240,255,0.3);">PlantUML / Mermaid</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Languages -->
-    <div class="languages-section reveal" style="margin-top:3rem;">
-      <h3 style="font-family:var(--mono);font-size:1rem;color:var(--muted);margin-bottom:1.5rem;">// languages</h3>
-      <div class="lang-bars">
-        <div class="lang-bar"><span class="lang-name">Python</span><div class="lang-track"><div class="lang-fill" style="--w:95%"></div></div><span class="lang-level">Advanced</span></div>
-        <div class="lang-bar"><span class="lang-name">Dart/Flutter</span><div class="lang-track"><div class="lang-fill" style="--w:90%"></div></div><span class="lang-level">Advanced</span></div>
-        <div class="lang-bar"><span class="lang-name">TypeScript</span><div class="lang-track"><div class="lang-fill" style="--w:85%"></div></div><span class="lang-level">Proficient</span></div>
-        <div class="lang-bar"><span class="lang-name">C / C++</span><div class="lang-track"><div class="lang-fill" style="--w:80%"></div></div><span class="lang-level">Proficient</span></div>
-        <div class="lang-bar"><span class="lang-name">C# (Unity)</span><div class="lang-track"><div class="lang-fill" style="--w:75%"></div></div><span class="lang-level">Proficient</span></div>
-        <div class="lang-bar"><span class="lang-name">SQL</span><div class="lang-track"><div class="lang-fill" style="--w:80%"></div></div><span class="lang-level">Proficient</span></div>
-        <div class="lang-bar"><span class="lang-name">R</span><div class="lang-track"><div class="lang-fill" style="--w:60%"></div></div><span class="lang-level">Intermediate</span></div>
-        <div class="lang-bar"><span class="lang-name">Bash</span><div class="lang-track"><div class="lang-fill" style="--w:65%"></div></div><span class="lang-level">Intermediate</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ DEPLOYMENT LOG — EXPERIENCE ═══ -->
-<section class="section" id="deployments">
-  <div class="container">
-    <div class="reveal"><span class="section-label">Deployment Log</span></div>
-    <h2 class="section-title reveal">Where the systems were built<span class="glow-text">.</span></h2>
-    <p class="section-sub reveal">Real internships, real products, real impact — while completing my final year.</p>
-
-    <div class="timeline">
-      <div class="timeline-item current reveal">
-        <span class="timeline-badge badge-current">ACTIVE</span>
-        <div class="timeline-role">Physical AI Engineer</div>
-        <div class="timeline-company">M CAD Solutions — Pune</div>
-        <div class="timeline-period">FEB 2023 → PRESENT</div>
-        <p class="timeline-desc">Architecting the MANAS humanoid robot (ROS2 + Isaac Sim + Qwen 4B LLM) and production-grade 6-DOF robotic arms with NL Brain Nodes, dual-camera 3D calibration, and AWS IoT telemetry. Honored with Mentor Recognition Award (R.I.D.E. 2026, MIT-WPU). Invited as Trainer for ROBONOVA 2026 (Persistent Systems).</p>
-        <div class="timeline-tech">
-          <span class="skill-tag">ROS2</span><span class="skill-tag">Isaac Sim</span><span class="skill-tag">MoveIt</span><span class="skill-tag">Qwen 4B</span><span class="skill-tag">YOLO World</span><span class="skill-tag">AWS IoT</span>
-        </div>
-      </div>
-
-      <div class="timeline-item current reveal">
-        <span class="timeline-badge badge-current">ACTIVE</span>
-        <div class="timeline-role">AI Engineer</div>
-        <div class="timeline-company">FMCIII Pune — GrowBox</div>
-        <div class="timeline-period">DEC 2025 → PRESENT</div>
-        <p class="timeline-desc">Architected FastAPI + Supabase microservices for a 498+ plant species database. Built AI inference pipelines for plant identification and disease diagnosis. Deployed on Render/AWS with CI/CD.</p>
-        <div class="timeline-tech">
-          <span class="skill-tag">FastAPI</span><span class="skill-tag">Supabase</span><span class="skill-tag">RLS</span><span class="skill-tag">REST APIs</span><span class="skill-tag">Firebase</span>
-        </div>
-      </div>
-
-      <div class="timeline-item reveal">
-        <span class="timeline-badge badge-done">COMPLETED</span>
-        <div class="timeline-role">AI Intern</div>
-        <div class="timeline-company">Infosys Springboard</div>
-        <div class="timeline-period">DEC 2025 → APR 2026</div>
-        <p class="timeline-desc">Built LSTM-based Smart Energy Forecasting system achieving 95% prediction accuracy on 6 months of IoT sensor data. Deployed Flask dashboard with real-time energy-saving recommendations.</p>
-        <div class="timeline-tech">
-          <span class="skill-tag">LSTM</span><span class="skill-tag">TensorFlow</span><span class="skill-tag">Flask</span><span class="skill-tag">IoT</span>
-        </div>
-      </div>
-
-      <div class="timeline-item reveal">
-        <span class="timeline-badge badge-done">COMPLETED</span>
-        <div class="timeline-role">AI Engineer</div>
-        <div class="timeline-company">Robocon Team Rudra — MMCOE</div>
-        <div class="timeline-period">NOV 2025 → JAN 2026</div>
-        <p class="timeline-desc">Contributed YOLO-based object detection and AI decision-making modules. Built real-time perception pipelines for autonomous object interaction under competition constraints.</p>
-        <div class="timeline-tech">
-          <span class="skill-tag">YOLO</span><span class="skill-tag">OpenCV</span><span class="skill-tag">Python</span>
-        </div>
-      </div>
-
-      <div class="timeline-item reveal">
-        <span class="timeline-badge badge-done">COMPLETED</span>
-        <div class="timeline-role">Vice President</div>
-        <div class="timeline-company">NEURA MMCOE — AI/ML Club</div>
-        <div class="timeline-period">JUL 2024 → JUL 2025</div>
-        <p class="timeline-desc">Led MMCOE's AI/ML student club — 100+ members. Organized workshops, hackathons, and speaker events on deep learning, computer vision, and robotics.</p>
-        <div class="timeline-tech">
-          <span class="skill-tag">Leadership</span><span class="skill-tag">Community</span><span class="skill-tag">AI Education</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ CREDENTIALS — CERTIFICATIONS + EDUCATION ═══ -->
-<section class="section" id="credentials" style="background:var(--bg2);">
-  <div class="container">
-    <div class="reveal"><span class="section-label">Credentials</span></div>
-    <h2 class="section-title reveal">Validated, not self-reported<span class="glow-text">.</span></h2>
-
-    <div class="cert-highlight holo-card reveal gate-flagship-card">
-      <div class="holo-border"></div>
-      <div class="gate-corner-tag">ALL-INDIA BENCHMARK</div>
-      <div class="cert-highlight-icon">🏆</div>
-      <div class="gate-card-body">
-        <div class="gate-title-row">
-          <h3 class="cert-highlight-title">GATE 2026 DA — Qualified</h3>
-          <span class="gate-status-pill">IIT CONDUCTED // VERIFIED</span>
-        </div>
-        <p class="cert-highlight-desc">
-          Graduate Aptitude Test in Engineering in <strong>Data Science &amp; Artificial Intelligence (DA)</strong>. A premier national examination testing comprehensive mathematical rigor and engineering foundations across Machine Learning, Mathematical Statistics, Linear Algebra, Probability, Calculus, Algorithms, and Core Computer Science.
+        <p class="hero-subtitle">
+          I am an <strong>AI &amp; Robotics Engineer</strong>, <strong>GATE DA Qualified</strong>, specializing in the intersection of mathematical reasoning and physical actuation. From full-body <strong>70-link humanoid digital twins</strong> in NVIDIA Isaac Sim to <strong>bio-inspired multi-agent neural swarms</strong> and <strong>high-availability IoT firmware</strong>, I engineer deterministic systems designed for zero-latency execution.
         </p>
-        <div class="gate-pills-row">
-          <span class="gate-pill">Machine Learning</span>
-          <span class="gate-pill">Probability &amp; Statistics</span>
-          <span class="gate-pill">Linear Algebra &amp; Calculus</span>
-          <span class="gate-pill">Data Structures &amp; Algorithms</span>
-          <span class="gate-pill">Database Systems</span>
-          <span class="gate-pill">AI Foundations</span>
+
+        <!-- CTA Button Group -->
+        <div class="hero-actions">
+          <a href="projects.html" class="btn-primary">
+            <span>Explore 3D Simulators &amp; Projects ↗</span>
+          </a>
+          <a href="products.html" class="btn-secondary">
+            <span>Shipped Products (382+ Users)</span>
+          </a>
+          <a href="credentials.html" class="btn-secondary" style="border-color: rgba(180, 83, 9, 0.4); color: var(--gold-primary);">
+            <span>GATE DA Credential ↗</span>
+          </a>
+        </div>
+
+        <!-- Quick Spec Tags -->
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1.75rem;">
+          <span class="card-tag">Universal Robots UR5e</span>
+          <span class="card-tag">ROS2 Humble</span>
+          <span class="card-tag">NVIDIA Isaac Sim</span>
+          <span class="card-tag">Thinking Organism Swarm</span>
+          <span class="card-tag">AirSim UAV RL</span>
+          <span class="card-tag">Dual ESP32 Mesh</span>
+        </div>
+      </div>
+
+      <!-- Right Column: Luxury Executive Profile Card -->
+      <div class="profile-card-wrap">
+        <div class="profile-card">
+          <div class="profile-corner-accents">
+            <span class="corner-crosshair top-left"></span>
+            <span class="corner-crosshair top-right"></span>
+            <span class="corner-crosshair bottom-left"></span>
+            <span class="corner-crosshair bottom-right"></span>
+          </div>
+
+          <div class="profile-header-meta">
+            <span class="profile-status-pill">● ACTIVE // PUNE, INDIA</span>
+            <span class="profile-serial">SYS-ENG // ID-4511</span>
+          </div>
+
+          <div class="profile-avatar-row">
+            <div class="profile-avatar-ring">
+              <img src="assets/profile.jpeg" alt="Suraj Prakash Surve" class="profile-avatar-img">
+              <div class="avatar-verified-badge" title="National Qualification Verified">✓</div>
+            </div>
+            <div>
+              <div class="profile-name">Suraj Prakash Surve</div>
+              <div class="profile-role">AI &amp; Robotics Engineer</div>
+              <a href="credentials.html" class="profile-badge-gold">
+                <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--gold-primary);"></span>
+                GATE DA Qualified · B.Tech AI &amp; DS
+              </a>
+            </div>
+          </div>
+
+          <div class="profile-spec-list">
+            <div class="profile-spec-item">
+              <span class="spec-label">CORE DOMAIN:</span>
+              <span class="spec-val">Embodied AI &amp; Kinematics</span>
+            </div>
+            <div class="profile-spec-item">
+              <span class="spec-label">SIMULATION TWIN:</span>
+              <span class="spec-val">NVIDIA Isaac Sim · Unity 6</span>
+            </div>
+            <div class="profile-spec-item">
+              <span class="spec-label">ROBOTICS OS:</span>
+              <span class="spec-val">ROS2 Humble · MoveIt 2</span>
+            </div>
+            <div class="profile-spec-item">
+              <span class="spec-label">ACTIVE ROLE:</span>
+              <span class="spec-val" style="color: var(--gold-primary); font-weight: 600;">AI Engineer @ M CAD &amp; FMCIII</span>
+            </div>
+          </div>
+
+          <div class="profile-actions-bottom">
+            <a href="mailto:surajsurve02022@gmail.com" class="profile-contact-btn">
+              <span>Email: surajsurve02022@gmail.com</span>
+            </a>
+            <div style="display: flex; gap: 0.5rem; width: 100%;">
+              <a href="https://github.com/surajsurve4511" target="_blank" class="profile-social-link">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" class="profile-social-link">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ LIVE SYSTEM TELEMETRY TICKER ═══ -->
+  <div class="telemetry-ticker-wrap">
+    <div class="telemetry-ticker-track">
+      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> SYS-STATUS: NOMINAL</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> ROS2 HUMBLE // MOVEIT 2 @ 60Hz</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot gold"></span> GATE DA // QUALIFIED (DATA SCIENCE &amp; AI)</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot cyan"></span> NVIDIA ISAAC SIM // 70-LINK DIGITAL TWIN</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> FMCIII GROWBOX // 1,000+ LIVE USERS</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot purple"></span> LOCAL QWEN 4B GGUF // ZERO CLOUD LATENCY</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot amber"></span> AIRSIM UAV // DOUBLE DQN + HER</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> DUAL ESP32 MESH // PRECISION VPD IOT</div>
+      <!-- Duplicate set for seamless continuous marquee loop -->
+      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> SYS-STATUS: NOMINAL</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> ROS2 HUMBLE // MOVEIT 2 @ 60Hz</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot gold"></span> GATE DA // QUALIFIED (DATA SCIENCE &amp; AI)</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot cyan"></span> NVIDIA ISAAC SIM // 70-LINK DIGITAL TWIN</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> FMCIII GROWBOX // 1,000+ LIVE USERS</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot purple"></span> LOCAL QWEN 4B GGUF // ZERO CLOUD LATENCY</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot amber"></span> AIRSIM UAV // DOUBLE DQN + HER</div>
+      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> DUAL ESP32 MESH // PRECISION VPD IOT</div>
+    </div>
+  </div>
+
+  <!-- ═══ METRICS BAR ═══ -->
+  <section class="section" style="padding: 1.5rem 0 2rem 0;">
+    <div class="container">
+      <div class="metrics-bar">
+        <div class="metric-item">
+          <div class="metric-val" style="color: var(--gold-primary);">QUALIFIED</div>
+          <div class="metric-lbl">GATE DA National Benchmark</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">70 Links / 6-DOF</div>
+          <div class="metric-lbl">Embodied Robotic Chains</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val" style="color: var(--blue-accent);">382+ Users</div>
+          <div class="metric-lbl">Production IoT Deployments</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">&lt; 16ms</div>
+          <div class="metric-lbl">Digital Twin Sync Latency</div>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="certs-grid">
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">ML with Python: Linear Models to Deep Learning</div><div class="cert-card-inst">Massachusetts Institute of Technology (MIT)</div><div class="cert-card-badge">⭐ Prestigious</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">CS50's Intro to Programming with Python</div><div class="cert-card-inst">Harvard University</div><div class="cert-card-badge">⭐ Prestigious</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">Python with Advanced AI</div><div class="cert-card-inst">GUVI / IIT Madras · Skill India Digital</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">Deep Learning for Developers</div><div class="cert-card-inst">Infosys Springboard</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">Generative Models for Developers</div><div class="cert-card-inst">Infosys Springboard</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">OpenAI GPT Certification</div><div class="cert-card-inst">Infosys Springboard</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">Computer Vision 101</div><div class="cert-card-inst">Infosys Springboard</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">GDSC ML Bootcamp</div><div class="cert-card-inst">GDSC MMCOE</div></div>
-      <div class="cert-card holo-card reveal"><div class="holo-border"></div><div class="cert-card-name">Agile Scrum in Practice</div><div class="cert-card-inst">Professional Certification</div></div>
+  <!-- ═══ SECTION NAVIGATION TEASERS (THE 4 PILLARS) ═══ -->
+  <section class="section" style="padding-top: 1.5rem;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PORTFOLIO DIRECTORY</span>
+        <h2 class="section-title">Explore Engineering Portfolios.</h2>
+        <p class="section-subtitle">
+          Organized into dedicated multi-page hubs with live 3D simulators, shipped products, client solutions, and verified credentials.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+
+        <!-- TEASER 1: PROJECTS & SIMULATORS (Span 7) -->
+        <div class="bento-card bento-col-7" style="padding: 2.5rem; position: relative; overflow: hidden;">
+          <span class="card-watermark-num">01</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● INTERACTIVE 3D LAB // THREE.JS WEBGL</span>
+            <span class="catalog-ref">PAGE // PROJECTS.HTML</span>
+          </div>
+
+          <h3 style="font-size: 1.85rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
+            Deep-Tech Projects &amp; 3D Interactive Simulators
+          </h3>
+          <p style="color: var(--text-body); font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem;">
+            Experience real-time interactive physics models right inside your browser:
+          </p>
+
+          <ul style="display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 2rem; list-style: none; padding: 0; font-size: 0.92rem;">
+            <li style="display: flex; align-items: baseline; gap: 0.6rem;">
+              <span style="color: var(--gold-primary); font-weight: 700;">▶</span>
+              <span><strong>6-DOF Industrial Robotic Arm Simulator:</strong> Universal Robots UR5e kinematic chain with PBR lighting, forward/inverse kinematics, coordinate tripods, and 5 industrial presets.</span>
+            </li>
+            <li style="display: flex; align-items: baseline; gap: 0.6rem;">
+              <span style="color: var(--blue-accent); font-weight: 700;">▶</span>
+              <span><strong>Thinking Organism Nervous System:</strong> Bio-inspired 6-agent cognitive loop with live pulsing synapses, genetic prompt mutation simulator, and Supabase persistence.</span>
+            </li>
+            <li style="display: flex; align-items: baseline; gap: 0.6rem;">
+              <span style="color: #16a34a; font-weight: 700;">▶</span>
+              <span><strong>AirSim 3D UAV Drone Corridor:</strong> 3D flight perspective corridor with procedural obstacles, forward LIDAR raycasting, and Double DQN telemetry.</span>
+            </li>
+          </ul>
+
+          <a href="projects.html" class="btn-primary">
+            <span>Launch Projects &amp; 3D Simulators ↗</span>
+          </a>
+        </div>
+
+        <!-- TEASER 2: PRODUCTS (Span 5) -->
+        <div class="bento-card bento-col-5" style="padding: 2.5rem; position: relative; overflow: hidden;">
+          <span class="card-watermark-num">02</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● REAL USERS // 382+ ACTIVE</span>
+            <span class="catalog-ref">PAGE // PRODUCTS.HTML</span>
+          </div>
+
+          <h3 style="font-size: 1.85rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
+            Shipped Products &amp; Software
+          </h3>
+          <p style="color: var(--text-body); font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem;">
+            Engineered systems deployed to real users, field environments, and institutional networks:
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;">
+            <div style="background: var(--bg-surface); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
+              <div style="font-weight: 700; font-size: 0.95rem; color: var(--gold-primary);">GrowBox (FMCIII Incubation Center)</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">AI disease diagnosis, FastAPI microservices, 15 RLS tables, 1K+ Play Store users.</div>
+            </div>
+            <div style="background: var(--bg-surface); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
+              <div style="font-weight: 700; font-size: 0.95rem; color: var(--blue-accent);">MessMaster Pro SaaS</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Distributed Redis locks, 1,200+ daily dining scans, zero race conditions.</div>
+            </div>
+            <div style="background: var(--bg-surface); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
+              <div style="font-weight: 700; font-size: 0.95rem; color: #16a34a;">Statistical Copilot &amp; Saheli</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Automated hypothesis validation &amp; offline emergency safety routing.</div>
+            </div>
+          </div>
+
+          <a href="products.html" class="btn-primary">
+            <span>Explore Shipped Products ↗</span>
+          </a>
+        </div>
+
+        <!-- TEASER 3: SOLUTIONS (Span 6) -->
+        <div class="bento-card bento-col-6" style="padding: 2.5rem; position: relative; overflow: hidden;">
+          <span class="card-watermark-num">03</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● CONSULTING &amp; CONTRACTS</span>
+            <span class="catalog-ref">PAGE // SOLUTIONS.HTML</span>
+          </div>
+
+          <h3 style="font-size: 1.6rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
+            Engineering Solutions &amp; Capabilities
+          </h3>
+          <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.25rem;">
+            From formulating Denavit-Hartenberg kinematic matrices to orchestrating multi-agent cognitive loops and training continuous RL control policies:
+          </p>
+
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.75rem;">
+            <span class="card-tag">Industrial Robotics</span>
+            <span class="card-tag">Isaac Sim Digital Twins</span>
+            <span class="card-tag">Embodied AI</span>
+            <span class="card-tag">Multi-Agent Swarms</span>
+            <span class="card-tag">AirSim Deep RL</span>
+            <span class="card-tag">Precision AgroTech</span>
+          </div>
+
+          <a href="solutions.html" class="btn-primary">
+            <span>View Solutions &amp; 4-Stage Methodology ↗</span>
+          </a>
+        </div>
+
+        <!-- TEASER 4: CREDENTIALS (Span 6) -->
+        <div class="bento-card bento-col-6" style="padding: 2.5rem; position: relative; overflow: hidden;">
+          <span class="card-watermark-num">04</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● NATIONAL QUALIFICATION</span>
+            <span class="catalog-ref">PAGE // CREDENTIALS.HTML</span>
+          </div>
+
+          <h3 style="font-size: 1.6rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
+            Credentials, Academics &amp; Certifications
+          </h3>
+          <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.25rem;">
+            Officially benchmarked in higher mathematical foundations and computational intelligence:
+          </p>
+
+          <div style="margin-bottom: 1.75rem; display: flex; flex-direction: column; gap: 0.65rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-bottom: 1px dashed var(--border-light); padding-bottom: 0.35rem;">
+              <span style="color: var(--gold-primary); font-weight: 700;">GATE DA QUALIFIED</span>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">Data Science &amp; AI</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-bottom: 1px dashed var(--border-light); padding-bottom: 0.35rem;">
+              <span style="color: var(--text-heading); font-weight: 600;">B.Tech in AI &amp; Data Science</span>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">MMCOE Pune (SPPU)</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.9rem;">
+              <span style="color: var(--text-muted);">Verified Industry Certifications</span>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-heading);">21+ Global Credentials</span>
+            </div>
+          </div>
+
+          <a href="credentials.html" class="btn-primary">
+            <span>Inspect Verified Credentials ↗</span>
+          </a>
+        </div>
+
+      </div>
     </div>
+  </section>
 
-    <!-- Education -->
-    <div style="margin-top:4rem;">
-      <div class="reveal"><span class="section-label">Education</span></div>
-      <div class="timeline" style="margin-top:1.5rem;">
-        <div class="timeline-item current reveal">
-          <div class="timeline-role">B.Tech — AI &amp; Data Science</div>
-          <div class="timeline-company">MMCOE, Pune · Grade: A</div>
-          <div class="timeline-period">JUL 2023 → JUL 2027</div>
+  <!-- ═══ 4-TIER EMBODIED AI ARCHITECTURAL PIPELINE ═══ -->
+  <section class="section" id="architecture" style="background: var(--bg-surface); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">DETERMINISTIC EMBODIED STACK</span>
+        <h2 class="section-title">From Cognitive Thought to Physical Actuation.</h2>
+        <p class="section-subtitle">
+          How higher-order mathematical formulation and neural cognition decompose into real-time bus servo kinematics with sub-16ms deterministic synchronization.
+        </p>
+      </div>
+
+      <div class="arch-tiers-grid">
+        <!-- Tier 01 -->
+        <div class="arch-tier-card">
+          <div class="arch-tier-badge">TIER 01 // COGNITIVE REASONING</div>
+          <div class="arch-tier-icon">🧠</div>
+          <h3 class="arch-tier-title">Acoustic Ingestion &amp; Task Graph Decomposition</h3>
+          <p class="arch-tier-desc">
+            Captures multi-dialect Indian acoustic speech via Indic STT models &rarr; passes tokenized intents into a locally quantized <strong>Qwen 4B / DeepSeek LLM (GGUF)</strong> for deterministic semantic task planning without cloud latency.
+          </p>
+          <div class="arch-tier-tags">
+            <span class="card-tag">Whisper STT</span>
+            <span class="card-tag">Qwen 4B GGUF</span>
+            <span class="card-tag">Ollama / vLLM</span>
+            <span class="card-tag">&lt; 38ms Token Latency</span>
+          </div>
         </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-role">CBSE HSC (Class XII) — 80%</div>
-          <div class="timeline-company">Dhruv Global School, Sangamner</div>
-          <div class="timeline-period">2023</div>
+
+        <!-- Tier 02 -->
+        <div class="arch-tier-card">
+          <div class="arch-tier-badge">TIER 02 // MOTION KINEMATICS</div>
+          <div class="arch-tier-icon">📐</div>
+          <h3 class="arch-tier-title">Analytical Jacobians &amp; MoveIt 2 Planning</h3>
+          <p class="arch-tier-desc">
+            Formulates Denavit-Hartenberg (DH) kinematic chains for 6-DOF manipulators and 70-link humanoids. Computes inverse kinematics with <strong>Trac-IK</strong> and generates collision-free trajectories via <strong>MoveIt 2</strong>.
+          </p>
+          <div class="arch-tier-tags">
+            <span class="card-tag">ROS2 Humble</span>
+            <span class="card-tag">MoveIt 2</span>
+            <span class="card-tag">Trac-IK Jacobian</span>
+            <span class="card-tag">8ms Cycle Budget</span>
+          </div>
         </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-role">CBSE SSC (Class X) — 95%</div>
-          <div class="timeline-company">Vasundhara Academy, Akole</div>
-          <div class="timeline-period">2021</div>
+
+        <!-- Tier 03 -->
+        <div class="arch-tier-card">
+          <div class="arch-tier-badge">TIER 03 // DETERMINISTIC TELEMETRY</div>
+          <div class="arch-tier-icon">⚡</div>
+          <h3 class="arch-tier-title">High-Speed Binary UDP Protocol v2.0</h3>
+          <p class="arch-tier-desc">
+            Dispatches packed binary joint angles and BNO085 IMU quaternions over high-speed hardware SPI / RS-485 serial buses and UDP sockets with a 16.6ms deadline watchdog to prevent communication stalls.
+          </p>
+          <div class="arch-tier-tags">
+            <span class="card-tag">Custom UDP v2.0</span>
+            <span class="card-tag">RS-485 Serial</span>
+            <span class="card-tag">Ring Buffer</span>
+            <span class="card-tag">60+ Hz Realtime</span>
+          </div>
+        </div>
+
+        <!-- Tier 04 -->
+        <div class="arch-tier-card">
+          <div class="arch-tier-badge">TIER 04 // PHYSICAL &amp; TWIN ACTUATION</div>
+          <div class="arch-tier-icon">🤖</div>
+          <h3 class="arch-tier-title">NVIDIA Isaac Sim &amp; Bus Servo Actuation</h3>
+          <p class="arch-tier-desc">
+            Executes simultaneous actuation across physical high-torque smart bus servos while mirroring real-time joint torques and contact dynamics inside an <strong>NVIDIA Isaac Sim (Omniverse)</strong> digital twin with zero drift.
+          </p>
+          <div class="arch-tier-tags">
+            <span class="card-tag">Isaac Sim / PhysX</span>
+            <span class="card-tag">Universal Robots UR5e</span>
+            <span class="card-tag">Bus Servos</span>
+            <span class="card-tag">Zero Drift Observer</span>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ═══ TRANSMISSION — CONTACT ═══ -->
-<section class="section contact-section" id="transmission">
-  <div class="container">
-    <div class="reveal"><span class="section-label" style="justify-content:center;">Transmission</span></div>
-    <h2 class="contact-cta reveal">Currently exploring complex engineering challenges<span class="glow-text">.</span><br>Initialize a conversation.</h2>
-
-    <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/xyzgkqjw" method="POST">
-      <div class="form-row">
-        <input type="text" name="name" placeholder="Name" required class="form-input">
-        <input type="email" name="email" placeholder="Email" required class="form-input">
+  <!-- ═══ EXECUTIVE CAREER & INSTITUTIONAL AFFILIATIONS ═══ -->
+  <section class="section" id="experience" style="padding-top: 3.5rem;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">TRACK RECORD &amp; ROLES</span>
+        <h2 class="section-title">Industry Experience &amp; Leadership.</h2>
+        <p class="section-subtitle">
+          Proven history delivering production systems across industrial robotics, IoT edge firmware, and enterprise microservices.
+        </p>
       </div>
-      <input type="text" name="subject" placeholder="Subject" required class="form-input">
-      <textarea name="message" placeholder="Your message..." required class="form-input form-textarea" rows="5"></textarea>
-      <button type="submit" class="btn-primary form-submit">Send Transmission →</button>
-      <p class="form-status" id="formStatus"></p>
-    </form>
 
-    <div class="contact-alt reveal">
-      <a href="mailto:surajsurve02022@gmail.com">surajsurve02022@gmail.com</a>
-      &nbsp;·&nbsp;
-      <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank">LinkedIn</a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/surajsurve4511" target="_blank">GitHub</a>
-      &nbsp;·&nbsp;
-      <a href="https://gitlab.com/surajsurve4511" target="_blank">GitLab</a>
-      &nbsp;·&nbsp;
-      <a href="tel:+919766966511">+91 9766966511</a>
+      <div class="experience-timeline">
+        <!-- Role 1: M CAD Solutions -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-period">SEPTEMBER 2025 — PRESENT</span>
+            <span class="exp-org">M CAD SOLUTIONS</span>
+            <span class="card-status-pill">● ACTIVE ROLE</span>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-role">AI &amp; Robotics Engineer</h3>
+            <p class="exp-desc">
+              Leading the architectural engineering of the <strong>MANAS Humanoid (70 links, 69 joints)</strong> and industrial 6-DOF robotic manipulator. Architected natural language speech ingestion to local quantized LLM task graph decomposition, ROS2 MoveIt 2 trajectory planning, and sub-16ms telemetry synchronization with an NVIDIA Isaac Sim digital twin.
+            </p>
+            <div class="exp-tags">
+              <span class="card-tag">ROS2 Humble</span>
+              <span class="card-tag">NVIDIA Isaac Sim</span>
+              <span class="card-tag">MoveIt 2</span>
+              <span class="card-tag">Qwen 4B Local GGUF</span>
+              <span class="card-tag">Trac-IK</span>
+              <span class="card-tag">BNO085 IMU</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2: FMCIII Pune -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-period">JANUARY 2026 — PRESENT</span>
+            <span class="exp-org">FMCIII INCUBATION CENTER</span>
+            <span class="card-status-pill">● PRODUCTION DEPLOYMENT</span>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-role">AI &amp; Backend Engineer (GrowBox Project)</h3>
+            <p class="exp-desc">
+              Engineered the core AI plant pathology diagnosis pipeline utilizing Gemini 2.5 Flash-Lite Vision and PlantNet APIs. Designed a 15-table Supabase PostgreSQL database architecture with strict Row Level Security (RLS) policies, high-throughput FastAPI REST microservices, and automated Fastlane CI/CD pipelines deploying to <strong>1,000+ live users on Google Play</strong>.
+            </p>
+            <div class="exp-tags">
+              <span class="card-tag">FastAPI Microservices</span>
+              <span class="card-tag">Gemini Vision AI</span>
+              <span class="card-tag">Supabase RLS (15 Tables)</span>
+              <span class="card-tag">Flutter Mobile</span>
+              <span class="card-tag">1,000+ Active Users</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 3: Robocon Team Rudra -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-period">2024 — PRESENT</span>
+            <span class="exp-org">ROBOCON TEAM RUDRA (MMCOE)</span>
+            <span class="card-status-pill">● COMPETITIVE ROBOTICS</span>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-role">AI &amp; Autonomous Navigation Engineer</h3>
+            <p class="exp-desc">
+              Engineered real-time computer vision object detection and spatial tracking pipelines using OpenCV and YOLO for national-tier autonomous robotics competitions. Programmed inverse kinematics and motor velocity PID controllers for holonomic omni-drive mobile chassis.
+            </p>
+            <div class="exp-tags">
+              <span class="card-tag">Autonomous Navigation</span>
+              <span class="card-tag">OpenCV 4</span>
+              <span class="card-tag">YOLO Detection</span>
+              <span class="card-tag">Omni Kinematics</span>
+              <span class="card-tag">PID Motor Control</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 4: Infosys Springboard -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-period">2024</span>
+            <span class="exp-org">INFOSYS SPRINGBOARD</span>
+            <span class="card-status-pill">● COMPLETED INTERNSHIP</span>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-role">AI &amp; Machine Learning Intern</h3>
+            <p class="exp-desc">
+              Completed rigorous enterprise machine learning training and project work focusing on deep neural network architectures, transfer learning, automated hyperparameter tuning, and containerized model inferencing on cloud infrastructure.
+            </p>
+            <div class="exp-tags">
+              <span class="card-tag">Deep Neural Networks</span>
+              <span class="card-tag">Computer Vision</span>
+              <span class="card-tag">Transfer Learning</span>
+              <span class="card-tag">TensorFlow &amp; PyTorch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 5: NEURA MMCOE Club -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-period">2024 — PRESENT</span>
+            <span class="exp-org">NEURA AI CLUB (MMCOE)</span>
+            <span class="card-status-pill">● EXECUTIVE BOARD</span>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-role">Vice President</h3>
+            <p class="exp-desc">
+              Spearheading technical workshops, hackathons, and research study groups for over 120+ engineering members. Mentoring junior developers in machine learning fundamentals, ROS2 robotics stacks, and national hackathon preparations.
+            </p>
+            <div class="exp-tags">
+              <span class="card-tag">Technical Leadership</span>
+              <span class="card-tag">Mentorship</span>
+              <span class="card-tag">Hackathon Strategy</span>
+              <span class="card-tag">120+ Engineers Guided</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DIRECT CONTACT SECTION ═══ -->
+  <section class="section" id="contact" style="background: var(--bg-surface); border-top: 1px solid var(--border-light);">
+    <div class="container" style="max-width: 800px;">
+      <div class="section-header" style="text-align: center;">
+        <span class="section-tag">COMMUNICATION CHANNEL</span>
+        <h2 class="section-title">Get in Touch with Suraj.</h2>
+        <p class="section-subtitle">
+          Whether you are looking to deploy an Isaac Sim digital twin, engineer an embodied AI system, or recruit for an advanced engineering role.
+        </p>
+      </div>
+
+      <div class="bento-card" style="padding: 2.5rem; background: var(--bg-card);">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+          <div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--gold-primary); text-transform: uppercase;">Direct Email</div>
+            <a href="mailto:surajsurve02022@gmail.com" style="font-weight: 700; color: var(--text-heading); font-size: 0.95rem; text-decoration: none; display: block; margin-top: 0.25rem;">
+              surajsurve02022@gmail.com
+            </a>
+          </div>
+          <div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--blue-accent); text-transform: uppercase;">LinkedIn Network</div>
+            <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" style="font-weight: 700; color: var(--text-heading); font-size: 0.95rem; text-decoration: none; display: block; margin-top: 0.25rem;">
+              suraj-surve-327207235 ↗
+            </a>
+          </div>
+          <div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #16a34a; text-transform: uppercase;">GitHub Repositories</div>
+            <a href="https://github.com/surajsurve4511" target="_blank" style="font-weight: 700; color: var(--text-heading); font-size: 0.95rem; text-decoration: none; display: block; margin-top: 0.25rem;">
+              @surajsurve4511 ↗
+            </a>
+          </div>
+        </div>
+
+        <form id="contactForm" onsubmit="event.preventDefault(); window.location.href='mailto:surajsurve02022@gmail.com?subject=Inquiry%20via%20Portfolio&body=' + encodeURIComponent(document.getElementById('msgArea').value);">
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-heading); margin-bottom: 0.35rem;">TRANSMIT INQUIRY / MESSAGE</label>
+            <textarea id="msgArea" rows="3" required placeholder="Write your message here..." style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-surface); color: var(--text-heading); font-family: 'Inter', sans-serif; resize: vertical;"></textarea>
+          </div>
+          <div style="display: flex; justify-content: flex-end;">
+            <button type="submit" class="btn-primary" style="padding: 0.75rem 1.75rem;">
+              <span>Send Message via Email ↗</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">SURAJ<span>.SURVE</span></div>
+          <p class="footer-tagline">
+            GATE DA Qualified AI &amp; Robotics Engineer · B.Tech AI &amp; DS @ MMCOE Pune.<br>
+            Bridging cognitive artificial intelligence down to physical kinematics.
+          </p>
+        </div>
+        <div class="footer-links-group">
+          <a href="https://github.com/surajsurve4511" target="_blank" class="footer-link">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" class="footer-link">LinkedIn ↗</a>
+          <a href="mailto:surajsurve02022@gmail.com" class="footer-link">surajsurve02022@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; 2026 Suraj Prakash Surve. All technical schematics &amp; systems engineered with verified rigor.
+        </div>
+        <div class="footer-badge">
+          <span>● SYSTEM ONLINE // 60Hz</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ COMMAND PALETTE MODAL (⌘K) ═══ -->
+  <div class="cmd-palette-backdrop" id="cmdPaletteBackdrop">
+    <div class="cmd-palette">
+      <div class="cmd-input-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--text-muted);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" class="cmd-input" id="cmdInput" placeholder="Type a command, project, or page..." autocomplete="off">
+        <span class="kbd-badge">ESC to close</span>
+      </div>
+      <div class="cmd-results" id="cmdResults">
+        <div class="cmd-group-title">Pages</div>
+        <div class="cmd-item" data-action="nav:index.html"><span>Executive Overview</span><span class="cmd-item-shortcut">Home</span></div>
+        <div class="cmd-item" data-action="nav:projects.html"><span>Projects &amp; 3D Simulators</span><span class="cmd-item-shortcut">Simulators</span></div>
+        <div class="cmd-item" data-action="nav:products.html"><span>Shipped Software Products</span><span class="cmd-item-shortcut">Products</span></div>
+        <div class="cmd-item" data-action="nav:solutions.html"><span>Engineering Solutions Offered</span><span class="cmd-item-shortcut">Solutions</span></div>
+        <div class="cmd-item" data-action="nav:credentials.html"><span>GATE DA National Credential</span><span class="cmd-item-shortcut">Credentials</span></div>
+        <div class="cmd-group-title">Interactive 3D Simulators &amp; Systems</div>
+        <div class="cmd-item" data-action="nav:projects.html#robotics"><span>6-DOF Industrial Arm 3D Simulator (UR5e)</span><span class="cmd-item-shortcut">WebGL</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#agents"><span>Thinking Organism 6-Agent Nervous System</span><span class="cmd-item-shortcut">Multi-Agent</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#rl"><span>AirSim UAV Drone Flight Simulator (Double DQN)</span><span class="cmd-item-shortcut">RL Deep</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#agrismart"><span>AgriSmart Sensor Telemetry &amp; VPD Simulator</span><span class="cmd-item-shortcut">IoT Mesh</span></div>
+        <div class="cmd-item" data-action="nav:products.html#growbox"><span>GrowBox AI Plant Pathology (1K+ Users)</span><span class="cmd-item-shortcut">FMCIII</span></div>
+        <div class="cmd-item" data-action="nav:products.html#messmaster"><span>MessMaster Pro Institutional SaaS</span><span class="cmd-item-shortcut">PostgreSQL</span></div>
+        <div class="cmd-group-title">Actions &amp; Social</div>
+        <div class="cmd-item" data-action="download-resume"><span>Download Verified Resume PDF</span><span class="cmd-item-shortcut">PDF ↗</span></div>
+        <div class="cmd-item" data-action="copy-email"><span>Copy Direct Email Address</span><span class="cmd-item-shortcut">Clipboard</span></div>
+        <div class="cmd-item" data-action="toggle-theme"><span>Toggle Obsidian Dark / Light Theme</span><span class="cmd-item-shortcut">Theme</span></div>
+        <div class="cmd-item" data-action="open-github"><span>Open GitHub Profile (@surajsurve4511)</span><span class="cmd-item-shortcut">GitHub ↗</span></div>
+        <div class="cmd-item" data-action="open-linkedin"><span>Open LinkedIn Network</span><span class="cmd-item-shortcut">LinkedIn ↗</span></div>
+      </div>
     </div>
   </div>
-</section>
 
-<!-- ═══ FOOTER ═══ -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-links">
-      <a href="#hero">Top</a>
-      <a href="#systems">Systems</a>
-      <a href="#engine">Engine</a>
-      <a href="#deployments">Deployments</a>
-      <a href="#credentials">Credentials</a>
-      <a href="#transmission">Transmission</a>
-    </div>
-    <p class="footer-copy">Designed &amp; Built by Suraj Surve · © 2026</p>
-  </div>
-</footer>
-
-<!-- ═══ BACK TO TOP ═══ -->
-<button class="back-to-top" id="backToTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-</button>
-
-<script src="js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

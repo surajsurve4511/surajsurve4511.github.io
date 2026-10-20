@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects &amp; Simulators | Suraj Surve · AI &amp; Robotics Engineer · GATE DA Qualified</title>
+  <meta name="description" content="Explore deep-tech engineering projects and interactive 3D simulations by Suraj Surve. Featuring the 6-DOF Industrial Robotic Arm Simulator, Thinking Organism 6-Agent Nervous System, and AirSim UAV Drone Corridor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Three.js & OrbitControls for 3D Robotic & Drone Simulations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+  <!-- ═══ UNIFIED TOP NAVIGATION HEADER ═══ -->
+  <header class="top-header" id="topHeader">
+    <div class="container top-header-inner">
+      <div class="brand-group">
+        <a href="index.html" class="brand-logo">
+          SURAJ<span>.SURVE</span>
+        </a>
+        <a href="credentials.html" class="nav-cred-pill" title="View National Credential">
+          <span class="pill-dot"></span>
+          <span>GATE DA QUALIFIED</span>
+        </a>
+      </div>
+
+      <nav>
+        <ul class="nav-menu" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active">Projects &amp; Simulators</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="credentials.html">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="sfx-toggle-btn" id="sfxToggleBtn" aria-label="Toggle SFX" title="Mechanical Sound Effects">
+          <span class="sfx-indicator-dot"></span>
+          <span id="sfxLabel">SFX: OFF</span>
+        </button>
+        <button class="btn-cmd" id="cmdTriggerBtn" aria-label="Open Command Palette" title="Command Palette (⌘K)">
+          <span>Search</span>
+          <span class="kbd-badge">⌘K</span>
+        </button>
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme" title="Toggle Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+        </button>
+        <a href="assets/Resume.pdf" class="btn-primary" style="padding: 0.45rem 1rem; font-size: 0.82rem; margin-left: 0.25rem;" download>
+          <span>Resume ↗</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ SUBPAGE HERO ═══ -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="subpage-badge">Interactive Systems Lab</div>
+      <h1 class="subpage-title">Deep-Tech Projects &amp; <br><span class="editorial-serif">Interactive</span> Simulators.</h1>
+      <p class="subpage-desc">
+        Every system here is engineered for high mathematical rigor and physical realism—from 3D WebGL industrial robotics kinematics and NVIDIA Isaac Sim digital twins to bio-inspired multi-agent neural loops and reinforcement learning flight corridors.
+      </p>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" style="margin-top: 2rem;">
+        <button class="filter-tab active" data-filter="all">All Systems</button>
+        <button class="filter-tab" data-filter="robotics">Robotics &amp; Twin</button>
+        <button class="filter-tab" data-filter="agents">Autonomous Agents</button>
+        <button class="filter-tab" data-filter="rl">Reinforcement Learning</button>
+        <button class="filter-tab" data-filter="genai">Generative AI</button>
+        <button class="filter-tab" data-filter="iot">IoT &amp; Hardware</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FLAGSHIP PROJECTS BENTO ═══ -->
+  <section class="section" style="padding-top: 2.5rem;">
+    <div class="container">
+      <div class="bento-grid">
+
+        <!-- ── BENTO CARD 1: MANAS Humanoid & 6-DOF Robotic Arm (Hero Bento - Span 12) ── -->
+        <article class="bento-card bento-col-12" data-tags="robotics ai genai" id="robotics">
+          <span class="card-watermark-num">01</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● ACTIVE // INDUSTRIAL EMBODIED AI</span>
+            <span class="catalog-ref">SYS-MANAS-01 // TIER-1</span>
+            <div class="card-tags">
+              <span class="card-tag">ROS2 Humble</span>
+              <span class="card-tag">NVIDIA Isaac Sim</span>
+              <span class="card-tag">Universal Robots UR5e</span>
+              <span class="card-tag">Qwen 4B LLM</span>
+              <span class="card-tag">MoveIt 2</span>
+              <span class="card-tag">Unity 6 TwinPhi</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">MANAS Humanoid &amp; 6-DOF Robotic Arm with Bidirectional Digital Twin</h3>
+          <p class="card-desc">
+            A full-scale embodied AI system bridging natural language speech to physical servo actuation. Powered by a <strong>full-body humanoid (70 links, 69 joints)</strong> and an industrial <strong>6-DOF robotic arm</strong> synchronized across ROS2, an NVIDIA Isaac Sim digital twin, and physical bus servos.
+          </p>
+
+          <!-- Bottlenecks Grid -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+            <div class="bottleneck-box">
+              <div class="bottleneck-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                Indic Speech to LLM Reasoning
+              </div>
+              <p class="bottleneck-text">
+                Handles diverse Indian regional accents via Indic STT &rarr; feeds into a <strong>4-bit quantized Qwen 4B LLM (GGUF)</strong> running locally for intent parsing and autonomous task planning without cloud latency.
+              </p>
+            </div>
+
+            <div class="bottleneck-box">
+              <div class="bottleneck-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                70-Link Kinematic Synchronization
+              </div>
+              <p class="bottleneck-text">
+                Maintains sub-16ms bidirectional synchronization across 70 links and 54 moving joints between physical hardware and Unity/Isaac Sim using a custom <strong>60+ Hz UDP telemetry protocol v2.0</strong>.
+              </p>
+            </div>
+
+            <div class="bottleneck-box">
+              <div class="bottleneck-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                Singularity-Free Motion Capture
+              </div>
+              <p class="bottleneck-text">
+                Overcomes collinear optical camera singularities via a <strong>decoupled optical-inertial swing-twist filter</strong>: optical triangulation computes the pointing ray while BNO085 IMU quaternions resolve axial roll.
+              </p>
+            </div>
+          </div>
+
+          <!-- ── Dedicated 3D Industrial Robotic Arm Simulation Studio (UR5e Spec) ── -->
+          <div class="robotics-canvas-studio">
+            <div class="canvas-studio-header">
+              <div class="canvas-studio-title">
+                <span class="canvas-studio-pulse"></span>
+                <span>6-DOF INDUSTRIAL ROBOT 3D SIMULATOR // OPEN-SOURCE UR5e SPEC</span>
+              </div>
+              <div class="sim-mode-toggle-group">
+                <button class="sim-mode-btn active" id="btnModeIK" data-mode="ik">IK Target Mode</button>
+                <button class="sim-mode-btn" id="btnModeFK" data-mode="fk">FK Joint Sliders</button>
+                <button class="sim-mode-btn" id="btnToggleFrames" title="Toggle RGB Coordinate Frames">🌐 RGB Tripods</button>
+              </div>
+              <span class="catalog-ref">SYS-UR5e-6002 // 3D-WEBGL</span>
+            </div>
+
+            <!-- 3D Three.js Viewport Container -->
+            <div class="robot-3d-viewport-wrap" id="robot3dContainer">
+              <div id="robot3dViewport"></div>
+              
+              <div class="viewport-3d-hint">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+                <span>Left Click: Orbit 360° · Right Click: Pan · Scroll: Zoom</span>
+              </div>
+
+              <div class="canvas-hud-overlay">
+                <div class="hud-item"><span class="hud-label">TCP COORDS (X, Y, Z):</span><span class="hud-val" id="hud3dCoords">X: 380mm | Y: 120mm | Z: 450mm</span></div>
+                <div class="hud-item"><span class="hud-label">J1-J3 (BASE/SHL/ELB):</span><span class="hud-val" id="hud3dJ13">0.0° / -35.0° / 75.0°</span></div>
+                <div class="hud-item"><span class="hud-label">J4-J6 (WRIST R/P/Y):</span><span class="hud-val" id="hud3dJ46">-40.0° / 90.0° / 0.0°</span></div>
+                <div class="hud-item"><span class="hud-label">SPEC &amp; PAYLOAD:</span><span class="hud-val">UR5e Kinematics · 5.0 kg · 850mm</span></div>
+                <div class="hud-item"><span class="hud-label">SOLVER STATUS:</span><span class="hud-val" id="hud3dStatus" style="color: var(--accent-emerald);">CONVERGED // 60 FPS WEBGL</span></div>
+              </div>
+            </div>
+
+            <!-- FK Sliders Bar -->
+            <div class="fk-sliders-panel" id="fkSlidersPanel" style="display: none;">
+              <div class="fk-slider-group">
+                <label>J1 Base Pan: <span id="valJ1">0°</span></label>
+                <input type="range" id="sliderJ1" min="-180" max="180" value="0" class="fk-range-slider">
+              </div>
+              <div class="fk-slider-group">
+                <label>J2 Shoulder: <span id="valJ2">-35°</span></label>
+                <input type="range" id="sliderJ2" min="-90" max="90" value="-35" class="fk-range-slider">
+              </div>
+              <div class="fk-slider-group">
+                <label>J3 Elbow: <span id="valJ3">75°</span></label>
+                <input type="range" id="sliderJ3" min="-150" max="150" value="75" class="fk-range-slider">
+              </div>
+              <div class="fk-slider-group">
+                <label>J4 Wrist 1: <span id="valJ4">-40°</span></label>
+                <input type="range" id="sliderJ4" min="-180" max="180" value="-40" class="fk-range-slider">
+              </div>
+              <div class="fk-slider-group">
+                <label>J5 Wrist 2: <span id="valJ5">90°</span></label>
+                <input type="range" id="sliderJ5" min="-180" max="180" value="90" class="fk-range-slider">
+              </div>
+              <div class="fk-slider-group">
+                <label>J6 Wrist 3: <span id="valJ6">0°</span></label>
+                <input type="range" id="sliderJ6" min="-180" max="180" value="0" class="fk-range-slider">
+              </div>
+              <div class="fk-slider-group">
+                <label>Gripper: <span id="valGrip">24mm</span></label>
+                <input type="range" id="sliderGrip" min="0" max="50" value="24" class="fk-range-slider">
+              </div>
+            </div>
+
+            <div class="canvas-controls-bar">
+              <div class="preset-btn-group">
+                <button class="preset-btn active" data-pose="home">Home (Rest)</button>
+                <button class="preset-btn" data-pose="pick">Pick (Table)</button>
+                <button class="preset-btn" data-pose="place">Place (Bin)</button>
+                <button class="preset-btn" data-pose="inspect">Inspect (45°)</button>
+                <button class="preset-btn" data-pose="trajectory">Trajectory Loop</button>
+              </div>
+              <div style="display: flex; gap: 0.5rem; align-items: center;">
+                <button class="btn-secondary" id="btnResetCamera" style="padding: 0.35rem 0.85rem; font-size: 0.76rem; font-family: var(--font-mono);">
+                  <span>⟲ Reset Camera</span>
+                </button>
+                <button class="btn-secondary" id="openBlueprintBtn" style="padding: 0.35rem 0.85rem; font-size: 0.76rem; font-family: var(--font-mono);">
+                  <span>Inspect Blueprint ↗</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive ROS2 Pipeline Visualizer Container -->
+          <div class="ros2-visualizer" id="visualizer">
+            <div class="visualizer-header">
+              <span class="visualizer-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                Interactive ROS2 Execution Pipeline
+              </span>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-emerald);">● 60 FPS SIMULATED</span>
+            </div>
+
+            <div class="visualizer-steps">
+              <button class="vis-step-btn active" data-step="step1">
+                <div class="vis-step-num">Step 01</div>
+                <div class="vis-step-name">Voice Ingestion</div>
+              </button>
+              <button class="vis-step-btn" data-step="step2">
+                <div class="vis-step-num">Step 02</div>
+                <div class="vis-step-name">LLM Brain Node</div>
+              </button>
+              <button class="vis-step-btn" data-step="step3">
+                <div class="vis-step-num">Step 03</div>
+                <div class="vis-step-name">IK Trajectory</div>
+              </button>
+              <button class="vis-step-btn" data-step="step4">
+                <div class="vis-step-num">Step 04</div>
+                <div class="vis-step-name">UDP Telemetry</div>
+              </button>
+              <button class="vis-step-btn" data-step="step5">
+                <div class="vis-step-num">Step 05</div>
+                <div class="vis-step-name">Twin &amp; Servos</div>
+              </button>
+            </div>
+
+            <div class="visualizer-console">
+              <div class="console-row" style="color: var(--accent-sky); font-weight: 600; margin-bottom: 0.5rem;" id="visConsoleTitle">
+                01. NATURAL LANGUAGE / AUDIO INGESTION
+              </div>
+              <div class="console-row">
+                <span class="console-key">Topic / Channel:</span>
+                <span class="console-val" id="visConsoleTopic">/voice_command [std_msgs/msg/String]</span>
+              </div>
+              <div class="console-row">
+                <span class="console-key">Latency Budget:</span>
+                <span class="console-val" id="visConsoleLatency">14ms end-to-end</span>
+              </div>
+              <div class="console-row">
+                <span class="console-key">Protocol / Mesh:</span>
+                <span class="console-val" id="visConsoleProtocol">Whisper STT / WebRTC Stream</span>
+              </div>
+              <div class="console-row" style="margin-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 0.5rem;">
+                <span class="console-key">Code Signature:</span>
+                <code class="console-val" id="visConsoleCode" style="color: #a5f3fc;">ros2 topic pub --once /voice_command std_msgs/msg/String "{data: 'pick blue cylinder at zone A'}"</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-spec-bar">
+            <div class="spec-item"><span class="spec-key">Organization</span><span class="spec-val">M CAD Solutions</span></div>
+            <div class="spec-item"><span class="spec-key">Kinematics</span><span class="spec-val">70 Links · 69 Joints · 6-DOF Arm</span></div>
+            <div class="spec-item"><span class="spec-key">Sensors</span><span class="spec-val">BNO085 IMU · Stereoscopic Camera Rig</span></div>
+            <div class="spec-item"><span class="spec-key">Access</span><span class="spec-val">🔒 Proprietary Industry Asset</span></div>
+          </div>
+        </article>
+
+        <!-- ── BENTO CARD 2: Thinking Organism — Autonomous 6-Agent Intelligence & Genetic Evolution (Span 12) ── -->
+        <article class="bento-card bento-col-12" data-tags="agents genai ai saas" id="agents">
+          <span class="card-watermark-num">02</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● ACTIVE // BIO-INSPIRED AUTONOMOUS MULTI-AGENT SYSTEM</span>
+            <span class="catalog-ref">SYS-ORGANISM-06 // NEURAL</span>
+            <div class="card-tags">
+              <span class="card-tag">Node.js (ESM)</span>
+              <span class="card-tag">Gemini 2.5 Flash</span>
+              <span class="card-tag">DeepSeek / OpenRouter</span>
+              <span class="card-tag">Supabase PostgreSQL</span>
+              <span class="card-tag">Genetic Optimization</span>
+              <span class="card-tag">Cheerio &amp; Axios</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">Thinking Organism — Autonomous 6-Agent Lead Intelligence &amp; Genetic Outreach System</h3>
+          <p class="card-desc">
+            A bio-inspired autonomous multi-agent nervous system that continuously discovers, deep-scrapes, audits, and engages enterprise leads. Features self-optimizing genetic evolutionary feedback loops that mutate copywriting angles based on real conversion signals.
+          </p>
+
+          <!-- Problem Solved vs Unique Engineering Grid -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+            <div class="bottleneck-box">
+              <div class="bottleneck-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+                The Critical Problem It Solves
+              </div>
+              <p class="bottleneck-text">
+                Traditional B2B outbound is crippled by a binary failure mode: either expensive, slow manual prospect research, or spammy generic blast emails that destroy domain reputation. <strong>Thinking Organism</strong> automates the entire analytical lifecycle—from continuous target pain point discovery and corporate tech stack auditing to behavioral angle selection and bespoke pitch generation.
+              </p>
+            </div>
+
+            <div class="bottleneck-box">
+              <div class="bottleneck-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                Why It Is Unique: Biological Nervous System &amp; Genetic Loop
+              </div>
+              <p class="bottleneck-text">
+                Unlike linear LLM wrappers, Thinking Organism operates as a <strong>6-Agent nervous system</strong> governed by a deterministic finite state controller. Its proprietary <strong>Evolution Node</strong> executes genetic reinforcement over 4 pillars (<code>ANGLE</code>, <code>SIGNAL</code>, <code>TIMING</code>, <code>QUALITY</code>), mutating low-performing strategies based on live reply telemetry.
+              </p>
+            </div>
+          </div>
+
+          <!-- Interactive 6-Agent Nervous System Visualizer Studio -->
+          <div class="organism-studio">
+            <div class="organism-studio-header">
+              <div class="organism-studio-title">
+                <span class="canvas-studio-pulse"></span>
+                <span>BIOLOGICAL MULTI-AGENT NERVOUS SYSTEM // REAL-TIME SYNAPSE SIMULATION</span>
+              </div>
+              <span class="catalog-ref">FSM-STATE-GATE // v2.4</span>
+            </div>
+
+            <!-- Agent Nodes Graph Flow -->
+            <div class="organism-graph-flow" id="organismNodesFlow">
+              <div class="organism-node-pill active" data-agent="oracle">
+                <div class="node-pill-icon">👁️</div>
+                <div class="node-pill-info">
+                  <span class="node-pill-role">01 // DISCOVERY</span>
+                  <span class="node-pill-name">Oracle</span>
+                </div>
+              </div>
+              <div class="organism-flow-arrow">→</div>
+              <div class="organism-node-pill" data-agent="researcher">
+                <div class="node-pill-icon">🔬</div>
+                <div class="node-pill-info">
+                  <span class="node-pill-role">02 // TECH AUDIT</span>
+                  <span class="node-pill-name">Researcher</span>
+                </div>
+              </div>
+              <div class="organism-flow-arrow">→</div>
+              <div class="organism-node-pill" data-agent="strategist">
+                <div class="node-pill-icon">♟️</div>
+                <div class="node-pill-info">
+                  <span class="node-pill-role">03 // PSYCH ANGLE</span>
+                  <span class="node-pill-name">Strategist</span>
+                </div>
+              </div>
+              <div class="organism-flow-arrow">→</div>
+              <div class="organism-node-pill" data-agent="sniper">
+                <div class="node-pill-icon">🎯</div>
+                <div class="node-pill-info">
+                  <span class="node-pill-role">04 // COPYWRITING</span>
+                  <span class="node-pill-name">Sniper</span>
+                </div>
+              </div>
+              <div class="organism-flow-arrow">→</div>
+              <div class="organism-node-pill" data-agent="controller">
+                <div class="node-pill-icon">⚡</div>
+                <div class="node-pill-info">
+                  <span class="node-pill-role">05 // FSM GATES</span>
+                  <span class="node-pill-name">Controller</span>
+                </div>
+              </div>
+              <div class="organism-flow-arrow">↺</div>
+              <div class="organism-node-pill" data-agent="evolution">
+                <div class="node-pill-icon">🧬</div>
+                <div class="node-pill-info">
+                  <span class="node-pill-role">06 // GENETIC LOOP</span>
+                  <span class="node-pill-name">Evolution</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Agent Detail & Evolutionary Weights Dashboard -->
+            <div class="organism-dash-grid">
+              <!-- Left: Agent Live Telemetry & Model Routing -->
+              <div class="organism-agent-panel">
+                <div class="agent-panel-header">
+                  <span class="agent-panel-tag" id="orgAgentTag">ACTIVE AGENT: ORACLE // DISCOVERY</span>
+                  <span class="agent-model-pill" id="orgAgentModel">Gemini 2.5 Flash</span>
+                </div>
+                <p class="agent-panel-desc" id="orgAgentDesc">
+                  Continuous market scanner identifying enterprise targets exhibiting active growth, high technical friction, or budget signals via deep web scraping and DOM heuristics.
+                </p>
+                <div class="agent-panel-io">
+                  <div class="agent-io-col">
+                    <span class="io-label">INPUT STREAM:</span>
+                    <span class="io-val" id="orgAgentInput">Target Web Domains, LinkedIn Roster, Job Board Signals</span>
+                  </div>
+                  <div class="agent-io-col">
+                    <span class="io-label">OUTPUT BUFFER:</span>
+                    <span class="io-val" id="orgAgentOutput">Verified Company Entities with HTTP status &amp; DNS records</span>
+                  </div>
+                </div>
+                <pre class="agent-console-code" id="orgAgentCode">npm run oracle:dry  # Discovers candidates &amp; persists to Supabase 'leads'</pre>
+              </div>
+
+              <!-- Right: 4-Pillar Evolutionary Fitness Sliders -->
+              <div class="organism-pillars-panel">
+                <div class="pillars-title">
+                  <span>🧬 Self-Learning Evolutionary Weights (4 Pillars)</span>
+                  <span class="pillars-status" id="orgPillarStatus">GEN: 42 // FITNESS: 94.6%</span>
+                </div>
+                <div class="pillar-slider-item">
+                  <div class="pillar-label-row">
+                    <span>ANGLE (Psychological Framework)</span>
+                    <span class="pillar-weight-val" id="valPillarAngle">0.88</span>
+                  </div>
+                  <div class="pillar-bar-track"><div class="pillar-bar-fill" id="fillPillarAngle" style="width: 88%;"></div></div>
+                </div>
+                <div class="pillar-slider-item">
+                  <div class="pillar-label-row">
+                    <span>SIGNAL (Audited Tech Pain Point)</span>
+                    <span class="pillar-weight-val" id="valPillarSignal">0.94</span>
+                  </div>
+                  <div class="pillar-bar-track"><div class="pillar-bar-fill" id="fillPillarSignal" style="width: 94%;"></div></div>
+                </div>
+                <div class="pillar-slider-item">
+                  <div class="pillar-label-row">
+                    <span>TIMING (Executive Schedule Heuristics)</span>
+                    <span class="pillar-weight-val" id="valPillarTiming">0.76</span>
+                  </div>
+                  <div class="pillar-bar-track"><div class="pillar-bar-fill" id="fillPillarTiming" style="width: 76%;"></div></div>
+                </div>
+                <div class="pillar-slider-item">
+                  <div class="pillar-label-row">
+                    <span>QUALITY (Perplexity &amp; Spam Immunity)</span>
+                    <span class="pillar-weight-val" id="valPillarQuality">0.98</span>
+                  </div>
+                  <div class="pillar-bar-track"><div class="pillar-bar-fill" id="fillPillarQuality" style="width: 98%;"></div></div>
+                </div>
+                <button class="btn-secondary" id="btnMutateWeights" style="width: 100%; margin-top: 0.85rem; padding: 0.45rem; font-size: 0.78rem; font-family: var(--font-mono); justify-content: center;">
+                  <span>Simulate Genetic Mutation Iteration 🧬</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="tech-spec-bar">
+            <div class="spec-item"><span class="spec-key">Architecture</span><span class="spec-val">6-Agent Nervous System · FSM Gates</span></div>
+            <div class="spec-item"><span class="spec-key">Models</span><span class="spec-val">Gemini 2.5 Flash + DeepSeek R1</span></div>
+            <div class="spec-item"><span class="spec-key">Database</span><span class="spec-val">Supabase PostgreSQL Layer</span></div>
+            <div class="spec-item"><span class="spec-key">Local Path</span><span class="spec-val">/home/suraj/Suraj/MY_OS/Thinking Organism</span></div>
+          </div>
+        </article>
+
+        <!-- ── BENTO CARD 3: UAV Strategic Deconfliction in Microsoft AirSim (Span 6) ── -->
+        <article class="bento-card bento-col-6" data-tags="robotics rl ai" id="rl">
+          <span class="card-watermark-num">03</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill status-amber">● SIMULATION RESEARCH</span>
+            <span class="catalog-ref">EXP-RL-04 // AIRSIM</span>
+            <div class="card-tags">
+              <span class="card-tag">Double DQN</span>
+              <span class="card-tag">HER</span>
+              <span class="card-tag">Microsoft AirSim</span>
+              <span class="card-tag">PyTorch</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">UAV Strategic Deconfliction with Deep Reinforcement Learning</h3>
+          <p class="card-desc">
+            Autonomous multi-rotor 3D path planning and collision deconfliction in high-density urban airspace. Implemented a <strong>Double DQN with Hindsight Experience Replay (HER)</strong> to solve sparse reward navigation bottlenecks in Microsoft AirSim.
+          </p>
+
+          <div class="bottleneck-box">
+            <div class="bottleneck-title">Algorithmic Innovation</div>
+            <p class="bottleneck-text">
+              Incorporated curriculum learning and curiosity-driven exploration to enable drones to navigate dynamic 3D obstacle corridors without GPS lock.
+            </p>
+          </div>
+
+          <!-- ── Interactive 3D UAV Drone Flight Simulator ── -->
+          <div class="drone-sim-container">
+            <div class="drone-sim-header">
+              <span class="drone-sim-title">
+                <span class="canvas-studio-pulse"></span>
+                <span>AIRSIM 3D FLIGHT CORRIDOR // DOUBLE DQN + HER SIMULATION</span>
+              </span>
+              <span class="catalog-ref">RL-AIRSIM-UAV // 60 FPS</span>
+            </div>
+            <div class="drone-canvas-wrap" id="droneCanvasWrap">
+              <canvas id="droneFlightCanvas"></canvas>
+              <div class="drone-hud-overlay">
+                <div class="hud-item"><span class="hud-label">UAV STATE:</span><span class="hud-val" id="hudDroneState" style="color: var(--accent-emerald);">AUTONOMOUS FLIGHT</span></div>
+                <div class="hud-item"><span class="hud-label">ALTITUDE / VEL:</span><span class="hud-val" id="hudDroneAlt">Z: 14.2m · 4.8 m/s</span></div>
+                <div class="hud-item"><span class="hud-label">LIDAR CORRIDOR:</span><span class="hud-val" id="hudDroneLidar">CLEAR // 8 RAYS ACTIVE</span></div>
+                <div class="hud-item"><span class="hud-label">HER BUFFER:</span><span class="hud-val">100K Steps · Reward: +98.4</span></div>
+              </div>
+            </div>
+            <div class="drone-sim-controls">
+              <button class="preset-btn active" id="btnDroneAuto">Auto Deconfliction</button>
+              <button class="preset-btn" id="btnDroneEvade">Evade Obstacle</button>
+              <button class="preset-btn" id="btnDroneLidar">Toggle LIDAR Rays</button>
+            </div>
+          </div>
+
+          <div class="tech-spec-bar">
+            <div class="spec-item"><span class="spec-key">Engine</span><span class="spec-val">Unreal Engine 4 + AirSim</span></div>
+            <div class="spec-item"><span class="spec-key">Algorithm</span><span class="spec-val">Double DQN (N-step) + HER</span></div>
+            <div class="spec-item"><span class="spec-key">Framework</span><span class="spec-val">PyTorch · Gymnasium</span></div>
+          </div>
+        </article>
+
+        <!-- ── BENTO CARD 4: AIVA Local RAG Voice Assistant (Span 6) ── -->
+        <article class="bento-card bento-col-6" data-tags="genai ai" id="genai">
+          <span class="card-watermark-num">04</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● PRIVATE / OFFLINE AI</span>
+            <span class="catalog-ref">SYS-AIVA-05 // EDGE</span>
+            <div class="card-tags">
+              <span class="card-tag">DeepSeek Coder</span>
+              <span class="card-tag">ChromaDB</span>
+              <span class="card-tag">Ollama</span>
+              <span class="card-tag">Whisper</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">AIVA — Private Local RAG Voice Assistant</h3>
+          <p class="card-desc">
+            A zero-cloud, 100% private desktop voice assistant executing RAG queries over personal codebases and technical documentation. Streams quantized inference with sub-second response times on consumer hardware.
+          </p>
+
+          <div class="bottleneck-box">
+            <div class="bottleneck-title">RAG Vector Architecture</div>
+            <p class="bottleneck-text">
+              Uses high-density sentence embeddings stored in ChromaDB paired with LangChain retrieval chains to feed contextual system snippets into DeepSeek Coder.
+            </p>
+          </div>
+
+          <div class="tech-spec-bar">
+            <div class="spec-item"><span class="spec-key">LLM</span><span class="spec-val">DeepSeek Coder / Qwen (GGUF)</span></div>
+            <div class="spec-item"><span class="spec-key">Vector Store</span><span class="spec-val">ChromaDB + Cosine Distance</span></div>
+            <div class="spec-item"><span class="spec-key">Latency</span><span class="spec-val">&lt; 850ms First Token</span></div>
+          </div>
+        </article>
+
+        <!-- ── BENTO CARD 5: AgriSmart Precision Agricultural IoT (Span 6) ── -->
+        <article class="bento-card bento-col-6" data-tags="iot robotics ai" id="agrismart">
+          <span class="card-watermark-num">05</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill">● EDGE FIRMWARE // DUAL-ESP32 MESH</span>
+            <span class="catalog-ref">SYS-AGRI-05 // VPD-PID</span>
+            <div class="card-tags">
+              <span class="card-tag">ESP32 FreeRTOS</span>
+              <span class="card-tag">Sensirion SHT40</span>
+              <span class="card-tag">SCD40 NDIR</span>
+              <span class="card-tag">VPD Calculus</span>
+              <span class="card-tag">Supabase Realtime</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">AgriSmart — Precision Environmental Control &amp; Dual-ESP32 Mesh</h3>
+          <p class="card-desc">
+            High-reliability agricultural edge IoT firmware regulating closed-loop microclimates for commercial indoor cultivation. Computes live <strong>Vapor Pressure Deficit (VPD)</strong> and orchestrates ultrasonic fogging, ventilation, and ceramic heat exchangers over an asynchronous master-worker mesh.
+          </p>
+
+          <!-- Interactive Live VPD Telemetry Studio Widget -->
+          <div class="agrismart-sim-studio">
+            <div class="agrismart-sim-header">
+              <span class="drone-sim-title">
+                <span class="canvas-studio-pulse"></span>
+                <span>LIVE SENSOR TELEMETRY &amp; VPD COMPUTATION</span>
+              </span>
+              <span class="catalog-ref">ESP32-SPIFFS // 100Hz</span>
+            </div>
+
+            <div class="agrismart-sim-body">
+              <div class="sim-slider-row">
+                <div class="sim-slider-label">
+                  <span>Temperature (SHT40):</span>
+                  <span class="sim-slider-val" id="valAgriTemp">24.0°C</span>
+                </div>
+                <input type="range" id="sliderAgriTemp" min="15" max="38" step="0.5" value="24" class="fk-range-slider">
+              </div>
+
+              <div class="sim-slider-row">
+                <div class="sim-slider-label">
+                  <span>Relative Humidity:</span>
+                  <span class="sim-slider-val" id="valAgriHumidity">65%</span>
+                </div>
+                <input type="range" id="sliderAgriHumidity" min="30" max="95" step="1" value="65" class="fk-range-slider">
+              </div>
+
+              <!-- Calculated VPD Gauge Box -->
+              <div class="vpd-result-box">
+                <div class="vpd-result-meta">
+                  <span class="vpd-label">CALCULATED VAPOR PRESSURE DEFICIT:</span>
+                  <span class="vpd-status-badge" id="agriVpdStatus">OPTIMAL TRANSPIRATION</span>
+                </div>
+                <div class="vpd-val-display" id="agriVpdVal">0.98 kPa</div>
+                <div class="vpd-meter-bar">
+                  <div class="vpd-meter-fill" id="agriVpdFill" style="width: 48%; background: var(--accent-emerald);"></div>
+                </div>
+              </div>
+
+              <!-- Live Actuator Readouts -->
+              <div class="agrismart-telemetry-grid">
+                <div class="agri-tele-item">
+                  <span class="tele-k">FOGGER PID:</span>
+                  <span class="tele-v" id="agriFoggerState">IDLE // 0%</span>
+                </div>
+                <div class="agri-tele-item">
+                  <span class="tele-k">HEATER RELAY:</span>
+                  <span class="tele-v" id="agriHeaterState">OFF // 0%</span>
+                </div>
+                <div class="agri-tele-item">
+                  <span class="tele-k">CO2 NDIR:</span>
+                  <span class="tele-v">785 ppm</span>
+                </div>
+                <div class="agri-tele-item">
+                  <span class="tele-k">SOIL VWC:</span>
+                  <span class="tele-v">41.8%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-spec-bar">
+            <div class="spec-item"><span class="spec-key">Microcontroller</span><span class="spec-val">Dual ESP32-WROOM</span></div>
+            <div class="spec-item"><span class="spec-key">Protocol</span><span class="spec-val">I2C + SPIFFS Local Cache</span></div>
+            <div class="spec-item"><span class="spec-key">Sync Latency</span><span class="spec-val">&lt; 25ms to Cloud</span></div>
+          </div>
+        </article>
+
+        <!-- ── BENTO CARD 6: GATE Nexus Higher Math Engine (Span 6) ── -->
+        <article class="bento-card bento-col-6" data-tags="ai genai" id="gatenexus">
+          <span class="card-watermark-num">06</span>
+          <div class="card-meta-top">
+            <span class="card-status-pill status-amber">● HIGHER MATHEMATICAL ENGINE</span>
+            <span class="catalog-ref">SYS-NEXUS-06 // GATE-DA</span>
+            <div class="card-tags">
+              <span class="card-tag">Linear Algebra</span>
+              <span class="card-tag">SVD Decomposition</span>
+              <span class="card-tag">Markov Chains</span>
+              <span class="card-tag">Convex Optimization</span>
+              <span class="card-tag">Python SciPy</span>
+            </div>
+          </div>
+
+          <h3 class="card-title">GATE Nexus — Interactive Benchmark Engine &amp; Algorithmic Solver</h3>
+          <p class="card-desc">
+            An interactive computational platform exploring the rigorous mathematical foundations benchmarked in the national <strong>GATE DA examination</strong>. Demonstrates real-time matrix decomposition, Markov stationary distributions, and gradient descent optimization contours.
+          </p>
+
+          <!-- Interactive Math Benchmark Explorer Widget -->
+          <div class="nexus-sim-studio">
+            <div class="nexus-sim-header">
+              <span class="drone-sim-title">
+                <span class="canvas-studio-pulse"></span>
+                <span>INTERACTIVE COMPUTATIONAL BENCHMARK SOLVER</span>
+              </span>
+              <span class="catalog-ref">GATE-DA-AI // NUMPY</span>
+            </div>
+
+            <div class="nexus-sim-body">
+              <div class="nexus-btn-group">
+                <button class="nexus-tab-btn active" data-nexus="svd">Matrix SVD</button>
+                <button class="nexus-tab-btn" data-nexus="markov">Markov Chain</button>
+                <button class="nexus-tab-btn" data-nexus="grad">Gradient Descent</button>
+              </div>
+
+              <div class="nexus-display-panel">
+                <div class="nexus-panel-title" id="nexusTitle">Singular Value Decomposition (A = U · Σ · Vᵀ)</div>
+                <div class="nexus-formula" id="nexusFormula">$$\sigma_1 = 4.828, \quad \sigma_2 = 1.172, \quad \text{Condition Number } \kappa = 4.12$$</div>
+                <p class="nexus-desc" id="nexusDesc">
+                  Transforms arbitrary $m \times n$ transformation matrices into orthogonal coordinate bases and singular values, revealing low-rank subspace approximations and principal variance directions.
+                </p>
+                <div class="nexus-code-snippet" id="nexusCode">U, S, Vt = np.linalg.svd(A_covariance); energy_ratio = np.sum(S[:k]) / np.sum(S)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-spec-bar">
+            <div class="spec-item"><span class="spec-key">Foundation</span><span class="spec-val">GATE DA Benchmark</span></div>
+            <div class="spec-item"><span class="spec-key">Solvers</span><span class="spec-val">SciPy, NumPy, SymPy</span></div>
+            <div class="spec-item"><span class="spec-key">LaTeX Output</span><span class="spec-val">Publication Quality</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FULL-SCREEN TECHNICAL BLUEPRINT MODAL ═══ -->
+  <div class="blueprint-modal-backdrop" id="blueprintModalBackdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="blueprint-modal">
+      <div class="blueprint-header">
+        <div>
+          <div class="blueprint-meta-tag">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <span>CAD-ARCH-2025 // SYSTEM SPECIFICATION</span>
+          </div>
+          <h2 class="blueprint-title">MANAS Humanoid &amp; 6-DOF Autonomous Pipeline</h2>
+        </div>
+        <button class="blueprint-close-btn" id="closeBlueprintBtn" aria-label="Close Blueprint Modal">✕</button>
+      </div>
+
+      <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 2rem; line-height: 1.6;">
+        Architectural schematic showing the full bidirectional loop from natural language Indic speech down to physical bus servo actuation and Omniverse digital twin feedback. Click any node below to inspect hardware specs and latency budgets.
+      </p>
+
+      <div class="blueprint-nodes-grid" id="blueprintNodesGrid">
+        <div class="blueprint-node-card active" data-node="stt">
+          <div class="node-card-num">01 // INGESTION</div>
+          <div class="node-card-title">Whisper &amp; Indic STT Node</div>
+          <div class="node-card-desc">Processes multi-dialect Indian acoustic audio buffers with noise suppression and tokenization.</div>
+          <span class="node-metric-pill">14ms · WebRTC Stream</span>
+        </div>
+
+        <div class="blueprint-node-card" data-node="llm">
+          <div class="node-card-num">02 // COGNITION</div>
+          <div class="node-card-title">4-bit GGUF Brain Node</div>
+          <div class="node-card-desc">Local Qwen 4B / DeepSeek LLM generates verified task graphs and robotic target coordinates without cloud dependence.</div>
+          <span class="node-metric-pill">38ms · Local Inference</span>
+        </div>
+
+        <div class="blueprint-node-card" data-node="ik">
+          <div class="node-card-num">03 // KINEMATICS</div>
+          <div class="node-card-title">6-DOF Trac-IK &amp; MoveIt 2</div>
+          <div class="node-card-desc">Calculates Jacobian inverse kinematics with collision-free collision mesh planning and obstacle avoidance.</div>
+          <span class="node-metric-pill">8ms · Trac-IK Engine</span>
+        </div>
+
+        <div class="blueprint-node-card" data-node="telemetry">
+          <div class="node-card-num">04 // TELEMETRY</div>
+          <div class="node-card-title">Custom 60+ Hz UDP Bridge</div>
+          <div class="node-card-desc">Binary UDP protocol v2.0 dispatching quaternion orientations and joint positions to the bus servos.</div>
+          <span class="node-metric-pill">&lt; 16ms · Dual Ring Buffer</span>
+        </div>
+
+        <div class="blueprint-node-card" data-node="twin">
+          <div class="node-card-num">05 // SYNCHRONIZATION</div>
+          <div class="node-card-title">Isaac Sim &amp; PhysX Digital Twin</div>
+          <div class="node-card-desc">Full 70-link kinematic twin matching real-world joint angles, loads, and contact forces with zero drift.</div>
+          <span class="node-metric-pill">60 FPS · Hardware Sync</span>
+        </div>
+      </div>
+
+      <!-- Detail Inspector -->
+      <div class="blueprint-inspector" id="blueprintInspector">
+        <div class="inspector-row"><span class="inspector-key">SELECTED SUBSYSTEM:</span><span class="inspector-val" id="bpSubsystem">Acoustic Ingestion &amp; Indic Phoneme Parser</span></div>
+        <div class="inspector-row"><span class="inspector-key">HARDWARE / ACCELERATOR:</span><span class="inspector-val" id="bpHardware">Dual MEMS Array · TensorRT FP16</span></div>
+        <div class="inspector-row"><span class="inspector-key">ROS2 MESSAGE TOPIC:</span><span class="inspector-val" id="bpTopic">/audio/voice_command [std_msgs/msg/String]</span></div>
+        <div class="inspector-row"><span class="inspector-key">FAILSAFE / TIMEOUT:</span><span class="inspector-val" id="bpTimeout">50ms sliding window threshold with silence detection</span></div>
+        <pre class="inspector-code" id="bpCode">ros2 run manas_audio indic_stt_node --ros-args -p sample_rate:=16000 -p beam_size:=5</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">SURAJ<span>.SURVE</span></div>
+          <p class="footer-tagline">
+            GATE DA Qualified AI &amp; Robotics Engineer · B.Tech AI &amp; DS @ MMCOE Pune.<br>
+            Bridging cognitive artificial intelligence down to physical kinematics.
+          </p>
+        </div>
+        <div class="footer-links-group">
+          <a href="https://github.com/surajsurve4511" target="_blank" class="footer-link">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" class="footer-link">LinkedIn ↗</a>
+          <a href="mailto:surajsurve02022@gmail.com" class="footer-link">surajsurve02022@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; 2026 Suraj Prakash Surve. All technical schematics &amp; systems engineered with verified rigor.
+        </div>
+        <div class="footer-badge">
+          <span>● SYSTEM ONLINE // 60Hz</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ COMMAND PALETTE MODAL (⌘K) ═══ -->
+  <div class="cmd-palette-backdrop" id="cmdPaletteBackdrop">
+    <div class="cmd-palette">
+      <div class="cmd-input-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--text-muted);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" class="cmd-input" id="cmdInput" placeholder="Type a command, project, or page..." autocomplete="off">
+        <span class="kbd-badge">ESC to close</span>
+      </div>
+      <div class="cmd-results" id="cmdResults">
+        <div class="cmd-group-title">Pages</div>
+        <div class="cmd-item" data-action="nav:index.html"><span>Executive Overview</span><span class="cmd-item-shortcut">Home</span></div>
+        <div class="cmd-item" data-action="nav:projects.html"><span>Projects &amp; 3D Simulators</span><span class="cmd-item-shortcut">Simulators</span></div>
+        <div class="cmd-item" data-action="nav:products.html"><span>Shipped Software Products</span><span class="cmd-item-shortcut">Products</span></div>
+        <div class="cmd-item" data-action="nav:solutions.html"><span>Engineering Solutions Offered</span><span class="cmd-item-shortcut">Solutions</span></div>
+        <div class="cmd-item" data-action="nav:credentials.html"><span>GATE DA National Credential</span><span class="cmd-item-shortcut">Credentials</span></div>
+        <div class="cmd-group-title">Interactive 3D Simulators &amp; Systems</div>
+        <div class="cmd-item" data-action="nav:projects.html#robotics"><span>6-DOF Industrial Arm 3D Simulator (UR5e)</span><span class="cmd-item-shortcut">WebGL</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#agents"><span>Thinking Organism 6-Agent Nervous System</span><span class="cmd-item-shortcut">Multi-Agent</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#rl"><span>AirSim UAV Drone Flight Simulator (Double DQN)</span><span class="cmd-item-shortcut">RL Deep</span></div>
+        <div class="cmd-item" data-action="nav:projects.html#agrismart"><span>AgriSmart Sensor Telemetry &amp; VPD Simulator</span><span class="cmd-item-shortcut">IoT Mesh</span></div>
+        <div class="cmd-item" data-action="nav:products.html#growbox"><span>GrowBox AI Plant Pathology (1K+ Users)</span><span class="cmd-item-shortcut">FMCIII</span></div>
+        <div class="cmd-item" data-action="nav:products.html#messmaster"><span>MessMaster Pro Institutional SaaS</span><span class="cmd-item-shortcut">PostgreSQL</span></div>
+        <div class="cmd-group-title">Actions &amp; Social</div>
+        <div class="cmd-item" data-action="download-resume"><span>Download Verified Resume PDF</span><span class="cmd-item-shortcut">PDF ↗</span></div>
+        <div class="cmd-item" data-action="copy-email"><span>Copy Direct Email Address</span><span class="cmd-item-shortcut">Clipboard</span></div>
+        <div class="cmd-item" data-action="toggle-theme"><span>Toggle Obsidian Dark / Light Theme</span><span class="cmd-item-shortcut">Theme</span></div>
+        <div class="cmd-item" data-action="open-github"><span>Open GitHub Profile (@surajsurve4511)</span><span class="cmd-item-shortcut">GitHub ↗</span></div>
+        <div class="cmd-item" data-action="open-linkedin"><span>Open LinkedIn Network</span><span class="cmd-item-shortcut">LinkedIn ↗</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript Engine -->
+  <script src="js/main.js"></script>
+</body>
+</html>
