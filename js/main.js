@@ -22,9 +22,9 @@ document.addEventListener('DOMContentLoaded', () => {
     'AI & Robotics Engineer',
     'ROS2 & Digital Twin Developer',
     'GATE DA Qualified Engineer',
-    'Building MANAS Humanoid (70 Links)',
+    '6-DOF AI Robotic Arm (M CAD Solutions)',
     'Generative AI & LLM Builder',
-    'Full-Stack Developer (1K+ Live Users)',
+    'GrowBox AI Platform (382 Live Users)',
     'Deep Reinforcement Learning (AirSim)'
   ];
   const tw = document.getElementById('typewriter');
@@ -156,7 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     step2: {
       title: "02. LOCAL LLM INTENT & REASONING (QWEN/DEEPSEEK)",
-      topic: "/robot/target_intent [manas_msgs/msg/TaskIntent]",
+      topic: "/arm/target_intent [mcad_msgs/msg/TaskIntent]",
       latency: "38ms (4-bit GGUF via Ollama/vLLM)",
       protocol: "LangChain JSON Parser + CoT Prompting",
       code: "intent = brain_node.reason(prompt=\"pick blue cylinder\")\n# Extracted: {action: 'PICK', object: 'cylinder_blue', coords: [0.35, -0.12, 0.18]}"
@@ -1379,39 +1379,39 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const blueprintDatabase = {
     stt: {
-      subsystem: 'Acoustic Ingestion & Indic Phoneme Parser',
-      hardware: 'Dual MEMS Microphone Array · TensorRT FP16 On-Device',
+      subsystem: 'Verbal Directive Ingestion & Phoneme Parser',
+      hardware: 'Dual Microphone Array · Local Audio Processing',
       topic: '/audio/voice_command [std_msgs/msg/String]',
       timeout: '50ms sliding window threshold with silence auto-detection',
-      code: 'ros2 run manas_audio indic_stt_node --ros-args -p sample_rate:=16000 -p beam_size:=5'
+      code: 'ros2 run mcad_voice voice_node --ros-args -p sample_rate:=16000'
     },
     llm: {
-      subsystem: 'Quantized LLM Cognitive Reasoning & Task Decomposition',
-      hardware: '4-bit GGUF via Ollama / vLLM (Zero Cloud Roundtrip)',
-      topic: '/robot/target_intent [manas_msgs/msg/TaskIntent]',
-      timeout: '120ms token budget limit with strict JSON Schema verification',
-      code: 'def parse_intent(query: str) -> TaskGraph:\n    return brain_node.reason(prompt=query, grammar="task_schema.gbnf")'
+      subsystem: 'Brain Node: Ollama LLM + YOLO World 3D Grounding',
+      hardware: 'Local Ollama LLM + Vision Grounding (Zero Cloud Dependency)',
+      topic: '/arm/target_intent [mcad_msgs/msg/TaskIntent]',
+      timeout: '120ms token budget limit with strict JSON verification',
+      code: 'def parse_intent(query: str) -> TaskGraph:\n    return brain_node.reason(prompt=query, model="ollama_yolo_world")'
     },
     ik: {
-      subsystem: '6-DOF Analytical Jacobian & MoveIt 2 Collision Avoidance',
-      hardware: 'Real-time Linux PREEMPT_RT Kernel (x86_64)',
+      subsystem: '6-DOF Analytical Jacobian & MoveIt Trajectory Planning',
+      hardware: 'ROS2 Humble Kinematics Pipeline',
       topic: '/arm_controller/joint_trajectory [trajectory_msgs/msg/JointTrajectory]',
-      timeout: '8ms cycle budget; Trac-IK convergence threshold 1e-4',
+      timeout: '8ms cycle budget; analytical IK convergence threshold 1e-4',
       code: 'arm_group.set_planner_id("RRTConnectkConfigDefault")\narm_group.plan_and_execute(target_pose)'
     },
     telemetry: {
-      subsystem: 'Custom High-Speed Binary UDP Telemetry Bridge v2.0',
-      hardware: 'Hardware SPI / High-Speed Serial RS485 Bus',
+      subsystem: 'High-Speed Bus Servo Serial & AWS IoT Fleet Telemetry',
+      hardware: 'Smart Serial Bus Servo Interface · AWS IoT Core Gateway',
       topic: '/joint_states [sensor_msgs/msg/JointState] @ 60+ Hz',
       timeout: '16.6ms deadline watchdog; auto-holds pose on missing frame',
-      code: 'struct TelemetryFrame {\n    uint32_t seq_id;\n    float joint_angles[6];\n    float imu_quaternion[4];\n};'
+      code: 'struct TelemetryFrame {\n    uint32_t seq_id;\n    float joint_angles[6];\n    float bus_currents[6];\n};'
     },
     twin: {
-      subsystem: 'NVIDIA Isaac Sim & PhysX Real-Time Digital Twin',
-      hardware: 'Omniverse RTX Renderer · USD Stage Synchronization',
-      topic: '/isaac_twin/joint_states [sensor_msgs/msg/JointState]',
-      timeout: '0.016s simulation step; 0 drift state observer matrix',
-      code: 'world.step(render=True)\nisaac_robot.set_joint_positions(synced_hardware_angles)'
+      subsystem: 'Gazebo Simulation Twin & Kinesthetic Waypoint Replay',
+      hardware: 'Gazebo Physics Engine · ROS2 JointState Bridge',
+      topic: '/gazebo_twin/joint_states [sensor_msgs/msg/JointState]',
+      timeout: '0.016s simulation step; zero drift state observer',
+      code: 'gazebo_twin.sync_step()\narm_model.set_joint_positions(synced_hardware_angles)'
     }
   };
 
