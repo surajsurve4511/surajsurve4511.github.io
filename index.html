@@ -1,687 +1,279 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Suraj Prakash Surve · AI &amp; Robotics Engineer · GATE DA Qualified</title>
-  <meta name="description" content="Executive portfolio of Suraj Prakash Surve — GATE DA Qualified AI &amp; Robotics Engineer. Bridging cognitive artificial intelligence down to physical kinematics, industrial digital twins, and autonomous swarms.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suraj Surve — AI &amp; Robotics Engineer</title>
+<meta name="description" content="GATE DA qualified AI &amp; robotics engineer. Humanoid robots, LLM-driven arms, RAG systems and production apps with 1K+ live users.">
+<meta property="og:title" content="Suraj Surve — AI &amp; Robotics Engineer">
+<meta property="og:description" content="Humanoids, digital twins, LLM pipelines and production apps. GATE DA qualified.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surajsurve4511.github.io">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f0f0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script>
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})();
+</script>
+<style>
+:root{--bg:#0f0f0d;--fg:#ece8dd;--mut:#8f8b7e;--line:#262520;--card:#161512;--acc:#ff6a3d;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'Geist Mono',ui-monospace,Menlo,monospace;--w:1080px}
+[data-theme=light]{--bg:#f4f1ea;--fg:#16150f;--mut:#6b685d;--line:#d9d4c6;--card:#fbf9f4;--acc:#d93a0f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--acc);color:var(--bg)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+h2{font:400 clamp(2rem,5vw,3.3rem)/1.08 var(--serif);margin-bottom:48px;max-width:20ch}
+h2 em,h1 em{font-style:italic;color:var(--acc)}
+.mono{font-family:var(--mono)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font:400 1.35rem var(--serif);margin-right:auto}
+.logo i{color:var(--acc)}
+nav{display:flex;gap:22px;font-size:14px;color:var(--mut);overflow-x:auto;scrollbar-width:none}
+nav a{white-space:nowrap;transition:color .2s}nav a:hover,nav a.on{color:var(--fg)}
+#theme{background:none;border:1px solid var(--line);color:var(--fg);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:15px;flex:none}
+#theme:hover{border-color:var(--acc)}
+/* hero */
+.hero{padding:80px 0 72px;border:0}
+.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;font:500 12px var(--mono);border:1px solid var(--line);border-radius:99px;padding:6px 14px;color:var(--mut);margin-bottom:28px}
+.chip b{width:7px;height:7px;border-radius:50%;background:var(--acc);animation:p 2s infinite}
+@keyframes p{50%{opacity:.25}}
+h1{font:400 clamp(3.2rem,9vw,6.6rem)/.95 var(--serif);letter-spacing:-.02em;margin-bottom:24px}
+.lead{font-size:1.15rem;color:var(--mut);max-width:50ch;margin-bottom:32px}
+.lead strong{color:var(--fg);font-weight:500}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:99px;font-weight:500;font-size:15px;border:1px solid var(--line);transition:.2s}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{transform:translateY(-2px);border-color:var(--acc)}
+.photo{position:relative;justify-self:end;width:min(100%,340px)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;position:relative;z-index:1;filter:grayscale(.25) contrast(1.03)}
+.photo::before{content:'';position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--acc);border-radius:20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:72px}
+.stats div{background:var(--bg);padding:24px}
+.stats b{display:block;font:400 2.6rem/1 var(--serif)}
+.stats span{font-size:13px;color:var(--mut)}
+/* work */
+.feat{display:grid;grid-template-columns:70px 1fr;gap:8px 24px;padding:40px 0;border-top:1px solid var(--line)}
+.feat:first-of-type{border-top:0;padding-top:0}
+.num{font:400 2.4rem var(--serif);color:var(--acc)}
+.feat h3{font:400 1.9rem/1.2 var(--serif);margin-bottom:6px}
+.st{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.st.live{color:#3fbf7f}
+.feat p{color:var(--mut);max-width:68ch}
+.feat ul{list-style:none;margin:16px 0}
+.feat li{padding:8px 0 8px 22px;position:relative;font-size:15px;border-bottom:1px dashed var(--line)}
+.feat li::before{content:'→';position:absolute;left:0;color:var(--acc)}
+.stack{font:400 12.5px/1.8 var(--mono);color:var(--mut)}
+.stack a{color:var(--acc);border-bottom:1px solid}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:72px 0 24px}
+.filters h3{font:400 1.7rem var(--serif);margin-right:auto}
+.f{background:none;border:1px solid var(--line);color:var(--mut);font:500 12px var(--mono);padding:7px 14px;border-radius:99px;cursor:pointer;transition:.2s}
+.f:hover{color:var(--fg)}.f.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:.25s}
+.card:hover{border-color:var(--acc);transform:translateY(-3px)}
+.card h4{font:500 1rem/1.35 var(--sans);display:flex;justify-content:space-between;gap:10px}
+.card h4 span{color:var(--acc)}
+.card p{font-size:14px;color:var(--mut);flex:1}
+/* stack */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px 32px}
+.skills h3{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.skills p{font-size:15px;color:var(--mut)}
+/* timeline */
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.tl div{padding:0 0 38px 30px;position:relative}
+.tl div::before{content:'';position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--mut)}
+.tl .now::before{background:var(--acc);border-color:var(--acc)}
+.tl h3{font:400 1.5rem/1.2 var(--serif)}
+.tl small{display:block;font:400 12px var(--mono);color:var(--mut);margin:4px 0 8px}
+.tl p{color:var(--mut);max-width:70ch;font-size:15px}
+/* creds */
+.gate{border:1px solid var(--acc);border-radius:18px;padding:32px;margin-bottom:40px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 9%,transparent),transparent 60%)}
+.gate h3{font:400 2rem var(--serif);margin:6px 0 10px}
+.gate p{color:var(--mut);max-width:70ch}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.two h3{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.two li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.two li small{display:block;color:var(--mut);font-size:12.5px}
+/* contact */
+.contact{text-align:center}
+.contact h2{margin:0 auto 32px;max-width:16ch}
+.mail{font:400 clamp(1.2rem,4vw,2.4rem) var(--serif);border-bottom:1px solid var(--acc);padding-bottom:4px}
+.links{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin:36px 0;font-size:14px;color:var(--mut)}
+.links a:hover{color:var(--acc)}
+form{max-width:520px;margin:0 auto;display:grid;gap:12px;text-align:left}
+input,textarea{background:var(--card);border:1px solid var(--line);color:var(--fg);padding:13px 16px;border-radius:12px;font:inherit;font-size:15px;width:100%}
+input:focus,textarea:focus{outline:0;border-color:var(--acc)}
+form button{cursor:pointer;font:inherit;font-weight:500}
+#fs{font-size:14px;text-align:center;min-height:22px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:28px 0;font:400 12px var(--mono);color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* motion */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.hero .wrap,.two{grid-template-columns:1fr}.photo{justify-self:start;width:240px;order:-1}.stats{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:1fr}section{padding:72px 0}}
+</style>
 </head>
 <body>
+<header><div class="wrap">
+  <a href="#top" class="logo">Suraj Surve<i>.</i></a>
+  <nav id="nav"><a href="#work">Work</a><a href="#stack">Stack</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+  <button id="theme" aria-label="Toggle light and dark theme">◐</button>
+</div></header>
 
-  <!-- ═══ UNIFIED TOP NAVIGATION HEADER ═══ -->
-  <header class="top-header" id="topHeader">
-    <div class="container top-header-inner">
-      <div class="brand-group">
-        <a href="index.html" class="brand-logo">
-          SURAJ<span>.SURVE</span>
-        </a>
-        <a href="credentials.html" class="nav-cred-pill" title="View National Credential">
-          <span class="pill-dot"></span>
-          <span>GATE DA QUALIFIED</span>
-        </a>
-      </div>
-
-      <nav>
-        <ul class="nav-menu" id="navLinks">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="projects.html">Projects &amp; Simulators</a></li>
-          <li><a href="products.html">Products</a></li>
-          <li><a href="solutions.html">Solutions</a></li>
-          <li><a href="credentials.html">Credentials</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-actions">
-        <button class="sfx-toggle-btn" id="sfxToggleBtn" aria-label="Toggle SFX" title="Mechanical Sound Effects">
-          <span class="sfx-indicator-dot"></span>
-          <span id="sfxLabel">SFX: OFF</span>
-        </button>
-        <button class="btn-cmd" id="cmdTriggerBtn" aria-label="Open Command Palette" title="Command Palette (⌘K)">
-          <span>Search</span>
-          <span class="kbd-badge">⌘K</span>
-        </button>
-        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme" title="Toggle Theme">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="5"></circle>
-            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
-          </svg>
-        </button>
-        <a href="assets/Resume.pdf" class="btn-primary" style="padding: 0.45rem 1rem; font-size: 0.82rem; margin-left: 0.25rem;" download>
-          <span>Resume ↗</span>
-        </a>
-        <button class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- ═══ EXECUTIVE HERO SECTION ═══ -->
-  <section class="hero-section">
-    <canvas id="kinematicHeroCanvas" class="hero-kinematics-canvas" aria-hidden="true"></canvas>
-    <div class="container hero-grid">
-      
-      <!-- Left Column: Typography & Philosophy -->
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="status-indicator"></span>
-          <span>AVAILABLE FOR EMBODIED AI &amp; ROBOTICS CONTRACTS // Q4 2026</span>
-        </div>
-
-        <h1 class="hero-title">
-          Bridging Cognitive Intelligence Down to <br>
-          <span class="hero-title-accent">Physical Kinematics.</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          I am an <strong>AI &amp; Robotics Engineer</strong>, <strong>GATE DA Qualified</strong>, specializing in the intersection of mathematical reasoning, computer vision, and physical actuation. From engineering a <strong>6-DOF robotic arm with an Ollama LLM + YOLO World Brain Node</strong> and Gazebo digital twin at M CAD Solutions to architecting <strong>GrowBox</strong> (serving 382 live users with Google Gemini 2.5 Flash-Lite Vision) and <strong>enterprise hospitality SaaS</strong>, I build production systems where AI meets physical reality.
-        </p>
-
-        <!-- CTA Button Group -->
-        <div class="hero-actions">
-          <a href="projects.html" class="btn-primary">
-            <span>Explore 3D Simulators &amp; Projects ↗</span>
-          </a>
-          <a href="products.html" class="btn-secondary">
-            <span>Shipped Products (382 Users)</span>
-          </a>
-          <a href="credentials.html" class="btn-secondary" style="border-color: rgba(180, 83, 9, 0.4); color: var(--gold-primary);">
-            <span>GATE DA Credential ↗</span>
-          </a>
-        </div>
-
-        <!-- Quick Spec Tags -->
-        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1.75rem;">
-          <span class="card-tag">ROS2 &amp; MoveIt</span>
-          <span class="card-tag">6-DOF Robotic Arm</span>
-          <span class="card-tag">Brain Node (Ollama LLM)</span>
-          <span class="card-tag">GrowBox AI (382 Users)</span>
-          <span class="card-tag">Deep RL (AirSim)</span>
-          <span class="card-tag">PostgreSQL &amp; Supabase RLS</span>
-        </div>
-      </div>
-
-      <!-- Right Column: Luxury Executive Profile Card -->
-      <div class="profile-card-wrap">
-        <div class="profile-card">
-          <div class="profile-corner-accents">
-            <span class="corner-crosshair top-left"></span>
-            <span class="corner-crosshair top-right"></span>
-            <span class="corner-crosshair bottom-left"></span>
-            <span class="corner-crosshair bottom-right"></span>
-          </div>
-
-          <div class="profile-header-meta">
-            <span class="profile-status-pill">● ACTIVE // PUNE, INDIA</span>
-            <span class="profile-serial">SYS-ENG // ID-4511</span>
-          </div>
-
-          <div class="profile-avatar-row">
-            <div class="profile-avatar-ring">
-              <img src="assets/profile.jpeg" alt="Suraj Prakash Surve" class="profile-avatar-img">
-              <div class="avatar-verified-badge" title="National Qualification Verified">✓</div>
-            </div>
-            <div>
-              <div class="profile-name">Suraj Prakash Surve</div>
-              <div class="profile-role">AI &amp; Robotics Engineer</div>
-              <a href="credentials.html" class="profile-badge-gold">
-                <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--gold-primary);"></span>
-                GATE DA Qualified · B.Tech AI &amp; DS (2023–2027)
-              </a>
-            </div>
-          </div>
-
-          <div class="profile-spec-list">
-            <div class="profile-spec-item">
-              <span class="spec-label">CORE DOMAIN:</span>
-              <span class="spec-val">AI Robotics &amp; Full-Stack Systems</span>
-            </div>
-            <div class="profile-spec-item">
-              <span class="spec-label">SIMULATION TWIN:</span>
-              <span class="spec-val">Gazebo · MoveIt · AirSim</span>
-            </div>
-            <div class="profile-spec-item">
-              <span class="spec-label">ROBOTICS OS:</span>
-              <span class="spec-val">ROS2 Humble · MoveIt 2 · C++</span>
-            </div>
-            <div class="profile-spec-item">
-              <span class="spec-label">CURRENT ACTIVE ROLE:</span>
-              <span class="spec-val" style="color: var(--gold-primary); font-weight: 600;">AI Robotics Engineer @ M CAD Solutions</span>
-            </div>
-          </div>
-
-          <div class="profile-actions-bottom">
-            <a href="mailto:surajsurve02022@gmail.com" class="profile-contact-btn">
-              <span>Email: surajsurve02022@gmail.com</span>
-            </a>
-            <div style="display: flex; gap: 0.5rem; width: 100%;">
-              <a href="https://github.com/surajsurve4511" target="_blank" class="profile-social-link">GitHub ↗</a>
-              <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" class="profile-social-link">LinkedIn ↗</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ═══ LIVE SYSTEM TELEMETRY TICKER ═══ -->
-  <div class="telemetry-ticker-wrap">
-    <div class="telemetry-ticker-track">
-      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> SYS-STATUS: NOMINAL</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> ROS2 HUMBLE // MOVEIT &amp; GAZEBO</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot gold"></span> GATE DA // QUALIFIED (DATA SCIENCE &amp; AI)</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot cyan"></span> 6-DOF ROBOTIC ARM // GAZEBO DIGITAL TWIN</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> GROWBOX // 382 LIVE USERS · 429 AI SCANS</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot purple"></span> BRAIN NODE // OLLAMA LLM + YOLO WORLD</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot amber"></span> AIRSIM UAV // DOUBLE DQN + HER (11 SKILLS)</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> MESSMASTER PRO // 36-TABLE POSTGRESQL SAAS</div>
-      <!-- Duplicate set for seamless continuous marquee loop -->
-      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> SYS-STATUS: NOMINAL</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> ROS2 HUMBLE // MOVEIT &amp; GAZEBO</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot gold"></span> GATE DA // QUALIFIED (DATA SCIENCE &amp; AI)</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot cyan"></span> 6-DOF ROBOTIC ARM // GAZEBO DIGITAL TWIN</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot green"></span> GROWBOX // 382 LIVE USERS · 429 AI SCANS</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot purple"></span> BRAIN NODE // OLLAMA LLM + YOLO WORLD</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot amber"></span> AIRSIM UAV // DOUBLE DQN + HER (11 SKILLS)</div>
-      <div class="telemetry-ticker-item"><span class="ticker-dot blue"></span> MESSMASTER PRO // 36-TABLE POSTGRESQL SAAS</div>
-    </div>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="chip rv"><b></b>GATE 2026 DA qualified · Pune, India</div>
+    <h1 class="rv">Robots that <em>think</em>, software that ships.</h1>
+    <p class="lead rv">I'm <strong>Suraj Surve</strong>, an AI &amp; robotics engineer. I build full-body humanoids with LLM cognition and digital twins, language-driven robotic arms, and production apps serving <strong>1K+ real users</strong>.</p>
+    <div class="btns rv"><a class="btn p" href="#work">See the work</a><a class="btn" href="assets/Resume.pdf" download>Download résumé</a><a class="btn" href="#contact">Get in touch</a></div>
   </div>
+  <div class="photo rv"><img src="assets/profile.jpeg" alt="Portrait of Suraj Surve" width="340" height="425"></div>
+</div>
+<div class="wrap"><div class="stats rv">
+  <div><b data-n="1000" data-s="+">0</b><span>live app users</span></div>
+  <div><b data-n="32" data-s="+">0</b><span>systems built</span></div>
+  <div><b data-n="70">0</b><span>links in the MANAS humanoid</span></div>
+  <div><b data-n="21">0</b><span>certifications</span></div>
+</div></div></section>
 
-  <!-- ═══ METRICS BAR ═══ -->
-  <section class="section" style="padding: 1.5rem 0 2rem 0;">
-    <div class="container">
-      <div class="metrics-bar">
-        <div class="metric-item">
-          <div class="metric-val" style="color: var(--gold-primary);">QUALIFIED</div>
-          <div class="metric-lbl">GATE DA National Benchmark</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-val">6-DOF Arm</div>
-          <div class="metric-lbl">AI Robotic Arm &amp; Twin</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-val" style="color: var(--blue-accent);">382 Users</div>
-          <div class="metric-lbl">GrowBox Live App Users</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-val" style="color: var(--accent-emerald);">429 Scans</div>
-          <div class="metric-lbl">AI Plant Diagnoses Served</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ SECTION NAVIGATION TEASERS (THE 4 PILLARS) ═══ -->
-  <section class="section" style="padding-top: 1.5rem;">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">PORTFOLIO DIRECTORY</span>
-        <h2 class="section-title">Explore Engineering Portfolios.</h2>
-        <p class="section-subtitle">
-          Organized into dedicated multi-page hubs with live 3D simulators, shipped products, client solutions, and verified credentials.
-        </p>
-      </div>
-
-      <div class="bento-grid">
-
-        <!-- TEASER 1: PROJECTS & SIMULATORS (Span 7) -->
-        <div class="bento-card bento-col-7" style="padding: 2.5rem; position: relative; overflow: hidden;">
-          <span class="card-watermark-num">01</span>
-          <div class="card-meta-top">
-            <span class="card-status-pill">● INTERACTIVE 3D LAB // THREE.JS WEBGL</span>
-            <span class="catalog-ref">PAGE // PROJECTS.HTML</span>
-          </div>
-
-          <h3 style="font-size: 1.85rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
-            Deep-Tech Projects &amp; 3D Interactive Simulators
-          </h3>
-          <p style="color: var(--text-body); font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem;">
-            Experience real-time interactive physics models right inside your browser:
-          </p>
-
-          <ul style="display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 2rem; list-style: none; padding: 0; font-size: 0.92rem;">
-            <li style="display: flex; align-items: baseline; gap: 0.6rem;">
-              <span style="color: var(--gold-primary); font-weight: 700;">▶</span>
-              <span><strong>6-DOF Industrial Robotic Arm Simulator:</strong> Universal Robots UR5e kinematic chain with PBR lighting, forward/inverse kinematics, coordinate tripods, and 5 industrial presets.</span>
-            </li>
-            <li style="display: flex; align-items: baseline; gap: 0.6rem;">
-              <span style="color: var(--blue-accent); font-weight: 700;">▶</span>
-              <span><strong>Thinking Organism Nervous System:</strong> Bio-inspired 6-agent cognitive loop with live pulsing synapses, genetic prompt mutation simulator, and Supabase persistence.</span>
-            </li>
-            <li style="display: flex; align-items: baseline; gap: 0.6rem;">
-              <span style="color: #16a34a; font-weight: 700;">▶</span>
-              <span><strong>AirSim 3D UAV Drone Corridor:</strong> 3D flight perspective corridor with procedural obstacles, forward LIDAR raycasting, and Double DQN telemetry.</span>
-            </li>
-          </ul>
-
-          <a href="projects.html" class="btn-primary">
-            <span>Launch Projects &amp; 3D Simulators ↗</span>
-          </a>
-        </div>
-
-        <!-- TEASER 2: PRODUCTS (Span 5) -->
-        <div class="bento-card bento-col-5" style="padding: 2.5rem; position: relative; overflow: hidden;">
-          <span class="card-watermark-num">02</span>
-          <div class="card-meta-top">
-            <span class="card-status-pill">● REAL USERS // 382+ ACTIVE</span>
-            <span class="catalog-ref">PAGE // PRODUCTS.HTML</span>
-          </div>
-
-          <h3 style="font-size: 1.85rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
-            Shipped Products &amp; Software
-          </h3>
-          <p style="color: var(--text-body); font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem;">
-            Engineered systems deployed to real users, field environments, and institutional networks:
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;">
-            <div style="background: var(--bg-surface); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
-              <div style="font-weight: 700; font-size: 0.95rem; color: var(--gold-primary);">GrowBox — AI Smart Gardening Platform</div>
-              <div style="font-size: 0.8rem; color: var(--text-muted);">Flutter + FastAPI, 15 Supabase RLS tables, Paystack payments, 382 live users &amp; 429 AI plant diagnoses.</div>
-            </div>
-            <div style="background: var(--bg-surface); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
-              <div style="font-weight: 700; font-size: 0.95rem; color: var(--blue-accent);">MessMaster Pro SaaS</div>
-              <div style="font-size: 0.8rem; color: var(--text-muted);">36-table PostgreSQL schema, Recipe Engine with ingredient depletion, Restaurant Mode with KDS.</div>
-            </div>
-            <div style="background: var(--bg-surface); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
-              <div style="font-weight: 700; font-size: 0.95rem; color: #16a34a;">AgriSmart &amp; Saheli Emergency Safety</div>
-              <div style="font-size: 0.8rem; color: var(--text-muted);">Farm management with Gemini 2.5 Flash RAG (6 regional languages) &amp; offline emergency safety routing.</div>
-            </div>
-          </div>
-
-          <a href="products.html" class="btn-primary">
-            <span>Explore Shipped Products ↗</span>
-          </a>
-        </div>
-
-        <!-- TEASER 3: SOLUTIONS (Span 6) -->
-        <div class="bento-card bento-col-6" style="padding: 2.5rem; position: relative; overflow: hidden;">
-          <span class="card-watermark-num">03</span>
-          <div class="card-meta-top">
-            <span class="card-status-pill">● CONSULTING &amp; CONTRACTS</span>
-            <span class="catalog-ref">PAGE // SOLUTIONS.HTML</span>
-          </div>
-
-          <h3 style="font-size: 1.6rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
-            Engineering Solutions &amp; Capabilities
-          </h3>
-          <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.25rem;">
-            From formulating Denavit-Hartenberg kinematic matrices to orchestrating multi-agent cognitive loops and training continuous RL control policies:
-          </p>
-
-          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.75rem;">
-            <span class="card-tag">Industrial Robotics</span>
-            <span class="card-tag">Isaac Sim Digital Twins</span>
-            <span class="card-tag">Embodied AI</span>
-            <span class="card-tag">Multi-Agent Swarms</span>
-            <span class="card-tag">AirSim Deep RL</span>
-            <span class="card-tag">Precision AgroTech</span>
-          </div>
-
-          <a href="solutions.html" class="btn-primary">
-            <span>View Solutions &amp; 4-Stage Methodology ↗</span>
-          </a>
-        </div>
-
-        <!-- TEASER 4: CREDENTIALS (Span 6) -->
-        <div class="bento-card bento-col-6" style="padding: 2.5rem; position: relative; overflow: hidden;">
-          <span class="card-watermark-num">04</span>
-          <div class="card-meta-top">
-            <span class="card-status-pill">● NATIONAL QUALIFICATION</span>
-            <span class="catalog-ref">PAGE // CREDENTIALS.HTML</span>
-          </div>
-
-          <h3 style="font-size: 1.6rem; font-weight: 700; color: var(--text-heading); margin-bottom: 0.75rem; font-family: 'Inter', sans-serif;">
-            Credentials, Academics &amp; Certifications
-          </h3>
-          <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.25rem;">
-            Officially benchmarked in higher mathematical foundations and computational intelligence:
-          </p>
-
-          <div style="margin-bottom: 1.75rem; display: flex; flex-direction: column; gap: 0.65rem;">
-            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-bottom: 1px dashed var(--border-light); padding-bottom: 0.35rem;">
-              <span style="color: var(--gold-primary); font-weight: 700;">GATE DA QUALIFIED</span>
-              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">Data Science &amp; AI</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-bottom: 1px dashed var(--border-light); padding-bottom: 0.35rem;">
-              <span style="color: var(--text-heading); font-weight: 600;">B.Tech in AI &amp; Data Science</span>
-              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">MMCOE Pune (SPPU)</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; font-size: 0.9rem;">
-              <span style="color: var(--text-muted);">Verified Industry Certifications</span>
-              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-heading);">21+ Global Credentials</span>
-            </div>
-          </div>
-
-          <a href="credentials.html" class="btn-primary">
-            <span>Inspect Verified Credentials ↗</span>
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ 4-TIER EMBODIED AI ARCHITECTURAL PIPELINE ═══ -->
-  <section class="section" id="architecture" style="background: var(--bg-surface); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">DETERMINISTIC EMBODIED STACK</span>
-        <h2 class="section-title">From Cognitive Thought to Physical Actuation.</h2>
-        <p class="section-subtitle">
-          How higher-order mathematical formulation and neural cognition decompose into real-time bus servo kinematics with sub-16ms deterministic synchronization.
-        </p>
-      </div>
-
-      <div class="arch-tiers-grid">
-        <!-- Tier 01 -->
-        <div class="arch-tier-card">
-          <div class="arch-tier-badge">TIER 01 // COGNITIVE REASONING</div>
-          <div class="arch-tier-icon">🧠</div>
-          <h3 class="arch-tier-title">Brain Node: Ollama LLM + YOLO World</h3>
-          <p class="arch-tier-desc">
-            Translates natural language operator prompts into targeted 3D workspace coordinates and action sequences via an on-edge <strong>Ollama LLM + YOLO World Brain Node</strong>, decomposing complex verbal directives into ROS2 action goals.
-          </p>
-          <div class="arch-tier-tags">
-            <span class="card-tag">Ollama Local LLM</span>
-            <span class="card-tag">YOLO World Vision</span>
-            <span class="card-tag">Natural Language &rarr; ROS2</span>
-            <span class="card-tag">Zero Cloud Dependency</span>
-          </div>
-        </div>
-
-        <!-- Tier 02 -->
-        <div class="arch-tier-card">
-          <div class="arch-tier-badge">TIER 02 // MOTION KINEMATICS</div>
-          <div class="arch-tier-icon">📐</div>
-          <h3 class="arch-tier-title">Analytical Jacobians &amp; MoveIt Path Planning</h3>
-          <p class="arch-tier-desc">
-            Formulates Denavit-Hartenberg (DH) kinematic chains for 6-DOF manipulators. Computes analytical inverse kinematics and generates smooth, collision-free joint-space trajectories via <strong>MoveIt / MoveIt 2</strong> in ROS2 Humble.
-          </p>
-          <div class="arch-tier-tags">
-            <span class="card-tag">ROS2 Humble</span>
-            <span class="card-tag">MoveIt 2</span>
-            <span class="card-tag">DH Kinematic Chain</span>
-            <span class="card-tag">Collision-Free Trajectories</span>
-          </div>
-        </div>
-
-        <!-- Tier 03 -->
-        <div class="arch-tier-card">
-          <div class="arch-tier-badge">TIER 03 // TELEMETRY &amp; IOT FLEET</div>
-          <div class="arch-tier-icon">⚡</div>
-          <h3 class="arch-tier-title">High-Speed Bus Serial &amp; AWS IoT Core</h3>
-          <p class="arch-tier-desc">
-            Dispatches serial position commands to smart bus servos, receives live feedback into ROS2 JointState topics, and synchronizes fleet health metrics with a responsive operator dashboard and <strong>AWS IoT Core</strong>.
-          </p>
-          <div class="arch-tier-tags">
-            <span class="card-tag">Bus Servo Serial</span>
-            <span class="card-tag">Operator Dashboard</span>
-            <span class="card-tag">AWS IoT Core</span>
-            <span class="card-tag">Realtime JointState</span>
-          </div>
-        </div>
-
-        <!-- Tier 04 -->
-        <div class="arch-tier-card">
-          <div class="arch-tier-badge">TIER 04 // PHYSICAL ACTUATION &amp; TWIN</div>
-          <div class="arch-tier-icon">🤖</div>
-          <h3 class="arch-tier-title">Gazebo Digital Twin &amp; Kinesthetic Learning</h3>
-          <p class="arch-tier-desc">
-            Synchronizes a physical 3D-printed 6-DOF arm to a <strong>Gazebo digital twin</strong> in real time. Features kinesthetic learning (teach-by-demonstration manual waypoint recording &amp; replay) and dual-camera 3D spatial mapping.
-          </p>
-          <div class="arch-tier-tags">
-            <span class="card-tag">Gazebo Simulation Twin</span>
-            <span class="card-tag">Kinesthetic Learning</span>
-            <span class="card-tag">Dual-Camera 3D Mapping</span>
-            <span class="card-tag">6-DOF Bus Servos</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ EXECUTIVE CAREER & INSTITUTIONAL AFFILIATIONS ═══ -->
-  <section class="section" id="experience" style="padding-top: 3.5rem;">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">TRACK RECORD &amp; ROLES</span>
-        <h2 class="section-title">Industry Experience &amp; Leadership.</h2>
-        <p class="section-subtitle">
-          Proven history delivering production systems across industrial robotics, IoT edge firmware, and enterprise microservices.
-        </p>
-      </div>
-
-      <div class="experience-timeline">
-        <!-- Role 1: M CAD Solutions -->
-        <div class="exp-item">
-          <div class="exp-meta">
-            <span class="exp-period">FEBRUARY 2026 — PRESENT</span>
-            <span class="exp-org">M CAD SOLUTIONS</span>
-            <span class="card-status-pill" style="border-color: rgba(22,163,74,0.3); background: rgba(22,163,74,0.1); color: #16a34a;">● ACTIVE ROLE</span>
-          </div>
-          <div class="exp-content">
-            <h3 class="exp-role">AI Robotics Engineer <span style="font-size: 0.85rem; font-weight: normal; color: var(--text-muted);">(Mentor: Manish Puddar)</span></h3>
-            <p class="exp-desc">
-              Architecting a <strong>6-DOF AI Robotic Arm (3D-printed, bus servos)</strong> with ROS2 Humble, MoveIt, and Gazebo digital twin. Developed an on-edge "Brain Node" integrating Ollama LLM with YOLO World for natural language to MoveIt path planning. Implemented kinesthetic learning (teach-by-demonstration manual waypoint recording &amp; replay), dual-camera 3D spatial mapping, an operator dashboard, and AWS IoT Core fleet telemetry.
-            </p>
-            <div class="exp-tags">
-              <span class="card-tag">ROS2 Humble</span>
-              <span class="card-tag">MoveIt</span>
-              <span class="card-tag">Gazebo Twin</span>
-              <span class="card-tag">Ollama LLM</span>
-              <span class="card-tag">YOLO World</span>
-              <span class="card-tag">Kinesthetic Learning</span>
-              <span class="card-tag">AWS IoT Core</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Role 2: FMCIII Pune -->
-        <div class="exp-item">
-          <div class="exp-meta">
-            <span class="exp-period">DECEMBER 2025 — 2026</span>
-            <span class="exp-org">FMCIII INCUBATION CENTER</span>
-            <span class="card-status-pill" style="border-color: rgba(148,163,184,0.3); background: rgba(148,163,184,0.1); color: var(--text-muted);">● COMPLETED INTERNSHIP</span>
-          </div>
-          <div class="exp-content">
-            <h3 class="exp-role">AI &amp; Backend Engineer — GrowBox Platform</h3>
-            <p class="exp-desc">
-              Engineered backend and AI services for <strong>GrowBox — AI Smart Gardening Platform</strong>, serving <strong>382 registered users</strong> and <strong>429 AI diagnoses</strong> across 216 active gardens with 263 scheduled reminders. Built plant pathology microservices with Gemini Vision and PlantNet APIs. Designed a 15-table Supabase PostgreSQL database with Row Level Security (RLS) and integrated Paystack live payments. <em>(Internship concluded; product live in production).</em>
-            </p>
-            <div class="exp-tags">
-              <span class="card-tag">GrowBox Platform</span>
-              <span class="card-tag">382 Live Users</span>
-              <span class="card-tag">429 AI Diagnoses</span>
-              <span class="card-tag">Supabase RLS (15 Tables)</span>
-              <span class="card-tag">Paystack Payments</span>
-              <span class="card-tag">FastAPI Microservices</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Role 3: Robocon Team Rudra -->
-        <div class="exp-item">
-          <div class="exp-meta">
-            <span class="exp-period">NOVEMBER 2025 — JANUARY 2026</span>
-            <span class="exp-org">ROBOCON TEAM RUDRA (MMCOE)</span>
-            <span class="card-status-pill" style="border-color: rgba(148,163,184,0.3); background: rgba(148,163,184,0.1); color: var(--text-muted);">● COMPLETED ON-SITE</span>
-          </div>
-          <div class="exp-content">
-            <h3 class="exp-role">Autonomous Navigation &amp; CV Engineer</h3>
-            <p class="exp-desc">
-              Engineered real-time computer vision object detection and spatial tracking pipelines using OpenCV and YOLO for national-tier ABU Robocon autonomous mobile robots. Programmed inverse kinematics and motor velocity PID controllers for holonomic omni-drive mobile chassis.
-            </p>
-            <div class="exp-tags">
-              <span class="card-tag">Autonomous Navigation</span>
-              <span class="card-tag">OpenCV</span>
-              <span class="card-tag">YOLO Detection</span>
-              <span class="card-tag">Omni Kinematics</span>
-              <span class="card-tag">PID Motor Control</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Role 4: Infosys Springboard -->
-        <div class="exp-item">
-          <div class="exp-meta">
-            <span class="exp-period">COMPLETED INTERNSHIP</span>
-            <span class="exp-org">INFOSYS SPRINGBOARD</span>
-            <span class="card-status-pill" style="border-color: rgba(148,163,184,0.3); background: rgba(148,163,184,0.1); color: var(--text-muted);">● VERIFIED CERTIFICATION</span>
-          </div>
-          <div class="exp-content">
-            <h3 class="exp-role">AI / ML Engineer Intern — Smart Energy Forecasting</h3>
-            <p class="exp-desc">
-              Engineered an end-to-end <strong>Smart Energy Forecasting model using LSTM networks</strong>, achieving <strong>95% prediction accuracy</strong> on 6 months of continuous IoT smart-meter time-series data. Built an automated data pipeline and containerized production Flask web application for real-time inference and demand analytics.
-            </p>
-            <div class="exp-tags">
-              <span class="card-tag">LSTM Networks</span>
-              <span class="card-tag">95% Accuracy</span>
-              <span class="card-tag">Time-Series IoT</span>
-              <span class="card-tag">Flask Web App</span>
-              <span class="card-tag">Deep Learning</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Role 5: NEURA MMCOE Club -->
-        <div class="exp-item">
-          <div class="exp-meta">
-            <span class="exp-period">JULY 2024 — JULY 2025</span>
-            <span class="exp-org">NEURA AI CLUB (MMCOE)</span>
-            <span class="card-status-pill" style="border-color: rgba(148,163,184,0.3); background: rgba(148,163,184,0.1); color: var(--text-muted);">● COMPLETED TERM</span>
-          </div>
-          <div class="exp-content">
-            <h3 class="exp-role">Vice President</h3>
-            <p class="exp-desc">
-              Spearheaded technical workshops, hackathons, and AI research study groups for over <strong>100+ engineering members</strong>. Mentored junior engineers in deep learning pipelines, ROS2 robotics architectures, and competitive hackathon projects.
-            </p>
-            <div class="exp-tags">
-              <span class="card-tag">Vice President</span>
-              <span class="card-tag">100+ Members Led</span>
-              <span class="card-tag">AI Workshops</span>
-              <span class="card-tag">Hackathon Mentorship</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ DIRECT CONTACT SECTION ═══ -->
-  <section class="section" id="contact" style="background: var(--bg-surface); border-top: 1px solid var(--border-light);">
-    <div class="container" style="max-width: 800px;">
-      <div class="section-header" style="text-align: center;">
-        <span class="section-tag">COMMUNICATION CHANNEL</span>
-        <h2 class="section-title">Get in Touch with Suraj.</h2>
-        <p class="section-subtitle">
-          Whether you are looking to deploy an Isaac Sim digital twin, engineer an embodied AI system, or recruit for an advanced engineering role.
-        </p>
-      </div>
-
-      <div class="bento-card" style="padding: 2.5rem; background: var(--bg-card);">
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
-          <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--gold-primary); text-transform: uppercase;">Direct Email</div>
-            <a href="mailto:surajsurve02022@gmail.com" style="font-weight: 700; color: var(--text-heading); font-size: 0.95rem; text-decoration: none; display: block; margin-top: 0.25rem;">
-              surajsurve02022@gmail.com
-            </a>
-          </div>
-          <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--blue-accent); text-transform: uppercase;">LinkedIn Network</div>
-            <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" style="font-weight: 700; color: var(--text-heading); font-size: 0.95rem; text-decoration: none; display: block; margin-top: 0.25rem;">
-              suraj-surve-327207235 ↗
-            </a>
-          </div>
-          <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #16a34a; text-transform: uppercase;">GitHub Repositories</div>
-            <a href="https://github.com/surajsurve4511" target="_blank" style="font-weight: 700; color: var(--text-heading); font-size: 0.95rem; text-decoration: none; display: block; margin-top: 0.25rem;">
-              @surajsurve4511 ↗
-            </a>
-          </div>
-        </div>
-
-        <form id="contactForm" onsubmit="event.preventDefault(); window.location.href='mailto:surajsurve02022@gmail.com?subject=Inquiry%20via%20Portfolio&body=' + encodeURIComponent(document.getElementById('msgArea').value);">
-          <div style="margin-bottom: 1.25rem;">
-            <label style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-heading); margin-bottom: 0.35rem;">TRANSMIT INQUIRY / MESSAGE</label>
-            <textarea id="msgArea" rows="3" required placeholder="Write your message here..." style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-surface); color: var(--text-heading); font-family: 'Inter', sans-serif; resize: vertical;"></textarea>
-          </div>
-          <div style="display: flex; justify-content: flex-end;">
-            <button type="submit" class="btn-primary" style="padding: 0.75rem 1.75rem;">
-              <span>Send Message via Email ↗</span>
-            </button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ FOOTER ═══ -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-top">
-        <div>
-          <div class="footer-brand">SURAJ<span>.SURVE</span></div>
-          <p class="footer-tagline">
-            GATE DA Qualified AI &amp; Robotics Engineer · B.Tech AI &amp; DS @ MMCOE Pune.<br>
-            Bridging cognitive artificial intelligence down to physical kinematics.
-          </p>
-        </div>
-        <div class="footer-links-group">
-          <a href="https://github.com/surajsurve4511" target="_blank" class="footer-link">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" class="footer-link">LinkedIn ↗</a>
-          <a href="mailto:surajsurve02022@gmail.com" class="footer-link">surajsurve02022@gmail.com</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <div class="footer-copy">
-          &copy; 2026 Suraj Prakash Surve. All technical schematics &amp; systems engineered with verified rigor.
-        </div>
-        <div class="footer-badge">
-          <span>● SYSTEM ONLINE // 60Hz</span>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ═══ COMMAND PALETTE MODAL (⌘K) ═══ -->
-  <div class="cmd-palette-backdrop" id="cmdPaletteBackdrop">
-    <div class="cmd-palette">
-      <div class="cmd-input-wrap">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--text-muted);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input type="text" class="cmd-input" id="cmdInput" placeholder="Type a command, project, or page..." autocomplete="off">
-        <span class="kbd-badge">ESC to close</span>
-      </div>
-      <div class="cmd-results" id="cmdResults">
-        <div class="cmd-group-title">Pages</div>
-        <div class="cmd-item" data-action="nav:index.html"><span>Executive Overview</span><span class="cmd-item-shortcut">Home</span></div>
-        <div class="cmd-item" data-action="nav:projects.html"><span>Projects &amp; 3D Simulators</span><span class="cmd-item-shortcut">Simulators</span></div>
-        <div class="cmd-item" data-action="nav:products.html"><span>Shipped Software Products</span><span class="cmd-item-shortcut">Products</span></div>
-        <div class="cmd-item" data-action="nav:solutions.html"><span>Engineering Solutions Offered</span><span class="cmd-item-shortcut">Solutions</span></div>
-        <div class="cmd-item" data-action="nav:credentials.html"><span>GATE DA National Credential</span><span class="cmd-item-shortcut">Credentials</span></div>
-        <div class="cmd-group-title">Interactive 3D Simulators &amp; Systems</div>
-        <div class="cmd-item" data-action="nav:projects.html#robotics"><span>6-DOF Industrial Arm 3D Simulator (UR5e)</span><span class="cmd-item-shortcut">WebGL</span></div>
-        <div class="cmd-item" data-action="nav:projects.html#agents"><span>Thinking Organism 6-Agent Nervous System</span><span class="cmd-item-shortcut">Multi-Agent</span></div>
-        <div class="cmd-item" data-action="nav:projects.html#rl"><span>AirSim UAV Drone Flight Simulator (Double DQN)</span><span class="cmd-item-shortcut">RL Deep</span></div>
-        <div class="cmd-item" data-action="nav:projects.html#agrismart"><span>AgriSmart Sensor Telemetry &amp; VPD Simulator</span><span class="cmd-item-shortcut">IoT Mesh</span></div>
-        <div class="cmd-item" data-action="nav:products.html#growbox"><span>GrowBox — AI Smart Gardening (382 Users)</span><span class="cmd-item-shortcut">GrowBox</span></div>
-        <div class="cmd-item" data-action="nav:products.html#messmaster"><span>MessMaster Pro Institutional SaaS</span><span class="cmd-item-shortcut">PostgreSQL</span></div>
-        <div class="cmd-group-title">Actions &amp; Social</div>
-        <div class="cmd-item" data-action="download-resume"><span>Download Verified Resume PDF</span><span class="cmd-item-shortcut">PDF ↗</span></div>
-        <div class="cmd-item" data-action="copy-email"><span>Copy Direct Email Address</span><span class="cmd-item-shortcut">Clipboard</span></div>
-        <div class="cmd-item" data-action="toggle-theme"><span>Toggle Obsidian Dark / Light Theme</span><span class="cmd-item-shortcut">Theme</span></div>
-        <div class="cmd-item" data-action="open-github"><span>Open GitHub Profile (@surajsurve4511)</span><span class="cmd-item-shortcut">GitHub ↗</span></div>
-        <div class="cmd-item" data-action="open-linkedin"><span>Open LinkedIn Network</span><span class="cmd-item-shortcut">LinkedIn ↗</span></div>
-      </div>
-    </div>
+<section id="work"><div class="wrap">
+  <div class="eyebrow rv">Selected work</div>
+  <h2 class="rv">Production systems, not <em>classroom</em> experiments.</h2>
+  <div id="feat"></div>
+  <div class="filters rv"><h3>More projects</h3>
+    <button class="f on" data-f="all">All</button><button class="f" data-f="robotics">Robotics</button><button class="f" data-f="ai">AI &amp; GenAI</button><button class="f" data-f="apps">Apps</button>
   </div>
+  <div class="grid" id="grid"></div>
+</div></section>
 
-  <script src="js/main.js"></script>
+<section id="stack"><div class="wrap">
+  <div class="eyebrow rv">Stack</div>
+  <h2 class="rv">From silicon to <em>cloud</em>.</h2>
+  <div class="skills" id="skills"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="eyebrow rv">Experience</div>
+  <h2 class="rv">Where the systems were <em>built</em>.</h2>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section id="credentials"><div class="wrap">
+  <div class="eyebrow rv">Credentials</div>
+  <h2 class="rv">Validated, not <em>self-reported</em>.</h2>
+  <div class="gate rv">
+    <div class="mono" style="font-size:12px;color:var(--acc)">ALL-INDIA · IIT CONDUCTED</div>
+    <h3>GATE 2026 — Data Science &amp; AI, qualified</h3>
+    <p>A national exam covering machine learning, probability &amp; statistics, linear algebra, calculus, algorithms, databases and AI foundations.</p>
+  </div>
+  <div class="two">
+    <div class="rv"><h3>Certifications</h3><ul id="certs"></ul></div>
+    <div class="rv"><h3>Education</h3><ul>
+      <li>B.Tech, AI &amp; Data Science<small>MMCOE, Pune · 2023–2027 · Grade A</small></li>
+      <li>CBSE Class XII — 80%<small>Dhruv Global School, Sangamner · 2023</small></li>
+      <li>CBSE Class X — 95%<small>Vasundhara Academy, Akole · 2021</small></li></ul></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="eyebrow rv">Contact</div>
+  <h2 class="rv">Let's build something <em>hard</em>.</h2>
+  <a class="mail rv" href="mailto:surajsurve02022@gmail.com">surajsurve02022@gmail.com</a>
+  <div class="links rv">
+    <a href="https://www.linkedin.com/in/suraj-surve-327207235" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/surajsurve4511" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://gitlab.com/surajsurve4511" target="_blank" rel="noopener">GitLab ↗</a>
+  </div>
+  <form id="form" class="rv" action="https://formspree.io/f/xyzgkqjw" method="POST">
+    <input name="name" placeholder="Name" required autocomplete="name">
+    <input name="email" type="email" placeholder="Email" required autocomplete="email">
+    <textarea name="message" rows="5" placeholder="What are you working on?" required></textarea>
+    <button class="btn p" type="submit">Send message</button>
+    <p id="fs" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Suraj Surve</span><span>Hand-built · no frameworks · hosted on GitHub Pages</span></div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const feat=[
+{t:'MANAS Humanoid',s:'Active',d:'A full-body humanoid that listens in Indic languages, reasons with a local LLM and acts, mirrored by a live digital twin.',p:['Indic speech-to-text → local Qwen 4B (GGUF) → autonomous task execution in showrooms and campuses','Bidirectional ROS2 ↔ Unity 6 / Isaac Sim twin across 70 links and 54 moving joints over 60+ Hz UDP telemetry','Optical + IMU swing-twist filter removes the collinear-arm singularity in multi-camera motion capture'],k:'ROS2 Humble · Isaac Sim · MoveIt 2 · Unity 6 · Qwen 4B · MediaPipe · OpenCV',n:'Proprietary (M CAD Solutions) · <a href="mailto:surajsurve02022@gmail.com">request a demo</a>'},
+{t:'6-DOF AI Robotic Arm',s:'Active',d:'"Pick the red cube" turned into sub-centimetre, collision-free motion, with every move rehearsed in a digital twin first.',p:['"Brain Node": Ollama extracts intent → YOLO World finds the object → MoveIt plans inverse kinematics','Gazebo twin validates algorithms before they touch ESP32 / Arduino-driven servos','AWS IoT Core streams multi-robot telemetry; Flutter app for control and teach-by-demonstration'],k:'ROS2 · MoveIt · Gazebo · YOLO · Ollama · AWS IoT · Raspberry Pi',n:'Proprietary (M CAD Solutions) · <a href="mailto:surajsurve02022@gmail.com">request a demo</a>'},
+{t:'GrowBox',s:'Live on Play Store',live:1,d:'A solo-built smart gardening companion with AI plant-disease diagnosis, payments and a full admin dashboard. 1K+ users, 429 AI diagnoses, 216 active gardens.',p:['Flutter app (20 screens) on Supabase: Auth, Postgres, Edge Functions, RLS, Realtime','Gemini 2.5 Flash-Lite Vision + PlantNet for diagnosis; Next.js 16 admin with 13 modules','13-step cascading account deletion (Apple 5.1.1) via a security-definer RPC; zero secrets in the APK'],k:'Flutter · Supabase · Next.js 16 · Gemini · GitLab CI · Fastlane'},
+{t:'MessMaster Pro',s:'In development',d:'Multi-tenant SaaS for hospitality operations on a 36-table schema, with a recipe engine that deducts inventory atomically on every POS order.',p:['Order → ingredient lookup → batch inventory update → transaction log, all inside one BEGIN/COMMIT/ROLLBACK','JWT-scoped org_id isolation across 21 API modules; bcrypt, RLS and rate limiting','Supabase Realtime drives kitchen-display tickets and the order state machine'],k:'React 19 · TypeScript · Node.js · Express · PostgreSQL · Zustand'}];
+const more=[
+['Autonomous Drone — Deep RL','Double DQN + HER + curiosity, attention-based fusion of 9 LiDAR and 5 cameras over 10,000+ AirSim episodes.','ai','PyTorch · AirSim','https://github.com/surajsurve4511/UAV-Strategic-Deconfliction-in-Shared-Airspace'],
+['AgriSmart','RAG farm advisor on Gemini, voice-first in six regional languages for low-literacy farmers.','ai','Gemini · ChromaDB · React','https://gitlab.com/surajsurve4511/shrushti'],
+['AIVA','Dockerised RAG voice assistant (DeepSeek Coder + ChromaDB) that runs sandboxed scripts and reads 10+ file formats.','ai','Ollama · Flask · OCR'],
+['InMoov ROS2','89-joint humanoid workspace with dual-arm MoveIt 2 planning, conversational poses and 38 automated tests.','robotics','ROS2 · MoveIt 2 · URDF'],
+['InMoov LLM Control','Offline Qwen GGUF parses natural-language commands into smoothed MoveIt trajectories.','robotics','llama.cpp · ROS2 · Docker'],
+['TwinPhi Unity Studio','Unity 6 simulation studio: 70-link MANAS rig, 16 gestures, 30 Hz motion capture, ROS2 bridge.','robotics','Unity 6 · C# · UDP'],
+['EDITH','Iron-Man-style desktop voice assistant with a holographic arc-reactor HUD and Gemini fallback.','ai','Python · Eel · Gemini'],
+['Saheli SIH','Smart India Hackathon women-safety system: shake-to-SOS, Twilio dispatch, live GPS emergency console.','apps','Flutter · Firebase · Twilio','https://github.com/surajsurve4511/Saheli-SIH'],
+['Thinking Organism','Six-agent lead-generation engine with evolutionary self-optimisation.','ai','Gemini · Supabase · Node.js'],
+['InstaAutomate','Gemini trend discovery, content generation and Meta Graph API auto-publishing.','ai','FastAPI · Gemini','https://github.com/surajsurve4511/Ultimate-Instagram-AI-Automation'],
+['Statistical Inference Copilot','Multi-agent stats copilot: 40+ metrics, five normality tests, auto-built PPTX reports.','ai','FastAPI · R Plumber · Ollama'],
+['AI Data Scientist Copilot','Natural language to executable analysis, 90%+ intent accuracy across seven modules.','ai','Gemini · Streamlit · SciPy'],
+['GATE Nexus','AI exam prep with a Gemini tutor and 16 years of previous-year-question analytics.','apps','React · Node.js · MySQL','https://gitlab.com/surajsurve4511/gateprep'],
+['PrintLab Pune','3D-printing marketplace with volumetric pricing, maker management and Razorpay billing.','apps','React 19 · Razorpay'],
+['LifeSync','AI-powered shared OS for couples: finances, chores, health, calendar, Supabase RLS.','apps','React · NestJS · Prisma'],
+['UnifiedSec Framework','Modular cybersecurity framework, nine packages from network recon to SAST scanning.','apps','Python · Scapy · FastAPI']];
+const skills={'Robotics & embedded':'ROS2, MoveIt 2, Gazebo, Isaac Sim / Lab / ROS, Digital Twins, PX4, Raspberry Pi, ESP32, Micro-ROS, SLAM, URDF/XACRO, Jetson',
+'Deep learning & vision':'PyTorch, TensorFlow, YOLO (v8–v12, World), OpenCV, MediaPipe, ONNX, CUDA / TensorRT, LSTM, Attention',
+'Reinforcement learning':'Double DQN, N-step returns, HER, curriculum learning, curiosity-driven exploration, AirSim',
+'Generative AI':'RAG pipelines, LangChain, Gemini 2.5, Ollama, Qwen, DeepSeek, ChromaDB, Pinecone, prompt engineering',
+'Mobile & full-stack':'Flutter / Dart, React 19, Next.js 16, TypeScript, Node.js, Express, FastAPI, Flask, Three.js',
+'Data & cloud':'PostgreSQL, Supabase, MongoDB, MySQL, AWS IoT Core, Docker, GitLab CI/CD, Fastlane, Vercel',
+'Verified engineering':'Semgrep, Trivy, SonarQube, Gitleaks, OWASP ZAP, Testcontainers, OpenTelemetry, Dagger, Playwright, Spectral',
+'Languages':'Python, Dart, TypeScript, C / C++, C#, SQL, R, Bash'};
+const exp=[
+['Physical AI Engineer','M CAD Solutions, Pune','Feb 2023 — Present','Architecting the MANAS humanoid and production 6-DOF arms with natural-language Brain Nodes and AWS IoT telemetry. Mentor Recognition Award (R.I.D.E. 2026, MIT-WPU); invited trainer for ROBONOVA 2026 (Persistent Systems).',1],
+['AI Engineer','FMCIII Pune · GrowBox','Dec 2025 — May 2026','FastAPI + Supabase microservices over a 498+ species plant database, plus AI pipelines for plant identification and disease diagnosis, deployed on Render / AWS with CI/CD.'],
+['AI Intern','Infosys Springboard','Dec 2025 — Apr 2026','LSTM energy-forecasting system reaching 95% accuracy on six months of IoT data, served through a Flask dashboard.'],
+['AI Engineer','Robocon Team Rudra, MMCOE','Nov 2025 — Jan 2026','YOLO-based detection and decision modules: real-time perception under competition constraints.'],
+['Vice President','NEURA MMCOE · AI/ML Club','Jul 2024 — Jul 2025','Led a 100+ member club running workshops, hackathons and talks on deep learning, vision and robotics.']];
+const certs=[['ML with Python: Linear Models to Deep Learning','MIT'],['CS50 Intro to Programming with Python','Harvard'],['Python with Advanced AI','GUVI / IIT Madras · Skill India'],['Deep Learning for Developers','Infosys Springboard'],['Generative Models for Developers','Infosys Springboard'],['OpenAI GPT Certification','Infosys Springboard'],['Computer Vision 101','Infosys Springboard'],['GDSC ML Bootcamp','GDSC MMCOE'],['Agile Scrum in Practice','Professional certification']];
+
+$('#feat').innerHTML=feat.map((f,i)=>`<article class="feat rv"><div class="num">0${i+1}</div><div><h3>${f.t}</h3><div class="st${f.live?' live':''}">● ${f.s}</div><p>${f.d}</p><ul>${f.p.map(x=>`<li>${x}</li>`).join('')}</ul><div class="stack">${f.k}${f.n?'<br>'+f.n:''}</div></div></article>`).join('');
+$('#grid').innerHTML=more.map(m=>`<article class="card rv" data-c="${m[2]}"><h4>${m[4]?`<a href="${m[4]}" target="_blank" rel="noopener">${m[0]}</a><span>↗</span>`:m[0]}</h4><p>${m[1]}</p><div class="stack">${m[3]}</div></article>`).join('');
+$('#skills').innerHTML=Object.entries(skills).map(([k,v])=>`<div class="rv"><h3>${k}</h3><p>${v}</p></div>`).join('');
+$('#tl').innerHTML=exp.map(e=>`<div class="rv${e[4]?' now':''}"><h3>${e[0]}</h3><small>${e[1]} · ${e[2]}</small><p>${e[3]}</p></div>`).join('');
+$('#certs').innerHTML=certs.map(c=>`<li>${c[0]}<small>${c[1]}</small></li>`).join('');
+
+// theme
+$('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
+// filters
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{document.querySelectorAll('.f').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+document.querySelectorAll('.card').forEach(c=>c.style.display=(b.dataset.f==='all'||c.dataset.c===b.dataset.f)?'':'none')});
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.n,s=el.dataset.s||'',t0=performance.now();
+(function f(t){const p=Math.min((t-t0)/1500,1);el.textContent=Math.round((1-Math.pow(1-p,4))*n).toLocaleString('en-IN')+(p>=1?s:'');if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+// active nav
+const links=[...document.querySelectorAll('#nav a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>so.observe(s));
+// form
+$('#form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,st=$('#fs');st.textContent='Sending…';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+if(!r.ok)throw 0;st.textContent='Thanks, message received. I\'ll reply soon.';f.reset()}catch(_){st.innerHTML='Couldn\'t send. Please email me directly.'}});
+</script>
 </body>
 </html>

@@ -1,6 +1,6 @@
-# ⚡ Suraj Surve — AI & Robotics Architect Portfolio Website
+# ⚡ Suraj Surve — AI & Robotics Engineer Portfolio Website
 
-> Official developer portfolio of Suraj Prakash Surve ("AI & Robotics Architect"), deployed globally on GitHub Pages. High-performance, zero-dependency static web showcase built with semantic HTML5, modern CSS3 animations, and vanilla JavaScript.
+> Official developer portfolio of Suraj Prakash Surve (AI & Robotics Engineer, GATE 2026 DA Qualified), deployed globally on GitHub Pages. High-performance, zero-framework, self-contained single-file static showcase built with semantic HTML5, modern editorial CSS, and lightweight vanilla JavaScript.
 
 ---
 
@@ -10,29 +10,32 @@
 ┌─────────────────────────────────────────────────────────────┐
 │                 Client Viewport (GitHub Pages CDN)          │
 │  ┌──────────────────┐  ┌────────────────┐  ┌──────────────┐ │
-│  │ CRT Scanline &   │  │ Typewriter &   │  │ Dynamic Stat │ │
-│  │ Dark Cyber UI    │  │ Canvas Glow    │  │ Metric Engine│ │
+│  │ Warm Editorial   │  │ Light / Dark   │  │ Reduced-     │ │
+│  │ Typography       │  │ Theme Switcher │  │ Motion Aware │ │
 │  └─────────┬────────┘  └───────┬────────┘  └──────┬───────┘ │
 └────────────┼───────────────────┼──────────────────┼─────────┘
              │                   │                  │
              ▼                   ▼                  ▼
 ┌─────────────────────────────────────────────────────────────┐
-│                 Showcase Modules & Projects                 │
+│                 Single-File Web Core (`index.html`)          │
 │  ┌───────────────────────────────────────────────────────┐  │
-│  │ • 6-DOF Robotic Arm & Isaac Sim Digital Twin          │  │
-│  │ • UAV Strategic Deconfliction (Microsoft AirSim)      │  │
-│  │ • AIVA: DeepSeek Local RAG Voice Assistant            │  │
-│  │ • Statistical Inference Copilot (FastAPI + R Plumber) │  │
-│  │ • Saheli SIH Women Safety Ecosystem (Flutter + Web)   │  │
+│  │ • Hero & GATE 2026 DA National Credential Banner      │  │
+│  │ • Selected Work: MANAS Humanoid, 6-DOF Arm, GrowBox   │  │
+│  │ • Dynamic Project Filter (Robotics, AI, Apps)         │  │
+│  │ • Stack & Verified Engineering Capabilities           │  │
+│  │ • Career Timeline & Milestones                        │  │
+│  │ • Certifications & Academic Credentials               │  │
+│  │ • Formspree Asynchronous Contact Form                 │  │
 │  └─────────────────────────────┬─────────────────────────┘  │
 └────────────────────────────────┼────────────────────────────┘
                                  │
                                  ▼
 ┌─────────────────────────────────────────────────────────────┐
-│                 Deployment & Global Distribution            │
+│                 Deployment & External Services              │
 │  ┌───────────────────────────────────────────────────────┐  │
-│  │ GitHub Pages (`surajsurve4511.github.io`)             │  │
-│  │ Pure Static Delivery (Zero Dependencies, Instant TTFB)│  │
+│  │ • GitHub Pages (`surajsurve4511.github.io`)           │  │
+│  │ • Formspree API (Asynchronous form dispatch)          │  │
+│  │ • Google Fonts CDN (Instrument Serif, Geist, Mono)    │  │
 │  └───────────────────────────────────────────────────────┘  │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -41,11 +44,13 @@
 
 ## ✨ Key Features
 
-- **Futuristic Terminal UI**: Distinctive dark engineering theme featuring CRT scanline overlays, neon accent glow effects, and responsive navigation.
-- **Zero Framework Overhead**: Built exclusively with pure HTML5, vanilla CSS3, and JavaScript — loads in under 300ms without bundler overhead or external JavaScript frameworks.
-- **Interactive Micro-Interactions**: Real-time counter ticker animation on viewport intersection, typewriter heading, and smooth anchor scrolling.
-- **Comprehensive Project Deep-Dives**: Detailed cards covering hardware robotics, autonomous aerial systems, generative AI assistants, and enterprise SaaS systems.
-- **SEO & Social Open Graph Ready**: Pre-configured meta tags, Twitter card previews, and structured description tags.
+- **Editorial Aesthetic**: Calmer, modern editorial design pairing `Instrument Serif` headlines with clean `Geist` and `Geist Mono` typography.
+- **Dynamic Theme Engine**: Warm light and dark modes with automatic system detection (`prefers-color-scheme`) and persistent `localStorage` preference caching.
+- **Self-Contained & Zero Overhead**: Entire application structure, styling, and logic reside in a single optimized `index.html` file — zero external build steps, bundlers, or heavy JavaScript frameworks.
+- **Motion & Accessibility**: Fluid entrance reveals and ease-out animated counters powered by `IntersectionObserver` that gracefully adapt to `prefers-reduced-motion`.
+- **Interactive Project Filtering**: Instant client-side filtering across Robotics, AI & GenAI, and Full-Stack Application categories.
+- **Asynchronous Contact Pipeline**: Direct Formspree form integration with asynchronous AJAX submission and inline status feedback.
+- **Verified Credentials**: Prominently features the GATE 2026 Data Science & Artificial Intelligence national qualification along with professional certifications.
 
 ---
 
@@ -53,39 +58,33 @@
 
 | Category | Technology | Description |
 |---|---|---|
-| **Markup** | HTML5 | Semantic accessible document structure |
-| **Styling** | Modern CSS3 | Custom CSS variables, grid/flexbox layouts, keyframe animations |
-| **Interactivity** | Vanilla JavaScript (ES6+) | IntersectionObserver counters, typewriter effects, mobile navigation |
-| **Hosting & CI/CD** | GitHub Pages | Static hosting via branch `main` |
-| **Live URL** | `https://surajsurve4511.github.io/` | Globally distributed via GitHub edge CDN |
+| **Structure** | Semantic HTML5 | Accessible, SEO-optimized markup with complete OpenGraph metadata |
+| **Styling** | Modern CSS3 | Embedded custom CSS variables, CSS grid/flexbox, `color-mix()`, `backdrop-filter` |
+| **Typography** | Google Fonts | Instrument Serif, Geist, and Geist Mono |
+| **Interactivity** | Vanilla JavaScript | IntersectionObserver scroll reveals, cubic ease-out counters, active nav spy, AJAX contact |
+| **Form Service** | Formspree | Serverless contact form handling via Fetch API |
+| **Hosting & CDN**| GitHub Pages | High-speed global edge distribution on branch `main` |
+| **Live URL** | `https://surajsurve4511.github.io/` | Global production site |
 
 ---
 
-## 📋 Prerequisites & System Requirements
+## 📋 System Requirements & Local Preview
 
-- Any modern web browser (Google Chrome, Mozilla Firefox, Apple Safari, Microsoft Edge)
-- No build steps or node modules required!
-
----
-
-## 🚀 Local Development & Preview
+No build tools, package managers, or local dependencies are required.
 
 ```bash
-# 1. Navigate to the Portfolio directory
-cd "/home/suraj/Suraj/MY_OS/Portfolio"
-
-# 2. Open directly in any web browser
-# On Linux:
+# 1. Open directly in any web browser
+# Linux:
 xdg-open index.html
 
-# On macOS:
+# macOS:
 open index.html
 
-# On Windows:
+# Windows:
 start index.html
 
-# Or serve via a lightweight HTTP server:
-python -m http.server 8000
+# 2. Or serve locally via Python
+python3 -m http.server 8000
 # Then visit http://localhost:8000
 ```
 
@@ -96,26 +95,25 @@ python -m http.server 8000
 ```
 Portfolio/
 ├── AGENTS.md                        # Antigravity engineering rules & verification governance
-├── Suraj_Surve_Portfolio_Content.md # Raw architectural content and biography text
-├── assets/                          # Project diagrams, profile photos, and icons
-├── css/
-│   └── style.css                    # Complete CSS design system and responsive queries
-├── index.html                       # Primary portfolio single-page application
-└── js/
-    └── main.js                      # Counter animations, typewriter, and menu logic
+├── README.md                        # Architectural documentation and guide
+├── Suraj_Surve_Portfolio_Content.md # Portfolio content blueprint (git-ignored)
+├── assets/                          # Media and document assets
+│   ├── Resume.pdf                   # Official verified resume
+│   ├── Suraj_Surve_Resume_Final.docx# Reference resume source
+│   ├── Suraj_Surve_Resume_Final.pdf # Reference resume PDF
+│   └── profile.jpeg                 # Editorial profile portrait
+└── index.html                       # Self-contained portfolio single-page application
 ```
 
 ---
 
 ## 🛡️ Antigravity & Verified Engineering Stack
 
-This project adopts rigorous, verifiable engineering practices for autonomous AI coding agents:
+This project adheres to rigorous software engineering standards:
 
-- **Architecture & Contracts**: [AGENTS.md](AGENTS.md) governance rules, Graphify knowledge graphs, OpenAPI/Spectral contract enforcement, and PlantUML/Mermaid architecture diagrams.
-- **Testing & Quality**: Native unit test suites, Testcontainers for real integration testing, and SonarQube static code quality inspection.
-- **Security & DevSecOps**: Semgrep SAST pattern scanning, Trivy SCA/container scanning, Gitleaks secret detection, and OWASP ZAP runtime penetration testing.
-- **Runtime Observability**: OpenTelemetry distributed traces and Jaeger telemetry.
-- **Repeatable Builds**: Containerized Dagger CI pipeline runs identical checks locally and in CI/CD.
+- **Architectural Integrity**: Strictly maintained single-file layout conforming to [AGENTS.md](AGENTS.md) rules.
+- **Performance & Accessibility**: Respects user motion preferences (`prefers-reduced-motion`) and zero-layout-shift asset definitions.
+- **Zero Framework Dependency**: Native browser capabilities eliminate CVE vulnerabilities associated with third-party NPM packages.
 
 ---
 
@@ -123,4 +121,4 @@ This project adopts rigorous, verifiable engineering practices for autonomous AI
 
 - **Author**: Suraj Prakash Surve
 - **Website**: [surajsurve4511.github.io](https://surajsurve4511.github.io/)
-- **License**: Open-Source under the [MIT License](LICENSE)
+- **Contact**: [surajsurve02022@gmail.com](mailto:surajsurve02022@gmail.com)
