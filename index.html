@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suraj Surve — AI &amp; Robotics Engineer</title>
-<meta name="description" content="GATE DA qualified AI &amp; robotics engineer. Humanoid robots, LLM-driven arms, RAG systems and production apps with 1K+ live users.">
+<title>Suraj Surve — AI &amp; Robotics Engineer · Open Source Contributor</title>
+<meta name="description" content="GATE DA qualified AI &amp; robotics engineer and Open Source Contributor. 49+ public repositories (AGPL-3.0 &amp; MIT), humanoid robots, LLM-driven arms, RAG systems and production apps with 1K+ live users.">
 <meta property="og:title" content="Suraj Surve — AI &amp; Robotics Engineer">
 <meta property="og:description" content="Humanoids, digital twins, LLM pipelines and production apps. GATE DA qualified.">
 <meta property="og:type" content="website">
@@ -135,16 +135,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <main id="top">
 <section class="hero"><div class="wrap">
   <div>
-    <div class="chip rv"><b></b>GATE 2026 DA qualified · Pune, India</div>
+    <div class="chip rv"><b></b>GATE 2026 DA qualified · Open Source Contributor · Pune, India</div>
     <h1 class="rv">Robots that <em>think</em>, software that ships.</h1>
-    <p class="lead rv">I'm <strong>Suraj Surve</strong>, an AI &amp; robotics engineer. I build full-body humanoids with LLM cognition and digital twins, language-driven robotic arms, and production apps serving <strong>1K+ real users</strong>.</p>
+    <p class="lead rv">I'm <strong>Suraj Surve</strong>, an AI &amp; robotics engineer and <strong>Open Source Contributor</strong>. I build full-body humanoids with LLM cognition, publish <strong>49+ open-source repositories</strong> (AGPL-3.0 &amp; MIT) so teams avoid proprietary SaaS overheads, and ship production apps serving <strong>1K+ real users</strong>.</p>
     <div class="btns rv"><a class="btn p" href="#work">See the work</a><a class="btn" href="assets/Resume.pdf" download>Download résumé</a><a class="btn" href="#contact">Get in touch</a></div>
   </div>
   <div class="photo rv"><img src="assets/profile.jpeg" alt="Portrait of Suraj Surve" width="340" height="425"></div>
 </div>
 <div class="wrap"><div class="stats rv">
   <div><b data-n="1000" data-s="+">0</b><span>live app users</span></div>
-  <div><b data-n="32" data-s="+">0</b><span>systems built</span></div>
+  <div><b data-n="49" data-s="+">0</b><span>open-source GitHub repos</span></div>
   <div><b data-n="70">0</b><span>links in the MANAS humanoid</span></div>
   <div><b data-n="21">0</b><span>certifications</span></div>
 </div></div></section>
@@ -215,24 +215,33 @@ const feat=[
 {t:'MANAS Humanoid',s:'Active',d:'A full-body humanoid that listens in Indic languages, reasons with a local LLM and acts, mirrored by a live digital twin.',p:['Indic speech-to-text → local Qwen 4B (GGUF) → autonomous task execution in showrooms and campuses','Bidirectional ROS2 ↔ Unity 6 / Isaac Sim twin across 70 links and 54 moving joints over 60+ Hz UDP telemetry','Optical + IMU swing-twist filter removes the collinear-arm singularity in multi-camera motion capture'],k:'ROS2 Humble · Isaac Sim · MoveIt 2 · Unity 6 · Qwen 4B · MediaPipe · OpenCV',n:'Proprietary (M CAD Solutions) · <a href="mailto:surajsurve02022@gmail.com">request a demo</a>'},
 {t:'6-DOF AI Robotic Arm',s:'Active',d:'"Pick the red cube" turned into sub-centimetre, collision-free motion, with every move rehearsed in a digital twin first.',p:['"Brain Node": Ollama extracts intent → YOLO World finds the object → MoveIt plans inverse kinematics','Gazebo twin validates algorithms before they touch ESP32 / Arduino-driven servos','AWS IoT Core streams multi-robot telemetry; Flutter app for control and teach-by-demonstration'],k:'ROS2 · MoveIt · Gazebo · YOLO · Ollama · AWS IoT · Raspberry Pi',n:'Proprietary (M CAD Solutions) · <a href="mailto:surajsurve02022@gmail.com">request a demo</a>'},
 {t:'GrowBox',s:'Live on Play Store',live:1,d:'A solo-built smart gardening companion with AI plant-disease diagnosis, payments and a full admin dashboard. 1K+ users, 429 AI diagnoses, 216 active gardens.',p:['Flutter app (20 screens) on Supabase: Auth, Postgres, Edge Functions, RLS, Realtime','Gemini 2.5 Flash-Lite Vision + PlantNet for diagnosis; Next.js 16 admin with 13 modules','13-step cascading account deletion (Apple 5.1.1) via a security-definer RPC; zero secrets in the APK'],k:'Flutter · Supabase · Next.js 16 · Gemini · GitLab CI · Fastlane'},
-{t:'MessMaster Pro',s:'In development',d:'Multi-tenant SaaS for hospitality operations on a 36-table schema, with a recipe engine that deducts inventory atomically on every POS order.',p:['Order → ingredient lookup → batch inventory update → transaction log, all inside one BEGIN/COMMIT/ROLLBACK','JWT-scoped org_id isolation across 21 API modules; bcrypt, RLS and rate limiting','Supabase Realtime drives kitchen-display tickets and the order state machine'],k:'React 19 · TypeScript · Node.js · Express · PostgreSQL · Zustand'}];
+{t:'HospitalityOS (MessMaster Pro)',s:'Open Source · AGPL-3.0',live:1,d:'Open-source multi-tenant SaaS for mess, restaurant &amp; hotel operations with an immutable money ledger, linked reversals, durable jobs and event outbox.',p:['Order → ingredient lookup → batch inventory update → transaction log, all inside one atomic ledger','1,271+ API unit tests passing; JWT-scoped org_id isolation across MessMaster, DineMaster &amp; StayServe','Supabase Realtime drives kitchen-display tickets and the order state machine'],k:'React 19 · TypeScript · Next.js · Express · Supabase',n:'Open-Source (AGPL-3.0) · <a href="https://github.com/surajsurve4511/MESS_HOTEL" target="_blank" rel="noopener">view on GitHub ↗</a>'}];
 const more=[
-['Autonomous Drone — Deep RL','Double DQN + HER + curiosity, attention-based fusion of 9 LiDAR and 5 cameras over 10,000+ AirSim episodes.','ai','PyTorch · AirSim','https://github.com/surajsurve4511/UAV-Strategic-Deconfliction-in-Shared-Airspace'],
-['AgriSmart','RAG farm advisor on Gemini, voice-first in six regional languages for low-literacy farmers.','ai','Gemini · ChromaDB · React','https://gitlab.com/surajsurve4511/shrushti'],
-['AIVA','Dockerised RAG voice assistant (DeepSeek Coder + ChromaDB) that runs sandboxed scripts and reads 10+ file formats.','ai','Ollama · Flask · OCR'],
-['InMoov ROS2','89-joint humanoid workspace with dual-arm MoveIt 2 planning, conversational poses and 38 automated tests.','robotics','ROS2 · MoveIt 2 · URDF'],
-['InMoov LLM Control','Offline Qwen GGUF parses natural-language commands into smoothed MoveIt trajectories.','robotics','llama.cpp · ROS2 · Docker'],
+['UnifiedSec Framework','Modular Python cybersecurity framework: network recon, Argon2id/Fernet crypto, ASGI/Django WAF middleware, IsolationForest AI, SAST &amp; SOAR.','ai','Python · FastAPI · Scapy · AGPL-3.0','https://github.com/surajsurve4511/UnifiedSec'],
+['CAD-Agent','CPU-trainable LoRA LLM turning text specs into FreeCAD 3D solids (.FCStd/.step) and 2D TechDraw drawings (.dxf/.svg) with 3,000 verified traces.','ai','FreeCAD · Qwen2.5 · LoRA · AGPL-3.0','https://github.com/surajsurve4511/CAD-Agent'],
+['Thinking Organism','Decision-theoretic business agent combining Shannon entropy, VaR/CVaR, Kelly criterion &amp; EVPI math gates with a durable PGlite kernel (64/64 tests).','ai','Node.js · Hermes MCP · PGlite · AGPL-3.0','https://github.com/surajsurve4511/Thinking-Organism'],
+['Personal-Ops-Hermes','Self-hosted personal operations AI agent with 9 modular skills, local CRM, Telegram control plane and human-in-the-loop approval gates.','ai','Hermes · Python · Telegram · AGPL-3.0','https://github.com/surajsurve4511/Personal-Ops-Hermes'],
+['Customer-Support-Assistant','Role-based AI support simulator &amp; anti-hallucination policy RAG platform with JWT RBAC and verified source citations.','ai','FastAPI · React · TypeScript · AGPL-3.0','https://github.com/surajsurve4511/Customer-Support-Assistant'],
+['Blockchain-Certificate-System','Self-hosted tamper-proof credential verification ledger with SHA-256 hash chaining, 3-tier verification and atomic SQLite persistence.','apps','Python · Flask · SHA-256 · AGPL-3.0','https://github.com/surajsurve4511/Blockchain-Certificate-System'],
+['Drone-RL-PX4','Autonomous quadrotor Deep RL stack bridging PX4 SITL, Gazebo Harmonic, MuJoCo, Gymnasium, MAVSDK and Stable-Baselines3 (PPO/SAC).','robotics','PX4 · Gazebo · MuJoCo · AGPL-3.0','https://github.com/surajsurve4511/Drone-RL-PX4'],
+['InMoov-MuJoCo-RL','CPU-optimized MuJoCo &amp; SubprocVecEnv PPO reinforcement learning workspace for 5-DOF InMoov humanoid reaching.','robotics','MuJoCo · Gymnasium · PyTorch · AGPL-3.0','https://github.com/surajsurve4511/InMoov-MuJoCo-RL'],
+['InMoov ROS2 &amp; MoveIt 2','89-joint humanoid workspace with dual-arm MoveIt 2 planning, 5-finger hands, conversational poses and 38 automated tests.','robotics','ROS2 · MoveIt 2 · XACRO · AGPL-3.0','https://github.com/surajsurve4511/InMoov-ROS2-MoveIt2'],
+['InMoov LLM Control','Offline Qwen GGUF parses natural-language commands into smoothed MoveIt trajectories inside Dockerized ROS 2.','robotics','llama.cpp · ROS2 · Docker · AGPL-3.0','https://github.com/surajsurve4511/InMoov-ROS2-LLM-Control'],
+['Autonomous Drone Deconfliction','Double DQN + HER + curiosity, attention-based fusion of 9 LiDAR and 5 cameras over 10,000+ AirSim episodes.','ai','PyTorch · AirSim · MIT','https://github.com/surajsurve4511/UAV-Strategic-Deconfliction-in-Shared-Airspace'],
+['Smart Farm OS','Next.js 16 + Supabase PostgreSQL + pgvector RAG farm advisory platform with Gemini and Ollama AI crop intelligence.','ai','Next.js 16 · pgvector · RAG · AGPL-3.0','https://github.com/surajsurve4511/Smart-Farm-Management-System'],
+['AIVA','Dockerised RAG voice assistant (DeepSeek Coder + ChromaDB) that runs sandboxed scripts and reads 10+ file formats.','ai','Ollama · Flask · OCR · AGPL-3.0','https://github.com/surajsurve4511/AIVA-Voice-Assistant'],
 ['TwinPhi Unity Studio','Unity 6 simulation studio: 70-link MANAS rig, 16 gestures, 30 Hz motion capture, ROS2 bridge.','robotics','Unity 6 · C# · UDP'],
-['EDITH','Iron-Man-style desktop voice assistant with a holographic arc-reactor HUD and Gemini fallback.','ai','Python · Eel · Gemini'],
-['Saheli SIH','Smart India Hackathon women-safety system: shake-to-SOS, Twilio dispatch, live GPS emergency console.','apps','Flutter · Firebase · Twilio','https://github.com/surajsurve4511/Saheli-SIH'],
-['Thinking Organism','Six-agent lead-generation engine with evolutionary self-optimisation.','ai','Gemini · Supabase · Node.js'],
-['InstaAutomate','Gemini trend discovery, content generation and Meta Graph API auto-publishing.','ai','FastAPI · Gemini','https://github.com/surajsurve4511/Ultimate-Instagram-AI-Automation'],
-['Statistical Inference Copilot','Multi-agent stats copilot: 40+ metrics, five normality tests, auto-built PPTX reports.','ai','FastAPI · R Plumber · Ollama'],
-['AI Data Scientist Copilot','Natural language to executable analysis, 90%+ intent accuracy across seven modules.','ai','Gemini · Streamlit · SciPy'],
-['GATE Nexus','AI exam prep with a Gemini tutor and 16 years of previous-year-question analytics.','apps','React · Node.js · MySQL','https://gitlab.com/surajsurve4511/gateprep'],
-['PrintLab Pune','3D-printing marketplace with volumetric pricing, maker management and Razorpay billing.','apps','React 19 · Razorpay'],
-['LifeSync','AI-powered shared OS for couples: finances, chores, health, calendar, Supabase RLS.','apps','React · NestJS · Prisma'],
-['UnifiedSec Framework','Modular cybersecurity framework, nine packages from network recon to SAST scanning.','apps','Python · Scapy · FastAPI']];
+['EDITH','Iron-Man-style desktop voice assistant with a holographic arc-reactor HUD and Gemini fallback.','ai','Python · Eel · Gemini · MIT','https://github.com/surajsurve4511/EDITH---Windown-Voice-Assistant'],
+['Saheli SIH','Smart India Hackathon women-safety system: shake-to-SOS, Twilio dispatch, live GPS emergency console.','apps','Flutter · Firebase · Twilio · MIT','https://github.com/surajsurve4511/Saheli-SIH'],
+['GATE-PREP','Full-stack GATE CS &amp; DA exam prep ecosystem: React web app, Flutter mobile app, CBT mock engine and AI MindCoach.','apps','React · Flutter · PostgreSQL · AGPL-3.0','https://github.com/surajsurve4511/GATE-PREP'],
+['PrintLab Pune','3D-printing marketplace with volumetric pricing (PLA/PETG/ABS/TPU/Resin), maker ERP and Razorpay billing.','apps','React 19 · Razorpay · AGPL-3.0','https://github.com/surajsurve4511/PrintLab-3D-Printing'],
+['LifeSync','Open-source shared OS for couples: finances, chores, health, calendar with Supabase Row-Level Security.','apps','React 18 · NestJS · Prisma · AGPL-3.0','https://github.com/surajsurve4511/LifeSync'],
+['PlaylistBridge Pro','Cross-platform playlist transfer engine for TIDAL, YouTube Music, Apple Music, Deezer and Spotify.','apps','Next.js 15 · Supabase · AGPL-3.0','https://github.com/surajsurve4511/PlaylistBridge-Pro'],
+['Sthira Core Studio','Real-time GPU AI development studio with WebGL Luminous Core shaders and 60 FPS Canvas 2D fluid telemetry.','ai','React 19 · Three.js · WebGL · AGPL-3.0','https://github.com/surajsurve4511/Sthira-Core-Studio'],
+['Statistical Inference Copilot','Multi-agent stats copilot: 40+ metrics, five normality tests, R Plumber service and auto-built PPTX reports.','ai','FastAPI · R · Ollama · AGPL-3.0','https://github.com/surajsurve4511/Statistical-Inference-Copilot'],
+['InstaAutomate','Gemini trend discovery, content generation and Meta Graph API auto-publishing.','ai','FastAPI · Gemini · AGPL-3.0','https://github.com/surajsurve4511/Ultimate-Instagram-AI-Automation'],
+['Art Gallery AI Marketing','Fine-art marketing &amp; Instagram Graph API pipeline powered by Flask, Gemini Vision, MySQL and APScheduler.','ai','Flask · Gemini · MySQL · AGPL-3.0','https://github.com/surajsurve4511/Art-Gallery-AI-Marketing'],
+['HospitalityOS Video Pipeline','Programmatic 1080p marketing video assembly &amp; subtitle sync using Node.js and the Kdenlive MCP server.','apps','Node.js · Kdenlive MCP · AGPL-3.0','https://github.com/surajsurve4511/HospitalityOS-Video-Pipeline']];
 const skills={'Robotics & embedded':'ROS2, MoveIt 2, Gazebo, Isaac Sim / Lab / ROS, Digital Twins, PX4, Raspberry Pi, ESP32, Micro-ROS, SLAM, URDF/XACRO, Jetson',
 'Deep learning & vision':'PyTorch, TensorFlow, YOLO (v8–v12, World), OpenCV, MediaPipe, ONNX, CUDA / TensorRT, LSTM, Attention',
 'Reinforcement learning':'Double DQN, N-step returns, HER, curriculum learning, curiosity-driven exploration, AirSim',
@@ -243,6 +252,7 @@ const skills={'Robotics & embedded':'ROS2, MoveIt 2, Gazebo, Isaac Sim / Lab / R
 'Languages':'Python, Dart, TypeScript, C / C++, C#, SQL, R, Bash'};
 const exp=[
 ['Physical AI Engineer','M CAD Solutions, Pune','Feb 2023 — Present','Architecting the MANAS humanoid and production 6-DOF arms with natural-language Brain Nodes and AWS IoT telemetry. Mentor Recognition Award (R.I.D.E. 2026, MIT-WPU); invited trainer for ROBONOVA 2026 (Persistent Foundation, held at Persistent Systems Hinjawadi).',1],
+['Open Source Contributor &amp; Maintainer','GitHub (@surajsurve4511) · 49+ Public Repos','2024 — Present','Publishing production-grade open-source platforms under GNU AGPL-3.0 and MIT licenses across robotics (ROS2/MuJoCo/PX4), AI agents, cybersecurity (UnifiedSec), and full-stack SaaS so society and developers can build without commercial software overheads.',1],
 ['AI Engineer','FMCIII Pune · GrowBox','Dec 2025 — May 2026','FastAPI + Supabase microservices over a 498+ species plant database, plus AI pipelines for plant identification and disease diagnosis, deployed on Render / AWS with CI/CD.'],
 ['AI Intern','Infosys Springboard','Dec 2025 — Apr 2026','LSTM energy-forecasting system reaching 95% accuracy on six months of IoT data, served through a Flask dashboard.'],
 ['AI Engineer','Robocon Team Rudra, MMCOE','Nov 2025 — Jan 2026','YOLO-based detection and decision modules: real-time perception under competition constraints.'],
